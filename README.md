@@ -1,82 +1,107 @@
 # KA · Ôn thi lớp 12 năm 2027
 
-Ôn **Ngữ văn, Tiếng Anh, Lịch sử và Địa lí** cho kỳ thi tốt nghiệp THPT và từng phần của bài thi đánh giá Bộ Công an. KA có 7 skill cho Codex, hướng dẫn dùng với ChatGPT và phòng kiểm tra chạy trên máy của em.
+Ôn **Ngữ văn, Tiếng Anh, Lịch sử và Địa lí** theo bộ *Kết nối tri thức với cuộc sống*. Em có thể ôn từng bài, hỏi gia sư, thi thử tốt nghiệp THPT hoặc luyện từng phần thi đánh giá của Bộ Công an.
 
-## Kho kiến thức KA 2.0
+## Em muốn bắt đầu thế nào?
 
-[Ngữ văn](ChatGPT/Kho-Ngu-van.txt) · [Tiếng Anh](ChatGPT/Kho-Tieng-Anh.txt) · [Lịch sử](ChatGPT/Kho-Lich-su.txt) · [Địa lí](ChatGPT/Kho-Dia-li.txt)
+| Em muốn… | Chọn một cách |
+| --- | --- |
+| Tự học và thi thử trên Windows 10 hoặc 11 | **[Tải bộ cài Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)** |
+| Học trên Mac, Linux hoặc máy không cho cài ứng dụng | **[Tải bản ZIP](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip)** |
+| Hỏi bài ngay trong ChatGPT | **[Mở hướng dẫn gia sư](ChatGPT/Gia-su-2027.txt)** rồi đính kèm tệp hoặc dán nội dung vào chat mới |
+| Đã cài KA và muốn học trong Codex | Mở lại Codex và gõ `$ka-assistant` |
 
-Mở [Góc tự học](Hoc-va-tu-kiem.html), gõ tên bài, mã hoặc chủ đề, chẳng hạn “mây tre đan” hoặc “câu sai khiến”. Em có thể đọc mục tiêu và kiến thức nền, thử giải thích bằng lời của mình rồi làm ba câu tự kiểm. Trong cuộc trò chuyện, nhắn “KA, cho em ôn VA08, đợi em trả lời rồi mới chữa”.
+Sau khi tải bộ cài hoặc bản ZIP, em có thể học ngoại tuyến. Em không cần tài khoản GitHub, ChatGPT hay Codex để tự học và thi thử trên máy.
 
-Kho có 77 mục, 154 thẻ và 231 câu tự kiểm. Số trang theo 5 sách tái bản lần thứ hai. [Bảng tra theo trang](Theo-doi-trang.csv) liệt kê 752 trang in đã được nhận dạng chữ. Đã đối chiếu mục lục, đầu bài và kiểm tra chọn mẫu hình, bảng. Hãy xem bản gốc để lấy số liệu hoặc trích dẫn chính xác. Phần nghe Tiếng Anh chờ kiểm chứng.
+## Mở KA trên máy
 
-## Học tiếp theo đúng sách
+**Nếu tải bộ cài Windows**
 
-Khi tìm tài liệu trên Internet, KA chỉ chọn học liệu lớp 12 do NXB Giáo dục Việt Nam phát hành hoặc xác nhận cho bộ Kết nối tri thức với cuộc sống. KA ghi nguồn khi dùng và báo cho em nếu chưa xác minh được. Đề trong kho riêng và bài KA tự soạn có nhãn riêng.
+1. Mở `Cai-KA.exe` và chọn **Cài đặt**.
+2. Mở **KA On thi 2027** trên màn hình nền. Mỗi lần mở, KA sẽ kiểm tra bản cập nhật.
+3. Chọn **Ôn theo bài** để học hoặc **Làm đề kiểm tra** để thi thử.
 
-KA chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** cho bốn môn. Sách Tiếng Anh trong bộ có tên [Tiếng Anh 12 – Global Success](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/tieng-anh-12-global-success-939893521.939893521). Nếu số bài hoặc trang khác, em chỉ cần nhắn tên chủ đề.
+Bộ cài chưa được ký số. Em có thể [kiểm tra tệp tải về](installer/README.md) hoặc dùng bản ZIP nếu Windows chặn cài đặt.
 
-Nhắn **KA, học tiếp** hoặc **KA, cho em ôn Địa lí Bài 6 về môi trường**. Nếu dùng Codex, bắt đầu bằng $ka-assistant. Khi đã có bài làm trong cuộc trò chuyện, KA ưu tiên phần em còn vướng.
+**Nếu tải bản ZIP**
 
-Mở **KA On thi 2027** trên Windows để nhận bản phát hành mới. Trong hai trang học và kiểm tra, mở dòng phiên bản để kiểm tra thủ công. Skill ChatGPT nhập riêng cần [tải lại gói mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip). [Xem nguồn và ngày rà soát](ChatGPT/Cap-nhat.txt). Mốc 31/12/2026 áp dụng cho chương trình và danh mục sách. KA nhắc kiểm tra lại sau 30 ngày. Khi mất mạng, dùng bài kĩ năng và dữ liệu có năm rõ ràng.
+Giải nén toàn bộ `KA-2027.zip`, mở thư mục vừa giải nén rồi nhấp đúp vào một trong hai tệp sau.
 
-## Nhờ ChatGPT Desktop hoặc Codex cài KA
+- `Hoc-va-tu-kiem.html` để ôn theo bài.
+- `Kiem-tra.html` để thi thử.
 
-Gửi tin nhắn sau trong tác vụ có quyền dùng máy Windows của em.
+Nếu thấy nhiều dòng mã trên GitHub, em đang xem nội dung tệp. Hãy mở tệp đã giải nén trên máy bằng trình duyệt.
 
-> Cài KA cho em từ https://github.com/trongnguyen13/ka-on-thi-2027 theo INSTALL.md rồi kiểm tra 7 skill và lối tắt.
+## Buổi ôn đầu tiên
 
-**[Hướng dẫn dành cho trợ lý và học sinh](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md)** · **[Tải Cai-KA.exe](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)** · [Skill gộp cho ChatGPT](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip)
+**Thử một bài Ngữ văn.** Chọn **Ôn theo bài** → **Ngữ văn** rồi gõ `may tre dan` vào ô tìm kiếm. Chọn bài **VA08** có văn bản *Đồ dùng mây tre đan*. Đọc trọng tâm, tự trả lời ba câu rồi chọn **Xem lời giải và tự chấm**. Cuối buổi, bấm **Ghi ngày ôn hôm nay**.
 
-Nếu đã nói muốn cài KA, em có thể gửi riêng liên kết kho trong cùng cuộc trò chuyện. Liên kết không tự cấp quyền chạy phần mềm. Nếu trợ lý không thao tác được trên máy, em mở Cai-KA.exe và chọn **Cài đặt**. Bộ cài chưa ký số. [Xem hướng dẫn và cách kiểm tra SHA-256](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/installer/README.md).
+**Khi sẵn sàng thi thử**
 
-Sau khi cài, mở **KA On thi 2027** trên màn hình nền mỗi lần học để tự nhận bản ổn định mới. Mở lại Codex và gõ $ka-assistant. Nếu máy có skill trùng tên, dùng **Mở thư mục KA** rồi chọn thư mục đó làm dự án trong Codex. Trong ChatGPT Desktop, mở tệp hướng dẫn gia sư hoặc dùng mục Skills nếu tài khoản hỗ trợ. Bộ cài Windows không tự thêm skill vào tài khoản ChatGPT.
+1. Chọn **Làm đề kiểm tra**, chọn kỳ thi, môn và nhập một biệt danh làm mã học sinh. Dùng lại mã này mỗi lần thi.
+2. Xem thời gian làm bài rồi bấm **Bắt đầu làm bài**. Nếu còn bài dở của cùng môn và kỳ thi, KA sẽ mở lại bài đó.
+3. Làm bài trực tiếp rồi chọn **Nộp bài**. Với Anh, Sử, Địa, em xem điểm và lời giải ngay. Với Văn, chọn **Tải bài gửi KA**, gửi tệp cho gia sư chấm rồi nhập phiếu nhận xét.
 
-**[Tải trọn bộ KA (.zip)](https://github.com/trongnguyen13/ka-on-thi-2027/archive/refs/heads/main.zip)** · [Hướng dẫn chi tiết](BAT-DAU.md) · [Ngân hàng và nguồn tham khảo](Ngan-hang.md)
+KA ưu tiên câu chưa gặp và phần em hay sai. Khi luyện nhiều, em có thể gặp lại câu cũ.
 
-## Dùng bản ZIP thủ công
+> **Giữ lịch sử thi.** Khi em mở trực tiếp tệp HTML, lịch sử được lưu trong trình duyệt. Dùng lại cùng máy, trình duyệt, cách mở và mã học sinh. Trước khi đổi máy, đổi trình duyệt hoặc cập nhật thủ công, chọn **Sao lưu tất cả lượt của em**. Ở bản mới, chọn **Nhập bản sao**. Giữ tệp này riêng. Người khác dùng cùng máy có thể xem bài nếu biết mã của em.
 
-1. Tải ZIP ở trên và **giải nén toàn bộ** vào một thư mục riêng. Giữ cả thư mục ẩn `.agents`. Không chạy các tệp trực tiếp bên trong ZIP.
-2. Mở `Hoc-va-tu-kiem.html` bằng trình duyệt để ôn bài hoặc `Kiem-tra.html` để thi thử. Hai trang này chạy ngoại tuyến, không cần tài khoản GitHub, Codex hoặc Python.
-3. Chọn môn và kỳ thi, dùng một mã học sinh cố định rồi bấm **Bắt đầu làm bài**. Nếu còn bài dở cùng môn và kỳ thi, KA sẽ mở lại bài đó.
+## Học cùng gia sư trong ChatGPT hoặc Codex
 
-Muốn lưu mỗi bài thành một tệp trên máy, dùng **một** trong các cách sau. Cần Python 3.10 trở lên.
+**ChatGPT** · Mở [tệp hướng dẫn](ChatGPT/Gia-su-2027.txt) và sao chép toàn bộ nội dung vào chat mới. Để gia sư tra đúng bài, gửi thêm tệp của môn em học. Chọn [Ngữ văn](ChatGPT/Kho-Ngu-van.txt), [Tiếng Anh](ChatGPT/Kho-Tieng-Anh.txt), [Lịch sử](ChatGPT/Kho-Lich-su.txt) hoặc [Địa lí](ChatGPT/Kho-Dia-li.txt). Nếu đã cài KA, chọn **Mở thư mục KA** → **ChatGPT** để tìm các tệp này.
 
-| Máy của em | Cách mở |
-|---|---|
-| Windows | Nhấp đúp `Mo-KA.cmd` và giữ cửa sổ KA mở trong lúc học. |
-| macOS hoặc Linux | Mở Terminal tại thư mục vừa giải nén, chạy `python3 -B KA.py`. Dùng Ctrl+C để dừng. |
+**Codex** · Mở lại Codex sau khi cài KA. Nếu dùng bản ZIP, giữ thư mục ẩn `.agents` và mở thư mục chứa `Kiem-tra.html` làm dự án. Em chỉ cần nhớ `$ka-assistant`.
 
-Nếu đã mở trang ngoại tuyến trước đó, xem cách chuyển lịch sử ở cuối trang này.
+Chọn một câu dưới đây để bắt đầu. Nếu dùng Codex, thêm `$ka-assistant` vào đầu câu.
 
-## Dùng 7 skill trong Codex
+- **Văn** · KA, cho em tập viết một đoạn nghị luận. Đợi em gửi đoạn văn rồi góp ý từng luận điểm.
+- **Anh** · KA, em hay nhầm quá khứ đơn và quá khứ tiếp diễn. Hỏi em từng câu một.
+- **Sử** · KA, em có 20 phút. Giúp em sắp xếp các mốc chính của Cách mạng tháng Tám năm 1945.
+- **Địa** · KA, cho em một bảng số liệu để luyện tính mật độ dân số. Đợi em làm xong rồi chữa.
 
-Mở **chính thư mục chứa README.md và Kiem-tra.html** làm dự án trong Codex. Các skill nằm trong [`.agents/skills/`](.agents/skills/). Không cần chép vào thư mục hệ thống hay chạy bộ cài. Nếu chưa thấy skill, kiểm tra thư mục ẩn đã được giải nén rồi khởi động lại Codex và tạo cuộc trò chuyện trong dự án này.
+Buổi sau, nhắn **“KA, học tiếp”** trong cùng cuộc trò chuyện. Nếu em làm bài trên máy, hãy gửi phần kết quả muốn ôn lại để gia sư biết em sai ở đâu.
 
-Gõ thử
+## Câu hỏi thường gặp
 
-> $ka-assistant Em đang học lớp 12. Hôm nay em có 30 phút và hay nhầm các mốc lịch sử. Cho em ôn theo từng câu, đợi em trả lời rồi mới chữa.
+<details>
+<summary>Em có thể nhờ ChatGPT Desktop hoặc Codex cài KA không?</summary>
 
-| Gọi skill | Em muốn làm gì? |
-|---|---|
-| [$ka-assistant](.agents/skills/ka-assistant/SKILL.md) | Chọn bài, học tiếp hoặc mở phòng kiểm tra |
-| [$ka-planner](.agents/skills/ka-planner/SKILL.md) | Lập lịch và ôn lại lỗi |
-| [$ka-van](.agents/skills/ka-van/SKILL.md) | Đọc hiểu, viết đoạn và viết bài |
-| [$ka-anh](.agents/skills/ka-anh/SKILL.md) | Ôn Global Success, từ vựng, ngữ pháp và đọc hiểu |
-| [$ka-su](.agents/skills/ka-su/SKILL.md) | Học sự kiện, so sánh giai đoạn, phân tích tư liệu |
-| [$ka-dia](.agents/skills/ka-dia/SKILL.md) | Luyện địa lí Việt Nam, bảng số liệu và phép tính |
-| [$ka-cand](.agents/skills/ka-cand/SKILL.md) | Luyện Văn và Anh thi Bộ Công an. Với Sử, Địa CA4, dùng skill môn tương ứng. |
+Nếu trợ lý có quyền thao tác trên máy Windows của em, hãy sao chép và gửi tin nhắn này.
 
-Có thể xem thêm [hướng dẫn về vị trí skill trong Codex](https://developers.openai.com/codex/skills/). Nếu đã có bản KA cũ ở thư mục skill cá nhân, tránh cài thêm một bản cùng tên vào đó.
+```text
+Cài KA cho em từ https://github.com/trongnguyen13/ka-on-thi-2027 theo INSTALL.md rồi kiểm tra 7 skill và lối tắt.
+```
 
-## Dùng với ChatGPT
+Nếu trợ lý không truy cập được máy, em dùng bộ cài hoặc bản ZIP ở đầu trang. [Xem hướng dẫn cài đặt](INSTALL.md).
 
-Mở [Gia-su-2027.txt](ChatGPT/Gia-su-2027.txt), sao chép nội dung vào cuộc trò chuyện mới và chọn môn. [Thư mục ChatGPT](ChatGPT/) có phiếu luyện và tài liệu tra theo bài. Chỉ gửi bài chữa sau khi làm xong. Để thi tính giờ và lưu từng lượt, dùng phòng kiểm tra trên máy.
+</details>
 
-## Đề thi, chấm điểm và lịch sử
+<details>
+<summary>Em đã cài KA nhưng chưa thấy gia sư trong ChatGPT hoặc Codex?</summary>
 
-- KA ưu tiên câu chưa gặp và phần còn yếu. Kho câu hữu hạn, có thể gặp câu cũ khi luyện nhiều. Khi đó KA báo số câu ôn lại. Đề THPT đủ thời gian và cấu trúc môn. Với Bộ Công an, KA luyện từng phần của 4 môn, chưa có Toán. Mốc 180 phút dành cho toàn bài.
-- Anh, Sử, Địa có điểm ngay sau khi nộp. Với Văn, có thể tải bài để gửi chấm và nhập phiếu nhận xét. Tùy chọn chấm qua Codex CLI cần cài đặt, đăng nhập, kết nối mạng và xác nhận gửi đề cùng bài viết. Việc này có thể dùng hạn mức tài khoản.
-- Dùng biệt danh, tránh ghi thông tin cá nhân vào bài. Mã học sinh chỉ phân nhóm, không có tác dụng như mật khẩu. Các bài chạy qua Python nằm trong `KA-2027/Bai-kiem-tra` dưới thư mục cá nhân. Bản ngoại tuyến lưu riêng trong trình duyệt.
-- Trước khi đổi máy, trình duyệt, cách mở hoặc cập nhật bản mới, chọn **Sao lưu tất cả lượt của em**. Mở bản mới, chọn **Nhập bản sao** và dùng lại đúng mã. Không đưa tệp sao lưu hay bài làm cá nhân lên GitHub.
-- Kho đã tích hợp câu luyện và ngữ liệu. Các tệp Word, PDF, bản sách và dữ liệu học sinh không đi kèm. Các biểu mẫu hiện dùng để ôn luyện, cần đối chiếu công bố chính thức cho kỳ thi 2027. Nếu phát hiện câu chưa chính xác, hãy ghi lại môn, dạng câu và mã nguồn trong phần chữa bài.
+- **ChatGPT** · Bộ cài Windows không tự thêm KA vào tài khoản ChatGPT. Em có thể dùng tệp hướng dẫn ở trên. Nếu tài khoản cho phép tải skill lên, hãy nhập [ka-assistant.zip](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) theo [hướng dẫn cho ChatGPT](INSTALL.md#chatgpt-desktop). Khi có bản mới, em cần tải lại gói này.
+- **Codex** · Trong ứng dụng KA, chọn **Mở thư mục KA**. Mở chính thư mục đó làm dự án trong Codex, tạo cuộc trò chuyện mới rồi gõ `$ka-assistant`.
+
+</details>
+
+<details>
+<summary>Em muốn tự lưu mỗi bài thi thành một tệp trên máy thì làm thế nào?</summary>
+
+Nếu máy có Python 3.10 trở lên, chọn **Lưu qua Python** trong KA trên Windows. Với bản ZIP, mở `Mo-KA.cmd` trên Windows hoặc chạy `python3 -B KA.py` trong thư mục đã giải nén trên macOS hay Linux. Giữ cửa sổ này mở trong lúc thi.
+
+Bài làm nằm trong `KA-2027/Bai-kiem-tra` ở thư mục cá nhân. Nếu đã thi bằng cách mở trực tiếp tệp HTML, hãy sao lưu và nhập lại lịch sử khi chuyển cách mở.
+
+</details>
+
+<details>
+<summary>KA dùng sách và mẫu thi nào?</summary>
+
+Kho tự học có **77 bài và phần ôn, 154 thẻ ghi nhớ, 231 câu tự kiểm**. KA dùng 5 cuốn lớp 12 thuộc bộ Kết nối tri thức với cuộc sống, gồm cả *Tiếng Anh 12 – Global Success*. Phần nghe Tiếng Anh đang chờ kiểm chứng.
+
+KA đã đối chiếu mục lục và trang mở đầu từng bài. Khi cần trích dẫn hoặc đọc số liệu, hãy kiểm tra trang sách gốc. [Tra 752 trang sách](Theo-doi-trang.csv) · [Xem nguồn và ngày rà soát](ChatGPT/Cap-nhat.txt).
+
+Đề dùng để luyện tập. Cấu trúc thi năm 2027 cần đối chiếu với công bố chính thức. KA luyện từng phần thi Bộ Công an của bốn môn trên, chưa có Toán. Thời gian 180 phút dành cho toàn bài thi Bộ Công an.
+
+</details>
+
+[Hướng dẫn chi tiết](BAT-DAU.md) · [Ngân hàng câu hỏi](Ngan-hang.md) · [Bản phát hành mới nhất](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest)
