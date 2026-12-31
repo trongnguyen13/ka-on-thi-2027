@@ -3,6 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 sandbox=$(mktemp -d)
+sandbox=$(cd "$sandbox" && pwd -P)
 trap 'rm -rf "$sandbox"' EXIT
 export HOME="$sandbox/Học sinh 12"
 mkdir -p "$HOME/KA-2027/Bai-kiem-tra"

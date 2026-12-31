@@ -28,7 +28,8 @@ jobs:
         env:
           RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
-          export HOME="$(mktemp -d)"
+          folder=$(mktemp -d)
+          export HOME="$(cd "$folder" && pwd -P)"
           /bin/bash installer/Cai-KA.command --install
           /bin/bash installer/Cai-KA.command --verify
           /bin/bash "$HOME/Library/Application Support/KA-On-Thi-2027/launcher.sh" --update
