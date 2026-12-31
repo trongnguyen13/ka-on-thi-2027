@@ -34,17 +34,21 @@ Nếu thấy nhiều dòng mã trên GitHub, em đang xem nội dung tệp. Hãy
 
 ## Buổi ôn đầu tiên
 
-**Thử một bài Ngữ văn.** Chọn **Ôn theo bài** → **Ngữ văn** rồi gõ `may tre dan` vào ô tìm kiếm. Chọn bài **VA08** có văn bản *Đồ dùng mây tre đan*. Đọc trọng tâm, tự trả lời ba câu rồi chọn **Xem lời giải và tự chấm**. Cuối buổi, bấm **Ghi ngày ôn hôm nay**.
+**Thử một bài Ngữ văn**
+
+1. Trong Góc tự học, gõ `may tre dan` vào ô **Tìm trong 4 môn** rồi nhấn **Enter**.
+2. KA mở bài **VA08** có văn bản *Đồ dùng mây tre đan*. Đọc trọng tâm, tự trả lời ba câu rồi chọn **Xem lời giải và tự chấm**.
+3. Bấm **Ghi ngày ôn hôm nay**. Em có thể dừng ở đây hoặc chọn **Mở phòng kiểm tra** để thi thử.
 
 **Khi sẵn sàng thi thử**
 
-1. Chọn **Làm đề kiểm tra**, chọn kỳ thi, môn và nhập một biệt danh làm mã học sinh. Dùng lại mã này mỗi lần thi.
+1. Trong phòng kiểm tra, chọn kỳ thi, môn và nhập một biệt danh làm mã học sinh. Dùng lại mã này mỗi lần thi.
 2. Xem thời gian làm bài rồi bấm **Bắt đầu làm bài**. Nếu còn bài dở của cùng môn và kỳ thi, KA sẽ mở lại bài đó.
 3. Làm bài trực tiếp rồi chọn **Nộp bài**. Với Anh, Sử, Địa, em xem điểm và lời giải ngay. Với Văn, chọn **Tải bài gửi KA**, gửi tệp cho gia sư chấm rồi nhập phiếu nhận xét.
 
 KA ưu tiên câu chưa gặp và phần em hay sai. Khi luyện nhiều, em có thể gặp lại câu cũ.
 
-> **Giữ lịch sử thi.** Khi em mở trực tiếp tệp HTML, lịch sử được lưu trong trình duyệt. Dùng lại cùng máy, trình duyệt, cách mở và mã học sinh. Trước khi đổi máy, đổi trình duyệt hoặc cập nhật thủ công, chọn **Sao lưu tất cả lượt của em**. Ở bản mới, chọn **Nhập bản sao**. Giữ tệp này riêng. Người khác dùng cùng máy có thể xem bài nếu biết mã của em.
+> **Giữ lịch sử thi.** Khi em mở trực tiếp tệp HTML, lịch sử được lưu trong trình duyệt. Dùng lại cùng máy, trình duyệt, cách mở và mã học sinh. Trước khi đổi máy, đổi trình duyệt hoặc cập nhật thủ công, chọn **Sao lưu tất cả lượt của em**. Ở bản mới, chọn **Nhập bản sao** và dùng lại mã cũ. Giữ tệp này riêng. Người khác dùng cùng máy có thể xem bài nếu biết mã của em.
 
 ## Học cùng gia sư trong ChatGPT hoặc Codex
 
@@ -100,7 +104,7 @@ Kho tự học có **77 bài và phần ôn, 154 thẻ ghi nhớ, 231 câu tự 
 
 KA đã đối chiếu mục lục và trang mở đầu từng bài. Khi cần trích dẫn hoặc đọc số liệu, hãy kiểm tra trang sách gốc. [Tra 752 trang sách](Theo-doi-trang.csv) · [Xem nguồn và ngày rà soát](ChatGPT/Cap-nhat.txt).
 
-Đề dùng để luyện tập. Cấu trúc thi năm 2027 cần đối chiếu với công bố chính thức. KA luyện từng phần thi Bộ Công an của bốn môn trên, chưa có Toán. Thời gian 180 phút dành cho toàn bài thi Bộ Công an.
+KA dùng định dạng tốt nghiệp THPT từ năm 2025 và mẫu Bộ Công an năm 2026 để luyện tập. Cấu trúc thi năm 2027 cần đối chiếu với công bố chính thức. KA luyện từng phần thi Bộ Công an của bốn môn trên, chưa có Toán. Thời gian 180 phút dành cho toàn bài thi Bộ Công an.
 
 </details>
 
