@@ -29,6 +29,11 @@ public class Tests {
     [STAThread]
     public static void Main(string[] args) {
         System.Net.ServicePointManager.SecurityProtocol=System.Net.SecurityProtocolType.Tls12;
+        if(args.Contains("checksums")) {
+            var names=new[]{"Cai-KA.exe","KA-2027.zip","ka-assistant.zip"};
+            File.WriteAllLines("output/SHA256SUMS.txt",names.Select(n=>Package.Hash(File.ReadAllBytes(Path.Combine("output",n)))+"  "+n),Encoding.ASCII);
+            return;
+        }
         string temp=Path.Combine(Path.GetTempPath(),"KA-test-"+Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(temp);
         try {

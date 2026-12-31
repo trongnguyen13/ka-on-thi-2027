@@ -21,7 +21,7 @@ for /f "delims=" %%i in ('gh release list -R %REPO% --exclude-drafts --exclude-p
   powershell.exe -NoProfile -NonInteractive -Command "if ([version]$env:TAG.Substring(1) -le [version]$env:PRIOR.Substring(1)) { exit 1 }"
   if errorlevel 1 goto usage
 )
-powershell.exe -NoProfile -NonInteractive -Command "$ErrorActionPreference='Stop'; Get-FileHash -Algorithm SHA256 -LiteralPath 'output/Cai-KA.exe','output/KA-2027.zip','output/ka-assistant.zip' | ForEach-Object { $_.Hash.ToLowerInvariant() + '  ' + (Split-Path -Leaf $_.Path) } | Set-Content -LiteralPath 'output/SHA256SUMS.txt' -Encoding ASCII"
+output\Check-KA.exe checksums
 if errorlevel 1 exit /b 1
 gh release create %TAG% output/Cai-KA.exe output/KA-2027.zip output/ka-assistant.zip output/SHA256SUMS.txt --repo %REPO% --target %LOCAL_SHA% --latest --title "KA 2027 - %TAG%" --notes-file installer/RELEASE.md
 if errorlevel 1 exit /b 1
