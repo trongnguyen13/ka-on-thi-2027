@@ -1,4 +1,6 @@
-**KA 2.1 · Ôn Toán 12 Tập hai**
+**KA 2.1.1 · Thống nhất tên hiển thị môn Toán**
+
+Tên hiển thị trong Codex là **KA · Toán 12**. Lệnh `$ka-toan` vẫn giữ nguyên. Phần mô tả ghi phạm vi Tập hai, Bài 11–19. Nếu đã cài skill riêng và muốn cập nhật tên, tải lại gói Toán.
 
 Gõ `$ka-assistant Cho em ôn Toán Bài 18` hoặc chọn **9** trong menu. Gia sư hỗ trợ Bài 11–19 theo Kết nối tri thức, gồm 27 câu KA tự soạn, luyện từng bước, chữa lỗi và thực hành GeoGebra. Hai trang HTML và phòng thi tính giờ tiếp tục phục vụ Văn, Anh, Sử, Địa.
 
