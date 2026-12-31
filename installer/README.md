@@ -67,3 +67,9 @@ Với môi trường phát triển có Python, Playwright và Edge, chạy `pyth
 ## Kiểm thử macOS
 
 Trên macOS, chạy `/bin/bash installer/test_mac.sh` ở gốc dự án. Thử trong thư mục cá nhân tạm, mô phỏng bản phát hành, dựng ứng dụng và lối tắt thật, kiểm tra cài lại, cập nhật, giữ nguyên khi lỗi và không hạ cấp. GitHub Actions chạy trên cả Apple Silicon và Intel. Khi phát hành, kiểm tra thêm bộ cài công khai khớp mã nguồn và cài từ GitHub trong tài khoản tạm.
+
+## Kiểm tra ChatGPT Desktop
+
+`python -B installer/test_math.py` kiểm tra thêm các mã mở phòng THPT (TM, TV, TA, TS, TD), từng phần Bộ Công an (CV, CA, CS, CD), LOG, lời nhắn khởi động, lọc hồ sơ, tóm tắt và truy vấn Python. `KA.py --room TM` mở trang chọn Toán trong chế độ Python. `KA.py --progress` nhận một mã qua đầu vào chuẩn và trả JSON tổng hợp, có thể thêm mã phòng để giới hạn kết quả. Các bài thử không đăng nhập hoặc thay đổi tài khoản ChatGPT.
+
+Khi kiểm tra thủ công trên ChatGPT Desktop, dùng mã giả và cuộc trò chuyện riêng, xác nhận công cụ có quyền dùng máy. Thử các câu trong [hướng dẫn](../ChatGPT/KA-Desktop.txt), kiểm tra phòng thi dừng ở màn hình chọn môn. Từ chối quyền để kiểm tra cách chuyển sang học bằng tệp.

@@ -20,6 +20,7 @@ def exercise(page, url):
     page.click('#start')
     page.wait_for_selector('#q21')
     assert page.locator('article').count() == 22
+    assert not page.is_visible('#desktopKA')
     assert page.locator('#time').inner_text().startswith('01:2') or page.inner_text('#time') == '01:30:00'
     assert not page.locator('.explain').count()
     assert page.evaluate("active.deadline-active.start===5400000 && validMath(active)")
@@ -72,6 +73,84 @@ def exercise(page, url):
     return page.evaluate("records()")
 
 
+def check_desktop(page,url):
+    for k in KA.FORMATS:
+        page.goto(url+'#'+k)
+        page.wait_for_selector('[data-sub='+k[1]+'].chosen')
+        assert page.evaluate('kind+subject')==k
+        assert not page.evaluate('active')
+    page.goto(url+'#CHATGPT')
+    page.reload()
+    assert page.locator('#desktopKA').evaluate('el=>el.open')
+    assert page.text_content('#kaIntro')==(KA.ROOT/'ChatGPT/Bat-dau-KA.txt').read_text(encoding='utf-8').strip()
+    page.click('#kaConnect')
+    page.wait_for_function("document.getElementById('kaConnectStatus').textContent.length>0")
+    page.click('#chatLog')
+    assert not page.input_value('#name')
+    assert page.is_disabled('#kaReport')
+    page.goto(url+'#LOG')
+    page.reload()
+    assert not page.input_value('#name')
+    page.fill('#name','TestMath')
+    page.click('#kaReport')
+    summary=page.input_value('#kaText')
+    assert '10/10' in summary and '+9 điểm' in summary and '2 bài có điểm' in summary
+    assert 'TestMath' not in summary and 'answers' not in summary
+    page.click('#kaCopyScore')
+    page.wait_for_function("document.getElementById('kaScoreStatus').textContent.length>0")
+    page.select_option('#fil','TV')
+    assert not page.locator('#kaText').count()
+    page.click('#kaReport')
+    assert 'Chưa có bài' in page.inner_text('#kaShare')
+    page.select_option('#fil','TM')
+    page.click('#kaReport')
+    page.fill('#name','Another')
+    assert not page.locator('#kaText').count()
+    page.click('#kaReport')
+    assert 'Chưa có bài' in page.inner_text('#kaShare')
+    page.fill('#name','TestMath')
+    page.select_option('#fil','*')
+    page.evaluate("""()=>{
+      let sample=structuredClone(records()[0]);
+      sample.answers[0]='private input';
+      sample.questions[0].skill='PRIVATE_KEY';
+      sample.questions[0].q='private text';
+      sample.questions[0].why='private answer';
+      const text=kaSummary([sample]);
+      if(text.toLowerCase().includes('private')||!text.includes('Cần thêm'))throw Error('privacy');
+      sample.end=0;
+      if(kaSummary([sample]))throw Error('draft');
+      sample.k='TV';sample.end=2;sample.review=null;
+      if(kaSummary([sample]))throw Error('ungraded')
+    }""")
+    print('PASS nine rooms, starter, history, filtering and safe summary',url.split(':')[0])
+
+
+def check_progress(saved):
+    import subprocess,os
+    assert KA.progress('Another')==KA.progress('TestMath','TV')=={}
+    record=copy.deepcopy(saved[0])
+    record['person']='Another'
+    record['id']='b'*32
+    record['answers'][0]='DO-NOT-SHARE'
+    (KA.FOLDER/(record['id']+'.json')).write_text(json.dumps(record),encoding='utf-8')
+    assert KA.progress('Another')['TM']['count']==1
+    assert KA.progress('TestMath')['TM']['count']==2
+    home=KA.FOLDER/'profile'
+    folder=home/'KA-2027/Bai-kiem-tra'
+    folder.mkdir(parents=True)
+    for r in [record,*saved]:
+        (folder/(r['id']+'.json')).write_text(json.dumps(r),encoding='utf-8')
+    (folder/('c'*32+'.json')).write_text('{bad',encoding='utf-8')
+    cmd=[sys.executable,'-X','utf8','-B',str(KA.ROOT/'KA.py'),'--progress','TM']
+    raw=subprocess.check_output(cmd,input=b'TestMath\n',env=dict(os.environ,HOME=str(home),USERPROFILE=str(home)))
+    data=json.loads(raw)
+    assert 'TestMath' not in str(raw) and 'DO-NOT-SHARE' not in str(raw) and 'answers' not in str(raw)
+    assert [v['score'] for v in data['TM']['recent']]==[10,1]
+    assert KA.progress('TestMath','TM')==data
+    print('PASS private, profile-scoped Python CLI')
+
+
 def check_generator(page):
     print(page.evaluate("""()=>{
         let bank=mathBank(), keys=new Set(),h=[];
@@ -120,10 +199,13 @@ def main():
             assert len(list(KA.FOLDER.glob('*.json')))==2
             for r in saved:
                 assert json.loads((KA.FOLDER/(r['id']+'.json')).read_text(encoding='utf-8'))==r
+            check_desktop(page,url)
+            check_progress(saved)
             print('PASS Python save, resume, auto-submit, score and progress')
             page.set_viewport_size({'width':360,'height':800})
             local=(KA.ROOT/'Kiem-tra.html').as_uri()
             exercise(page,local)
+            check_desktop(page,local)
             assert page.evaluate('document.documentElement.scrollWidth<=360')
             def restore(records):
                 page.set_input_files('#restore',{'name':'math.json','mimeType':'application/json',

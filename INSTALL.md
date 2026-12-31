@@ -2,7 +2,7 @@
 
 **Gửi cho ChatGPT Desktop hoặc Codex đang làm việc trên máy của em**
 
-> Cài KA từ https://github.com/trongnguyen13/ka-on-thi-2027 giúp em, kiểm tra lối tắt và các skill sau khi cài.
+> Cài KA từ https://github.com/trongnguyen13/ka-on-thi-2027 giúp em, kiểm tra lối tắt và các skill sau khi cài rồi làm gia sư KA ngay trong cuộc trò chuyện này.
 
 Nếu đang nói về việc cài KA, chỉ cần dán [liên kết kho](https://github.com/trongnguyen13/ka-on-thi-2027). Nếu chỉ gửi link trong cuộc trò chuyện mới, trợ lý có thể hỏi em muốn cài hay tìm hiểu. Em không cần tự tải ZIP hoặc gõ lệnh. Khi ứng dụng hỏi quyền, xem kỹ nguồn và chỉ đồng ý nếu em muốn cài.
 
@@ -47,6 +47,10 @@ Trong thư mục bài học, kiểm tra `Kiem-tra.html`, `Hoc-va-tu-kiem.html` v
 Mở lại Codex rồi gõ `$ka-assistant`. Bộ cài dùng `~/.agents/skills`. Khi trùng tên, chọn **Mở thư mục KA** trong ứng dụng rồi mở thư mục này thành dự án Codex. Gói có ka-assistant, ka-van, ka-anh, ka-su, ka-dia, ka-cand và ka-planner. Học Toán qua mục 9 của `$ka-assistant`. Lệnh `$ka-toan` riêng là [gói tùy chọn cập nhật thủ công](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip).
 
 ## ChatGPT Desktop
+
+Sau khi xác nhận cài đặt, nếu em muốn học ngay, dùng phiên hiện tại đọc `ChatGPT/KA-Desktop.txt` và `ChatGPT/Gia-su-2027.txt` trong thư mục bài học. Giữ ngữ cảnh cho các câu tiếp theo. Nêu ngắn gọn cách gọi “Mở KA”, “KA, thi thử Toán” hoặc “KA, hôm nay em nên học gì?”. Nếu em đã nêu môn học thì vào bài ngay. Khi chỉ muốn học trong chat và chưa cài trên máy, dùng [hướng dẫn Desktop](ChatGPT/KA-Desktop.txt) và [học liệu](ChatGPT/Gia-su-2027.txt) có thể truy cập từ kho. Không mở hay cài nếu chưa có yêu cầu.
+
+Với chat mới, em có thể sao chép [lời nhắn khởi động](ChatGPT/Bat-dau-KA.txt) vào hướng dẫn của dự án riêng trong ChatGPT. Gói cài không tự sửa tài khoản hay cài đặt ChatGPT. Nếu đã dùng KA 2.4, mở biểu tượng KA để cập nhật trước. Nếu không thể xem dữ liệu trên máy, chọn **Lịch sử → Tóm tắt cho ChatGPT** và tự dán phần em muốn gửi. Đọc [hướng dẫn 7 câu lệnh](README.md).
 
 Bộ cài hoạt động trên máy. Để học trong ChatGPT, nhờ trợ lý đọc `ChatGPT/Gia-su-2027.txt` từ thư mục KA hoặc đính kèm tệp này. Tài khoản hỗ trợ Skills có thể chọn **Plugins → Skills → Add → Upload from your computer** để nhập [ka-assistant.zip](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) sau bước kiểm tra của ChatGPT. Gói nhập vào tài khoản cần cập nhật thủ công.
 

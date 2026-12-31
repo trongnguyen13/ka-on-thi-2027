@@ -45,6 +45,15 @@ public class Tests {
             Check(mac.SequenceEqual(File.ReadAllBytes("installer/Cai-KA.command")) &&
                 Encoding.UTF8.GetString(mac).StartsWith("#!/bin/bash\n") && !mac.Contains((byte)13),"Mac release is exact LF source");
             string tag=Encoding.UTF8.GetString(Window.Resource("version")).Trim();
+            var desktop=payload["ChatGPT/KA-Desktop.txt"];
+            var starter=Encoding.UTF8.GetString(payload["ChatGPT/Bat-dau-KA.txt"]).Trim();
+            Check(desktop.SequenceEqual(payload[".agents/skills/ka-assistant/references/ka-desktop.md"]) &&
+                new[]{"Kiem-tra.html","Hoc-va-tu-kiem.html"}.All(page=>Encoding.UTF8.GetString(payload[page]).Contains(starter)) &&
+                File.Exists("output/ka-assistant.zip"),"same Desktop starter in both pages and tutor routing");
+            using(var tutor=new ZipArchive(File.OpenRead("output/ka-assistant.zip"),ZipArchiveMode.Read)) {
+                using(var stream=tutor.GetEntry("ka-assistant/ChatGPT/KA-Desktop.txt").Open())
+                    Check(Package.Read(stream,1000000).SequenceEqual(desktop),"ChatGPT upload includes latest Desktop guide");
+            }
             var policy=payload["ChatGPT/Cap-nhat.txt"];
             Check(policy.SequenceEqual(payload[".agents/skills/ka-assistant/references/cap-nhat.md"]),"same review guidance for both clients");
             // Older Windows versions accept seven top-level skill names. Keep math reachable from that package.

@@ -12,14 +12,42 @@
 .thpt button:last-child{grid-column:1/-1}
 @media(min-width:930px){.grid.thpt{grid-template-columns:repeat(5,minmax(0,1fr))}.thpt button:last-child{grid-column:auto}.thpt button{display:flex;flex-direction:column;padding:14px;align-items:flex-start}.thpt button.chosen{padding:13px}}
 @media(max-width:600px){.mathInfo div{font-size:14px}.mathInfo{grid-template-columns:1fr}}
+#desktopKA{margin:0 0 16px;border:1px solid #bed6d1;background:#fff;border-radius:14px;padding:12px 16px;color:#194740;font-size:15px;line-height:1.55}
+#desktopKA summary{font-weight:650;cursor:pointer}#desktopKA a{color:#085c54;text-decoration:underline}
+#desktopKA button,#kaCopyScore{background:#124841;color:#fff;border:none;cursor:pointer;padding:10px 14px;border-radius:10px;font-weight:600}
+#desktopKA #kaIntro,#kaText{overflow-wrap:anywhere;display:block;width:100%;box-sizing:border-box;font:inherit;font-size:14px;border:1px solid #b4cfc8;border-radius:9px;padding:10px;margin:10px 0;background:#f6faf9;color:#123c37;resize:vertical}
+#desktopKA[hidden]{display:none}@media print{#desktopKA,#kaShare{display:none}}
 </style></head><body>
 <header><div class="wrap"><div><b>KA</b> Phòng kiểm tra · Lớp 12</div><span id="mode"></span></div></header>
 <main>
-<details id="fresh"><summary><strong>KA v2.4.0</strong> · Kết nối tri thức với cuộc sống · <span id="ageKA">SGK 2026–2027 · Rà soát chương trình 31/12/2026</span></summary>
+<details id="fresh"><summary><strong>KA v2.5.0</strong> · Kết nối tri thức với cuộc sống · <span id="ageKA">SGK 2026–2027 · Rà soát chương trình 31/12/2026</span></summary>
 <p>Đề Toán do KA biên soạn theo cả hai tập Toán 12 (Bài 1–19). Góc tự học có 77 bài và phần ôn của Ngữ văn, Tiếng Anh 12 – Global Success, Lịch sử và Địa lí. Phần Toán hiện chỉ có ở mục tốt nghiệp THPT. Đối chiếu mục lục và trang mở đầu theo bản NXB. Bản ghi âm Tiếng Anh đang chờ kiểm chứng. Đề luyện theo định dạng THPT từ 2025 và mẫu Bộ Công an 2026. Đối chiếu thông báo năm thi trước khi dùng thời lượng và thang điểm.</p>
 <p><a href="https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-3588-qd-bgddt-ve-bo-sach-giao-khoa-giao-duc-pho-thong-su-dung-thong-nhat-toan-quoc-119251227145448874.htm" target="_blank" rel="noopener noreferrer">Bộ sách áp dụng</a> · <a href="https://xaydungchinhsach.chinhphu.vn/thong-bao-ve-su-dung-sach-giao-khoa-trong-nam-hoc-20262027-119260501091719617.htm" target="_blank" rel="noopener noreferrer">Thông báo về SGK</a> · <a href="https://congbao.chinhphu.vn/tai-ve-van-ban-so-17-2025-tt-bgddt-46255-59050?format=pdf" target="_blank" rel="noopener noreferrer">Chương trình điều chỉnh</a> · <a href="https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest" target="_blank" rel="noopener noreferrer">Tải bản KA mới</a></p>
 <button type="button" id="checkKA">Kiểm tra phiên bản KA</button> <span id="statusKA" role="status"></span>
 <p>Mở <b>KA On thi 2027</b> trên Windows hoặc MacBook để nhận cập nhật. Với skill nhập riêng vào ChatGPT, hãy nhập lại gói mới. Khi chưa kiểm chứng được số liệu hoặc quy định mới, em vẫn có thể luyện kĩ năng.</p></details>
+<details id="desktopKA">
+<summary>Học cùng ChatGPT Desktop</summary>
+<p>Dán lời nhắn dưới đây vào ChatGPT Desktop. Nếu thấy hai thẻ Chat và Work, chọn Work để thao tác trên máy. Muốn dùng lại trong chat mới, lưu lời nhắn vào hướng dẫn của một dự án KA riêng.</p>
+<div id="kaIntro" tabindex="0" role="textbox" aria-readonly="true" aria-label="Lời nhắn cho ChatGPT">Hãy làm gia sư KA 12 cho em. Khi em gọi KA, hãy dùng thư mục KA đã cài trên máy. Trên Windows tìm %LOCALAPPDATA%\KA-On-Thi-2027\KA, trên macOS tìm ~/Library/Application Support/KA-On-Thi-2027/current/KA. Đọc ChatGPT/KA-Desktop.txt và ChatGPT/Gia-su-2027.txt trong đó. Chỉ xem kết quả khi em yêu cầu và xác định đúng mã của em. Nếu không có quyền đọc máy, hãy dùng tệp em gửi. KA, em muốn học.</div>
+<button type="button" id="kaConnect">Sao chép lời nhắn</button> <span id="kaConnectStatus" role="status"></span>
+<p>Thử nhắn “KA, ôn Văn”, “KA, thi thử Toán” hoặc “KA, hôm nay em nên học gì?”. Nếu không có quyền thao tác trên máy, em có thể gửi tệp <b>ChatGPT/Gia-su-2027.txt</b> và học liệu môn cần ôn.</p>
+<a id="chatLog" href="Kiem-tra.html#LOG">Xem lịch sử và tạo tóm tắt điểm cho ChatGPT →</a>
+</details>
+<script>
+async function kaCopy(source,status){
+ const box=document.getElementById(source),msg=document.getElementById(status);
+ try{await navigator.clipboard.writeText(box.value??box.textContent);msg.textContent='Đã sao chép. Dán vào ChatGPT Desktop.'}
+ catch{
+  box.focus();
+  if(box.select)box.select();else{
+   const range=document.createRange(),sel=getSelection();
+   range.selectNodeContents(box);sel.removeAllRanges();sel.addRange(range)
+  }
+  msg.textContent='Đã chọn văn bản. Nhấn Ctrl+C hoặc ⌘C rồi dán vào ChatGPT.'}
+}
+document.getElementById('kaConnect').onclick=()=>kaCopy('kaIntro','kaConnectStatus');
+if(location.hash.toUpperCase()==='#CHATGPT')document.getElementById('desktopKA').open=true;
+</script>
 <div id="alert" role="alert" class="note danger"></div><div id="content">Đang mở sổ bài làm…</div><footer class="muted">Đề luyện gồm câu do KA soạn và câu chọn từ tài liệu được cung cấp, theo <a target="_blank" rel="noopener" href="https://xaydungchinhsach.chinhphu.vn/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-11923122912242127.htm">định dạng THPT từ 2025</a>, <a target="_blank" rel="noopener" href="https://xaydungchinhsach.chinhphu.vn/cau-truc-de-thi-tot-nghiep-thpt-tu-nam-2025-119240308200554932.htm">cách tính điểm</a> và <a target="_blank" rel="noopener" href="https://cdcsnd1.bocongan.gov.vn/print/14902/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cand-nam-2026">mẫu Bộ Công an 2026</a>. Điểm dùng để ôn tập. Đã đối chiếu <a target="_blank" rel="noopener" href="https://hvcsnd.bocongan.gov.vn/thong-tin-tuyen-sinh-nam-hoc-2027-2028-14717">mã môn năm 2027</a>. Cần kiểm tra lại thời lượng, cấu trúc và thang điểm khi có mẫu mới.</footer></main>
 <dialog id="modal"><h2 id="mt"></h2><div id="msg"></div><div class="actions"><button id="back">Quay lại</button><button class="go" id="ok">Xác nhận</button></div></dialog>
 <script>
@@ -675,8 +703,10 @@ function modal(title,msg,ok,fn){$('mt').textContent=title;$('msg').innerHTML=msg
 const local=location.protocol==='file:', token='__SESSION__', scope='KA-exams-v1';
 let db,all=[],active=null,timer,writer=Promise.resolve(),busy=false,submitting=false;
 let code=location.hash.slice(1).toUpperCase(),subject=({VA:'V',VH:'V',AN:'A',AR:'A',SU:'S',DL:'D'})[code.slice(0,2)]||'V',kind='T',person='',filter='*';
-if(code==='TM'||/^T(0[1-9]|1\d)$/.test(code)){
- subject='M';if(code==='TM')code='';
+const logRequest=code==='LOG';
+if(Object.hasOwn(types,code)){kind=code[0];subject=code[1];code=''}
+else if(/^T(0[1-9]|1\d)$/.test(code)){
+ subject='M';
 }else if(!/^(VA|VH|AN|AR|SU|DL)\d\d$/.test(code))code='';
 if(['DL28','DL32'].includes(code))code='DL26';
 async function api(path,data){
@@ -696,7 +726,7 @@ function records(){return all.filter(x=>x.person===person)}
 function content(s){$('content').innerHTML=s;window.scrollTo(0,0)}
 function setName(){person=$('name').value.trim().slice(0,40);try{localStorage.setItem(scope,person)}catch{}historyPanel()}
 function home(){
- $('fresh').hidden=false;
+ $('fresh').hidden=$('desktopKA').hidden=false;
  clearInterval(timer);active=null;warning();
  let k=kind+subject,ct=types[k],c=kind==='C';
  content('<div class="row"><h1>Kiểm tra sau ôn tập</h1><a href="Hoc-va-tu-kiem.html">Về góc tự học ↗</a></div>'+
@@ -708,7 +738,7 @@ function home(){
  (code?'<p>Vừa ôn <b>'+E(k==='TM'?nameOf(code):code)+'</b>. Đề vẫn kiểm tra toàn môn hoặc phần đã chọn.</p>':'')+
  '<p class="muted">Mẫu luyện THPT từ 2025 · Bộ Công an 2026. Chưa xác nhận toàn bộ cấu trúc năm 2027. KA đối chiếu lịch sử của em với kho đề mở rộng, ưu tiên phần em cần cải thiện và giữ đủ cấu trúc. Khi hết câu mới ở một dạng, KA chọn lại câu đã gặp từ lâu và ghi rõ số câu ôn lại.</p>'+
  '<div id="plan" class="note"></div><div id="shareBox"></div><div class="row"><button id="start" class="go">Bắt đầu làm bài →</button><a href="#log" id="toLog">Xem lịch sử ↓</a></div></section>'+
- '<div class="muted">'+(local?'Bản ngoại tuyến lưu trong trình duyệt và tải bản sao khi nộp. Hãy giữ bản sao trước khi đổi máy, đổi trình duyệt hay xóa dữ liệu. Muốn lưu thẳng vào thư mục và chấm Văn bằng Codex, mở Mo-KA.cmd trên Windows.':'Mỗi lượt được lưu riêng trong thư mục KA-2027/Bai-kiem-tra của tài khoản Windows. Giữ cửa sổ chạy KA mở khi làm bài. Chỉ gửi bài Văn cho Codex khi em chọn chấm.')+'</div><section id="log"></section>');
+ '<div class="muted">'+(local?'Bản ngoại tuyến lưu trong trình duyệt và tải bản sao khi nộp. Hãy giữ bản sao trước khi đổi máy, đổi trình duyệt hay xóa dữ liệu. Muốn lưu thẳng vào thư mục và chấm Văn bằng Codex, mở Mo-KA.cmd trên Windows hoặc chạy python3 -B KA.py trên Mac.':'Mỗi lượt được lưu riêng trong thư mục KA-2027/Bai-kiem-tra của tài khoản trên máy. Giữ cửa sổ chạy KA mở khi làm bài. Chỉ gửi bài Văn cho Codex khi em chọn chấm.')+'</div><section id="log"></section>');
  $('name').oninput=setName;$('th').onclick=()=>{kind='T';home()};$('ca').onclick=()=>{if(subject==='M'){subject='V';code=''}kind='C';home()};
  document.querySelectorAll('[data-sub]').forEach(b=>b.onclick=()=>{if(subject!==b.dataset.sub)code='';subject=b.dataset.sub;home()});
  $('start').onclick=()=>{if(person!==$('name').value.trim())setName();begin(k)};$('toLog').onclick=e=>{e.preventDefault();$('log').scrollIntoView()};historyPanel()
@@ -724,6 +754,38 @@ function sharing(){
  if(!$('shareBox'))return;
  $('shareBox').innerHTML=r?'<label class="note"><input type="checkbox" id="share" checked> Dùng chung đồng hồ với phần '+subjects[r.k[1]]+' vừa làm, kết thúc lúc '+date(r.deadline)+'. Bỏ chọn nếu bắt đầu buổi khác.</label>':'';
 }
+// Only share generated labels and aggregate grades for one profile. Never serialize exam records here.
+function kaSummary(rows){
+ const lines=['KA · Kết quả học tập · Chỉ các bài đã có điểm'];
+ const kinds=Object.keys(types);
+ for(const k of kinds){
+  const done=rows.filter(r=>r.k===k && r.end && grade(r)).sort((a,b)=>b.start-a.start);
+  if(!done.length)continue;
+  const recent=done.slice(0,5),marks=recent.map(r=>sum(grade(r))),max=types[k][2];
+  const delta=marks.length>1?sum([marks[0],-marks[1]]):null;
+  const weak=profile(k,done).weak.slice(0,3).map(({skill:s})=>{
+   if(typeof s!=='string')return '';
+   return /^(T0[1-9]|T1[0-9])$/.test(s)||Object.hasOwn(NAMES,s)||Object.hasOwn(K.map,s)?nameOf(s):''
+  }).filter(Boolean);
+  lines.push('',label(k)+' · '+done.length+' bài có điểm · Thang '+max,
+   'Gần nhất '+F(marks[0])+'/'+max+' ngày '+new Date(done[0].start).toLocaleDateString('vi-VN')+
+    (delta===null?' · Cần thêm một bài để so sánh.':' · So với lần trước '+(delta>0?'+':'')+F(delta)+' điểm.'),
+   'Điểm từ cũ đến mới (tối đa 5 bài) · '+marks.reverse().map(F).join(' → '),
+   weak.length?'Nên ôn · '+weak.join(' / '):'Chưa xác định được chủ đề cần ưu tiên.');
+ }
+ return lines.length>1?lines.join('\n'):''
+}
+function kaShare(){
+ const text=kaSummary(records().filter(r=>filter==='*'||r.k===filter));
+ const box=$('kaShare');
+ if(!text){box.textContent='Chưa có bài đã chấm với mã và bộ lọc này.';return}
+ box.innerHTML='<p><b>Kiểm tra trước khi chia sẻ</b> · Chỉ có điểm và gợi ý của mã đang chọn. Không kèm mã, đề, đáp án hay bài viết. Chưa gửi dữ liệu đi.</p>'+
+ '<textarea id="kaText" aria-label="Tóm tắt điểm để gửi ChatGPT" rows="8" readonly></textarea>'+
+ '<button id="kaCopyScore">Sao chép tóm tắt</button> <span id="kaScoreStatus" role="status"></span>'+
+ '<p>Dán vào ChatGPT rồi nhắn “KA, hôm nay em nên học gì?”.</p>';
+ $('kaText').value=text;
+ $('kaCopyScore').onclick=()=>kaCopy('kaText','kaScoreStatus')
+}
 function historyPanel(){
  sharing();if($('plan'))$('plan').innerHTML=planHTML(kind+subject,records());
  let current=records().find(r=>!r.end&&r.k===kind+subject);
@@ -733,8 +795,10 @@ function historyPanel(){
  '<div class="note"><b>'+label(key)+'</b> · '+done.length+' bài có điểm'+(delta===null?' · Cần hai lượt để so sánh.':' · So với lần trước '+(delta>0?'+':'')+F(delta)+' điểm')+
  done.slice(0,5).reverse().map(r=>'<div class="row"><small>'+date(r.start)+' · '+score(r)+'</small><meter min="0" max="'+types[key][2]+'" value="'+sum(grade(r))+'"></meter></div>').join('')+'</div>'+
  (rows.length?rows.map(r=>'<div class="hist row"><div><b>'+label(r.k)+'</b><br><small>'+date(r.start)+' · '+r.id.slice(-8)+(r.code?' · '+E(r.code):'')+'</small></div><span class="pill '+(!r.end||!grade(r)?'amber':'')+'">'+score(r)+'</span><button data-test="'+r.id+'">'+(r.end?'Xem lại':'Tiếp tục')+'</button></div>').join(''):'<p>Chưa có bài với mã và bộ lọc này.</p>')+
+ '<div class="actions"><button id="kaReport" '+(!person?'disabled':'')+'>Tóm tắt cho ChatGPT</button></div><div id="kaShare" aria-live="polite"></div>'+
  '<div class="actions"><button id="backup" '+(!own.length?'disabled':'')+'>Sao lưu tất cả lượt của em</button><label class="btn">Nhập bản sao<input hidden type="file" id="restore" accept=".json"></label></div><small>Tệp sao lưu chứa nội dung bài làm. Chỉ dùng tệp của em. Không nhập đè lượt đã có.</small>';
  $('fil').onchange=e=>{filter=e.target.value;historyPanel()};
+ $('kaReport').onclick=kaShare;
  $('backup').onclick=()=>download(own,'KA-lich-su-'+Date.now());
  $('restore').onchange=restore;
  document.querySelectorAll('[data-test]').forEach(b=>b.onclick=()=>openTest(all.find(r=>r.id===b.dataset.test)))
@@ -791,7 +855,7 @@ function solution(r,q,i,v){
  return '<div class="note '+(good?'':'danger')+'"><b>'+F(val)+' / '+F(q.max)+' điểm</b> · '+E(nameOf(q.skill||q.tag))+(q.reused?' · Ôn lại':'')+(marked(q,x)?'':' · Chưa trả lời đủ')+'<br>'+answer+(q.ref?'<div><small>Liên hệ ôn tập · '+E(q.ref)+'</small></div>':'')+'</div>'
 }
 function openTest(r){
- $('fresh').hidden=!r.end;
+ $('fresh').hidden=$('desktopKA').hidden=!r.end;
  clearInterval(timer);active=r;kind=r.k[0];subject=r.k[1];warning();let v=r.end?grade(r):null,qs=r.questions;
  if(!r.end&&Date.now()>=r.deadline)return finish(true);
  let body='',part='',passage='';
@@ -870,7 +934,20 @@ function writing(r){
 (async()=>{try{
  if(local)await initDB();$('mode').textContent=local?'Lưu trên trình duyệt':'Lưu trên máy';
  await loadAll();await expire();try{person=localStorage.getItem(scope)||''}catch{}
- home();
+ function showLog(){
+  if(active && !active.end)return;
+  person='';filter='*';home();
+  $('name').focus();
+  warning('Nhập mã của em, chọn Xem lịch sử rồi bấm Tóm tắt cho ChatGPT. Không cần mở bài thi.');
+ }
+ if(logRequest)showLog();else home();
+ $('chatLog').onclick=e=>{e.preventDefault();$('desktopKA').open=false;showLog()};
+ window.addEventListener('hashchange',()=>{
+  if(active&&!active.end)return;
+  const next=location.hash.slice(1).toUpperCase();
+  if(next==='LOG')showLog();
+  else if(Object.hasOwn(types,next)){kind=next[0];subject=next[1];filter='*';code='';home()}
+ });
  setInterval(async()=>{if(!active&&!busy&&all.some(r=>!r.end&&Date.now()>=r.deadline)){try{await expire();historyPanel()}catch(e){warning(e.message)}}},2000)
 }catch(e){warning('Không mở được sổ bài làm. '+e.message);$('content').textContent='Hãy mở Mo-KA.cmd hoặc dùng trình duyệt cho phép lưu dữ liệu.'}})()
 

@@ -174,7 +174,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.send({'error':msg})
         self.send(out)
 
-def run():
+def run(room=""):
     FOLDER.mkdir(exist_ok=True,parents=True)
     try:
         server=ThreadingHTTPServer(('127.0.0.1',18727),Handler)
@@ -183,7 +183,7 @@ def run():
         return
     url='http://127.0.0.1:18727/'
     print(url,'\nThu muc bai lam:',FOLDER,'\nGiu cua so nay mo khi lam bai. Ctrl+C de dung.')
-    webbrowser.open(url)
+    webbrowser.open(url+('#'+room if room else ''))
     try:
         server.serve_forever()
     except KeyboardInterrupt:
@@ -191,5 +191,72 @@ def run():
     finally:
         server.server_close()
 
+# A read-only interface for the desktop tutor. Return no names, files, free text or answers.
+TOPICS = set("Article Tense Relative Phrase Verb Form Part Prep Passive Link Compare Sound Stress "
+             "Order Cloze Fact Infer Main Word Insert Ref Grammar Find Explain Connect Paragraph Essay "
+             "Argument Evidence Counter Action Choice".split())
+TOPICS.update(f'{prefix}{n:02}' for prefix,last in [('T',19),('SU',17),('DL',35),('AN',10),('VA',9)]
+              for n in range(1,last+1))
+
+def progress(person, only=None):
+    if not person or len(person)>40 or (only and only not in FORMATS):
+        raise ValueError('Invalid profile or exam')
+    grouped={}
+    for path in FOLDER.glob('*.json'):
+        if path.is_symlink() or not re.fullmatch('[a-f0-9]{32}',path.stem):
+            continue
+        try:
+            r=read_item(path)
+            if r['person']!=person or not r['end'] or not r.get('result'):
+                continue
+            k=r['k']
+            if only and k!=only:
+                continue
+            n,maximum,_=FORMATS[k]
+            if k.endswith('V') and not r.get('review'):
+                continue
+            if type(r['start']) is not int or not 0<r['start']<10**13:
+                continue
+            points=r['result']['points']
+            if not all(isinstance(a,list) and len(a)==n for a in (points,r['questions'],r['answers'])):
+                continue
+            missed=[]
+            for p,q,a in zip(points,r['questions'],r['answers']):
+                if type(p) not in (float,int) or type(q['max']) not in (float,int) or not 0<=p<=q['max']<=maximum:
+                    raise ValueError
+                key=q.get('skill') or q.get('tag')
+                if p<q['max'] and a.strip(' -') and key in TOPICS:
+                    missed.append(key)
+            if abs(sum(q['max'] for q in r['questions'])-maximum)>.001:
+                continue
+            grouped.setdefault(k,[]).append((r['start'],round(sum(points),2),missed))
+        except (OSError,ValueError,TypeError,AttributeError,KeyError,OverflowError):
+            continue
+    result={}
+    for k,rows in grouped.items():
+        rows.sort(key=lambda t:t[0],reverse=True)
+        topics={}
+        for _,_,missed in rows[:5]:
+            for key in missed:
+                topics[key]=topics.get(key,0)+1
+        result[k]={'max':FORMATS[k][1],'count':len(rows),
+                   'recent':[{'day':time.strftime('%Y-%m-%d',time.localtime(start/1000)),'score':s}
+                             for start,s,_ in rows[:5]],
+                   'topics':sorted(topics,key=topics.get,reverse=True)[:3]}
+    return result
+
+def main(args):
+    if not args:
+        return run()
+    if args[0]=='--progress' and len(args)<=2:
+        # Read the selected code on stdin so it is not written into the command line.
+        person=input().strip()
+        print(json.dumps(progress(person,args[1] if len(args)==2 else None),allow_nan=False))
+        return
+    if len(args)==2 and args[0]=='--room' and args[1] in (*FORMATS,'LOG'):
+        return run(args[1])
+    raise SystemExit('KA.py [--progress [exam] | --room exam]')
+
 if __name__=='__main__':
-    run()
+    import sys
+    main(sys.argv[1:])

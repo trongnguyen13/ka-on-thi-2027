@@ -52,6 +52,14 @@ test -f "$HOME/.agents/skills/ka-assistant/SKILL.md"
 test -L "$HOME/Desktop/KA On thi 2027.app"
 osadecompile "$base/KA On thi 2027.app" | grep -q -- '--update'
 echo 'PASS native app, shortcut, repeat installation and seven skills'
+study="$base/current/KA"
+cmp "$study/ChatGPT/KA-Desktop.txt" "$HOME/.agents/skills/ka-assistant/references/ka-desktop.md"
+test -s "$study/ChatGPT/Bat-dau-KA.txt"
+for page in Kiem-tra.html Hoc-va-tu-kiem.html; do
+    grep -q 'id="kaIntro"' "$study/$page"
+done
+test "$(printf 'MacTest\n' | python3 -X utf8 -B "$study/KA.py" --progress TM)" = '{}'
+echo 'PASS Desktop tutor, both pages and private progress CLI'
 release v2.10.0
 touch "$sandbox/break"
 reject --update

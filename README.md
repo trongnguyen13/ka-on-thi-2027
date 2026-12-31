@@ -2,6 +2,28 @@
 
 Ôn **Ngữ văn, Tiếng Anh, Lịch sử, Địa lí và Toán 12** theo bộ *Kết nối tri thức với cuộc sống*. Em có thể ôn từng bài, hỏi gia sư, thi thử tốt nghiệp THPT hoặc luyện từng phần thi đánh giá của Bộ Công an.
 
+## Học ngay trong ChatGPT Desktop · Windows và MacBook
+
+**Đã cài KA?** Mở biểu tượng **KA On thi 2027** một lần để nhận bản 2.5.0 hoặc mới hơn. Trong ChatGPT Desktop, nếu thấy hai thẻ Chat và Work, chọn **Work** để thao tác trên máy. Dán tin nhắn sau vào cuộc trò chuyện riêng.
+
+> KA, hãy tìm thư mục KA đã cài trên máy em. Trên Windows, tìm %LOCALAPPDATA%\KA-On-Thi-2027\KA. Trên Mac, tìm ~/Library/Application Support/KA-On-Thi-2027/current/KA. Đọc ChatGPT/KA-Desktop.txt và ChatGPT/Gia-su-2027.txt. KA, em muốn học.
+
+**Muốn ChatGPT nhớ cách tìm KA?** Dùng tiếp cuộc trò chuyện này, hoặc lưu [lời nhắn khởi động](ChatGPT/Bat-dau-KA.txt) trong hướng dẫn của một [dự án ChatGPT riêng](https://help.openai.com/en/articles/10169521-projects-in-chatgpt). Trong cả hai trang học, em cũng có thể chọn **Học cùng ChatGPT Desktop → Sao chép lời nhắn**. Tài khoản có chức năng Skills có thể nhập [gói gia sư](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) qua **Plugins → Skills → Add → Upload from your computer**.
+
+| Nhắn cho KA | Em sẽ làm gì? |
+| --- | --- |
+| Mở KA | Mở ứng dụng trên máy và kiểm tra phiên bản |
+| KA, em muốn học | Chọn trong 9 mục của 5 môn |
+| KA, ôn Văn bài 1 | Học ngay trong chat, trả lời từng câu rồi được chữa |
+| KA, thi thử Toán | Mở đúng phòng thi. Em tự bấm bắt đầu |
+| KA, xem kết quả học tập | Xem điểm và so sánh các lần thi cùng môn, cùng kỳ thi |
+| KA, hôm nay em nên học gì? | Nhận kế hoạch theo thời gian và các lỗi đã chia sẻ |
+| KA, cập nhật | Kiểm tra bản mới cho ứng dụng và học liệu trên máy |
+
+**Chia sẻ điểm** · Nhập đúng mã của em trong phòng thi, chọn **Xem lịch sử → Tóm tắt cho ChatGPT**. Chọn bộ lọc nếu chỉ muốn gửi một môn. Đọc trước, bấm **Sao chép tóm tắt** rồi dán vào chat. Không cần gửi tệp sao lưu. Với chế độ Python, em có thể cho phép trợ lý đọc điểm theo mã của mình. Không đưa kết quả vào dự án dùng chung.
+
+ChatGPT cần [quyền dùng máy](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) để mở ứng dụng hoặc đọc tệp. Nếu thiếu quyền, em vẫn học được bằng tệp đính kèm và mở phòng thi thủ công. Cài KA trên máy không tự thêm skill vào tài khoản ChatGPT. Gói đã nhập vào tài khoản cần cập nhật riêng.
+
 ## Cài qua ChatGPT Desktop hoặc Codex · Windows và MacBook
 
 **[Hướng dẫn cho trợ lý cài KA trên máy học sinh](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md)** · Đọc `INSTALL.md`, xác định hệ điều hành, kiểm tra bộ cài và xác nhận kết quả trên máy. Nếu chỉ nhận liên kết và chưa rõ ý định, hỏi em muốn cài KA hay học ngay.
@@ -17,7 +39,7 @@
 
 **Muốn gửi một tin nhắn duy nhất trong chat mới?** Dán cả dòng sau để nói rõ ý định ngay từ đầu.
 
-> Cài KA cho em từ https://github.com/trongnguyen13/ka-on-thi-2027 theo INSTALL.md rồi kiểm tra 7 skill và lối tắt.
+> Cài KA cho em từ https://github.com/trongnguyen13/ka-on-thi-2027 theo INSTALL.md, kiểm tra lối tắt và 7 skill, rồi bật gia sư KA trong cuộc trò chuyện này.
 
 ## Nếu trợ lý không có quyền thao tác trên máy
 
@@ -96,7 +118,7 @@ KA ưu tiên câu chưa gặp và phần em hay sai. Khi luyện nhiều, em có
 
 ## Học cùng gia sư trong ChatGPT hoặc Codex
 
-**ChatGPT** · Mở [tệp hướng dẫn](ChatGPT/Gia-su-2027.txt) và sao chép toàn bộ nội dung vào chat mới. Để gia sư tra đúng bài, gửi thêm tệp của môn em học. Chọn [Toán](ChatGPT/Kho-Toan.txt), [Ngữ văn](ChatGPT/Kho-Ngu-van.txt), [Tiếng Anh](ChatGPT/Kho-Tieng-Anh.txt), [Lịch sử](ChatGPT/Kho-Lich-su.txt) hoặc [Địa lí](ChatGPT/Kho-Dia-li.txt). Nếu đã cài KA, chọn **Mở thư mục KA** → **ChatGPT** để tìm các tệp này.
+**ChatGPT dùng tệp rời** · Mở [tệp hướng dẫn](ChatGPT/Gia-su-2027.txt) và sao chép toàn bộ nội dung vào chat mới. Để gia sư tra đúng bài, gửi thêm tệp của môn em học. Chọn [Toán](ChatGPT/Kho-Toan.txt), [Ngữ văn](ChatGPT/Kho-Ngu-van.txt), [Tiếng Anh](ChatGPT/Kho-Tieng-Anh.txt), [Lịch sử](ChatGPT/Kho-Lich-su.txt) hoặc [Địa lí](ChatGPT/Kho-Dia-li.txt). Nếu đã cài KA, chọn **Mở thư mục KA** → **ChatGPT** để tìm các tệp này.
 
 **Codex** · Mở lại Codex sau khi cài KA. Nếu dùng bản ZIP, giữ thư mục ẩn `.agents` và mở thư mục chứa `Kiem-tra.html` làm dự án. Em chỉ cần nhớ `$ka-assistant`.
 
