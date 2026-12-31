@@ -1,0 +1,4 @@
+interface:
+  display_name: "KA · Lịch sử 12"
+  short_description: "Học Lịch sử 12 Kết nối tri thức, luyện THPT và CAND"
+  default_prompt: "$ka-su Cho em ôn Bài 6 về Cách mạng tháng Tám theo SGK. Hỏi từng câu rồi đợi em trả lời."

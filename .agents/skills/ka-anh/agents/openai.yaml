@@ -1,0 +1,4 @@
+interface:
+  display_name: "KA · Tiếng Anh THPT"
+  short_description: "Ôn Global Success 12 theo Unit và luyện đề THPT"
+  default_prompt: "Dùng $ka-anh cho em ôn Unit 6 Global Success rồi luyện một câu sai khiến kiểu THPT."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "KA · Địa lí 12"
+  short_description: "Học Địa lí 12 Kết nối tri thức, luyện THPT và CA4"
+  default_prompt: "$ka-dia Em có 15 phút. Giúp em ôn cơ cấu kinh tế theo SGK và làm một câu tính tỉ trọng."

@@ -1,0 +1,52 @@
+# KA · Ôn thi lớp 12 năm 2027
+
+Ôn **Ngữ văn, Tiếng Anh, Lịch sử và Địa lí** cho kỳ thi tốt nghiệp THPT và từng phần của bài thi đánh giá Bộ Công an. KA có 7 skill cho Codex, hướng dẫn dùng với ChatGPT và phòng kiểm tra chạy trên máy của em.
+
+**[Tải trọn bộ KA (.zip)](https://github.com/trongnguyen13/ka-on-thi-2027/archive/refs/heads/main.zip)** · [Hướng dẫn chi tiết](BAT-DAU.md) · [Ngân hàng và nguồn tham khảo](Ngan-hang.md)
+
+## Bắt đầu trong 3 bước
+
+1. Tải ZIP ở trên và **giải nén toàn bộ** vào một thư mục riêng. Giữ cả thư mục ẩn `.agents`. Không chạy các tệp trực tiếp bên trong ZIP.
+2. Mở `Hoc-va-tu-kiem.html` bằng trình duyệt để ôn bài hoặc `Kiem-tra.html` để thi thử. Hai trang này chạy ngoại tuyến, không cần tài khoản GitHub, Codex hoặc Python.
+3. Chọn môn và kỳ thi, dùng một mã học sinh cố định rồi bấm **Bắt đầu làm bài**. Nếu còn bài dở cùng môn và kỳ thi, KA sẽ mở lại bài đó.
+
+Muốn lưu mỗi bài thành một tệp trên máy, dùng **một** trong các cách sau. Cần Python 3.10 trở lên.
+
+| Máy của em | Cách mở |
+|---|---|
+| Windows | Nhấp đúp `Mo-KA.cmd` và giữ cửa sổ KA mở trong lúc học. |
+| macOS hoặc Linux | Mở Terminal tại thư mục vừa giải nén, chạy `python3 -B KA.py`. Dùng Ctrl+C để dừng. |
+
+Nếu đã mở trang ngoại tuyến trước đó, xem cách chuyển lịch sử ở cuối trang này.
+
+## Dùng 7 skill trong Codex
+
+Mở **chính thư mục chứa README.md và Kiem-tra.html** làm dự án trong Codex. Các skill nằm trong [`.agents/skills/`](.agents/skills/). Không cần chép vào thư mục hệ thống hay chạy bộ cài. Nếu chưa thấy skill, kiểm tra thư mục ẩn đã được giải nén rồi khởi động lại Codex và tạo cuộc trò chuyện trong dự án này.
+
+Gõ thử
+
+> $ka-assistant Em đang học lớp 12. Hôm nay em có 30 phút và hay nhầm các mốc lịch sử. Cho em ôn theo từng câu, đợi em trả lời rồi mới chữa.
+
+| Gọi skill | Em muốn làm gì? |
+|---|---|
+| [$ka-assistant](.agents/skills/ka-assistant/SKILL.md) | Chọn bài, học tiếp hoặc mở phòng kiểm tra |
+| [$ka-planner](.agents/skills/ka-planner/SKILL.md) | Lập lịch và ôn lại lỗi |
+| [$ka-van](.agents/skills/ka-van/SKILL.md) | Đọc hiểu, viết đoạn và viết bài |
+| [$ka-anh](.agents/skills/ka-anh/SKILL.md) | Ôn Global Success, từ vựng, ngữ pháp và đọc hiểu |
+| [$ka-su](.agents/skills/ka-su/SKILL.md) | Học sự kiện, so sánh giai đoạn, phân tích tư liệu |
+| [$ka-dia](.agents/skills/ka-dia/SKILL.md) | Luyện địa lí Việt Nam, bảng số liệu và phép tính |
+| [$ka-cand](.agents/skills/ka-cand/SKILL.md) | Luyện Văn và Anh thi Bộ Công an. Với Sử, Địa CA4, dùng skill môn tương ứng. |
+
+Có thể xem thêm [hướng dẫn về vị trí skill trong Codex](https://developers.openai.com/codex/skills/). Nếu đã có bản KA cũ ở thư mục skill cá nhân, tránh cài thêm một bản cùng tên vào đó.
+
+## Dùng với ChatGPT
+
+Mở [Gia-su-2027.txt](ChatGPT/Gia-su-2027.txt), sao chép nội dung vào cuộc trò chuyện mới và chọn môn. [Thư mục ChatGPT](ChatGPT/) có phiếu luyện và tài liệu tra theo bài. Chỉ gửi bài chữa sau khi làm xong. Để thi tính giờ và lưu từng lượt, dùng phòng kiểm tra trên máy.
+
+## Đề thi, chấm điểm và lịch sử
+
+- KA ưu tiên câu chưa gặp và phần còn yếu. Kho câu hữu hạn, có thể gặp câu cũ khi luyện nhiều. Khi đó KA báo số câu ôn lại. Đề THPT đủ thời gian và cấu trúc môn. Với Bộ Công an, KA luyện từng phần của 4 môn, chưa có Toán. Mốc 180 phút dành cho toàn bài.
+- Anh, Sử, Địa có điểm ngay sau khi nộp. Với Văn, có thể tải bài để gửi chấm và nhập phiếu nhận xét. Tùy chọn chấm qua Codex CLI cần cài đặt, đăng nhập, kết nối mạng và xác nhận gửi đề cùng bài viết. Việc này có thể dùng hạn mức tài khoản.
+- Dùng biệt danh, tránh ghi thông tin cá nhân vào bài. Mã học sinh chỉ phân nhóm, không có tác dụng như mật khẩu. Các bài chạy qua Python nằm trong `KA-2027/Bai-kiem-tra` dưới thư mục cá nhân. Bản ngoại tuyến lưu riêng trong trình duyệt.
+- Trước khi đổi máy, trình duyệt, cách mở hoặc cập nhật bản mới, chọn **Sao lưu tất cả lượt của em**. Mở bản mới, chọn **Nhập bản sao** và dùng lại đúng mã. Không đưa tệp sao lưu hay bài làm cá nhân lên GitHub.
+- Kho đã tích hợp câu luyện và ngữ liệu. Các tệp Word, PDF, bản sách và dữ liệu học sinh không đi kèm. Các biểu mẫu hiện dùng để ôn luyện, cần đối chiếu công bố chính thức cho kỳ thi 2027. Nếu phát hiện câu chưa chính xác, hãy ghi lại môn, dạng câu và mã nguồn trong phần chữa bài.

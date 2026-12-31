@@ -1,0 +1,4 @@
+interface:
+  display_name: "KA · Ngữ văn THPT"
+  short_description: "Luyện đọc hiểu, viết và chữa bài theo từng đề Văn"
+  default_prompt: "Dùng $ka-van cho em làm từng câu đọc hiểu đề 1 và đợi em trả lời."

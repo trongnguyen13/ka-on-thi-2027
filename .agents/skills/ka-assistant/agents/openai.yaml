@@ -1,0 +1,4 @@
+interface:
+  display_name: "KA · Trợ lý ôn thi lớp 12"
+  short_description: "Ôn Văn, Anh, Sử, Địa cho tốt nghiệp THPT và thi Bộ Công an"
+  default_prompt: "$ka-assistant Hôm nay em có 20 phút. Cho em chọn bài ôn."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "KA · Thi Bộ Công an"
+  short_description: "Luyện nghị luận xã hội và tiếng Anh thi vào CAND"
+  default_prompt: "Dùng $ka-cand cho em làm phần tiếng Anh của bài luyện số 1 rồi giải thích lỗi sai."
