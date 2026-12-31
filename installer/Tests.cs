@@ -1,0 +1,99 @@
+using System;
+using System.IO;
+using System.IO.Compression;
+using System.Linq;
+using System.Text;
+using System.Drawing;
+
+namespace KA {
+public class Tests {
+    static void Check(bool condition,string title) {
+        if(!condition) throw new Exception("Failed: "+title);
+        Console.WriteLine("PASS "+title);
+    }
+    static void Reject(Action run,string title) {
+        bool rejected=false;
+        try {run();}catch(IOException){rejected=true;}catch(InvalidDataException){rejected=true;}
+        Check(rejected,title);
+    }
+    static byte[] Replace(byte[] bytes, string path, string value) {
+        using(var mem=new MemoryStream()) {
+            mem.Write(bytes,0,bytes.Length);mem.Position=0;
+            using(var z=new ZipArchive(mem,ZipArchiveMode.Update,true)) {
+                var old=z.GetEntry(path);if(old!=null)old.Delete();
+                if(value!=null)using(var w=new StreamWriter(z.CreateEntry(path).Open()))w.Write(value);
+            }
+            return mem.ToArray();
+        }
+    }
+    [STAThread]
+    public static void Main(string[] args) {
+        System.Net.ServicePointManager.SecurityProtocol=System.Net.SecurityProtocolType.Tls12;
+        string temp=Path.Combine(Path.GetTempPath(),"KA-test-"+Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(temp);
+        try {
+            var home=Path.Combine(temp,"Hoc sinh 12");
+            var local=Path.Combine(home,"Local");
+            byte[] initial=Window.Resource("bank");
+            var app=new Installer(local,home);
+            var cli=new Installer(Path.Combine(temp,"assist"),Path.Combine(temp,"ka-user"));
+            var cliDesktop=Path.Combine(temp,"desk");
+            Window.InstallFromRequest(cli,typeof(Tests).Assembly.Location,cliDesktop);
+            Window.InstallFromRequest(cli,typeof(Tests).Assembly.Location,cliDesktop);
+            Check(File.Exists(cli.Launcher) && File.Exists(Path.Combine(cliDesktop,"KA On thi 2027.lnk")) && Directory.GetDirectories(cli.Skills).Length==7,"assistant install and repeat");
+            Check(!app.Project && app.Tag==null,"new user");
+            string student=Path.Combine(home,"KA-2027","Bai-kiem-tra","keep.json");
+            Directory.CreateDirectory(Path.GetDirectoryName(student));File.WriteAllText(student,"private");
+            string file=Package.Prefix+"ka-anh/SKILL.md";
+            Reject(()=>new Package(Replace(initial,"../leak.txt","abc")),"path traversal");
+            Reject(()=>new Package(Replace(initial,".agents/skills/ka-anh/references/aux.md","abc")),"reserved device");
+            Reject(()=>new Package(Replace(initial,file,null)),"missing skill");
+            Reject(()=>new Package(Replace(initial,"abc.exe","fake")),"unexpected file");
+            Reject(()=>new Release{Digest="invalid"}.Verify(initial),"wrong SHA256");
+            Reject(()=>Package.Parse("v1.0.0-beta"),"non-stable version");
+            var old=Replace(Replace(initial,"BAT-DAU.md","previous docs"),file,"---\nname: ka-anh\n---\nold");
+            app.Install("v0.9.0",old);
+            var skill=Path.Combine(app.Skills,"ka-anh","SKILL.md");
+            Check(Directory.GetDirectories(app.Skills,"ka-*").Length==7&&File.Exists(Path.Combine(app.App,"Kiem-tra.html")),"install 7 skills and app");
+            Window.Shortcut(Path.Combine(temp,"shortcut"),app);
+            Check(File.Exists(Path.Combine(temp,"shortcut","KA On thi 2027.lnk")),"desktop shortcut");
+            var docs=Path.Combine(app.App,"BAT-DAU.md");
+            using(var locked=File.Open(docs,FileMode.Open,FileAccess.Read,FileShare.Read)) {
+                Reject(()=>app.Install("v1.0.0",initial),"locked target");
+            }
+            app=new Installer(local,home);
+            Check(app.Tag=="v0.9.0"&&File.ReadAllText(skill).EndsWith("old")&&File.ReadAllText(docs)=="previous docs","rollback after partial write");
+            if(args.Contains("live")) {
+                var latest=Release.Latest();
+                var real=latest.Fetch();
+                Check(real.SequenceEqual(initial),"download and verify GitHub latest");
+                app.Install(latest.Tag,real);
+            } else app.Install("v1.0.0",initial);
+            Check(app.Tag!="v0.9.0" && !File.ReadAllText(skill).EndsWith("old") && File.ReadAllText(docs)!="previous docs","apply update");
+            string installed=app.Tag;
+            app.Install("v0.9.0",old);
+            app.Install(installed,old);
+            Check(!File.ReadAllText(skill).EndsWith("old"),"no downgrade or duplicate");
+            File.WriteAllText(skill,"student edit");
+            Reject(()=>app.Install("v999.1.2",old),"detect user modification");
+            Check(File.ReadAllText(skill)=="student edit" && File.ReadAllText(student)=="private","preserve edits and history");
+            var other=new Installer(Path.Combine(temp,"different"),home);
+            Check(other.Project,"existing skills detected");
+            other.Install(installed,initial);
+            Check(File.Exists(Path.Combine(other.App,file)) && File.ReadAllText(skill)=="student edit","project fallback");
+            if(args.Contains("screen")) {
+                using(var gui=new Window(new Installer(Path.Combine(temp,"screenshot"),Path.Combine(temp,"demo")))) {
+                    gui.Opacity=0;gui.ShowInTaskbar=false;gui.Show();gui.Refresh();
+                    using(var image=new Bitmap(gui.Width,gui.Height)){
+                        gui.DrawToBitmap(image,new Rectangle(0,0,gui.Width,gui.Height));image.Save("output/preview.png");
+                    }
+                }
+            }
+            Check(!Directory.EnumerateFiles(temp,"*.bak",SearchOption.AllDirectories).Any(),"no orphaned backups");
+        } finally {
+            if(Path.GetDirectoryName(temp).TrimEnd('\\')==Path.GetTempPath().TrimEnd('\\')&&Path.GetFileName(temp).StartsWith("KA-test-"))
+                Directory.Delete(temp,true);
+        }
+    }
+}
+}

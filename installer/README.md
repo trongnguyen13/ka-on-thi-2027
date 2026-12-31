@@ -1,0 +1,44 @@
+# Cài KA cho học sinh
+
+**[Tải bộ cài Windows mới nhất](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)** · [Xem bản phát hành](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest)
+
+1. Dùng Windows 10 hoặc 11 với .NET Framework 4.8. Tải tệp ở trên, mở và nhấn **Cài đặt**. Không cần quyền quản trị, Git hay Python. Ứng dụng không cài Codex thay em.
+2. Mở **KA On thi 2027** trên màn hình nền. Chọn **Ôn theo bài** hoặc **Làm đề kiểm tra**. Nếu không có lối tắt, nhấn Windows + R và nhập `%LOCALAPPDATA%\KA-On-Thi-2027\KA.exe`.
+3. Nếu dùng Codex, mở lại ứng dụng và gõ `$ka-assistant`. Nếu KA thông báo có tên trùng, nhấn **Mở thư mục KA** rồi chọn chính thư mục đó làm dự án trong Codex. Nếu có hai bản cùng tên, chọn skill thuộc dự án KA.
+4. Muốn dùng ChatGPT, bấm **Mở thư mục KA** rồi mở `ChatGPT\Gia-su-2027.txt`. Chức năng **Lưu qua Python** cần Python 3.10 trở lên.
+
+Bộ cài chưa được ký số. Hãy dùng liên kết của đúng kho `trongnguyen13/ka-on-thi-2027`. So sánh kết quả lệnh PowerShell dưới đây trong thư mục tải xuống với dòng Cai-KA.exe trong SHA256SUMS.txt của **cùng bản**. Nếu khác, dừng cài. Khi máy trường không cho chạy EXE, dùng KA-2027.zip để học thủ công.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Cai-KA.exe
+```
+
+[Nhờ ChatGPT Desktop hoặc Codex cài đặt](../INSTALL.md). Đối số --install chỉ dùng khi người sử dụng đã yêu cầu cài qua trợ lý. Chế độ này cài bản được nhúng và kiểm tra tệp, không mở giao diện. Mã thoát 0 là thành công, 1 là lỗi tệp hoặc cài đặt, 2 là đối số không hợp lệ, 3 là KA đang mở.
+
+## Cập nhật và dữ liệu
+
+- KA kiểm tra bản **Latest** trên GitHub Releases khi mở lối tắt, khi chạy bộ cài và khi bấm **Kiểm tra cập nhật**. Mở trực tiếp Codex, HTML hoặc Mo-KA.cmd sẽ không kích hoạt kiểm tra. Không cài tác vụ nền. Trình khởi động tự giữ nguyên, nếu sau này chính bộ cài thay đổi, xem ghi chú phát hành.
+- Gói học và tệp trạng thái ở `%LOCALAPPDATA%\KA-On-Thi-2027`. Các skill được cài ở `%USERPROFILE%\.agents\skills\ka-*`. Khi có thư mục cùng tên từ trước trong .agents hoặc .codex, KA cài riêng cả 7 skill vào `KA\.agents\skills` trong gói. [Hướng dẫn vị trí skill Codex](https://developers.openai.com/codex/skills/).
+- Giữ bài tự soạn và tệp bổ sung ngoài các thư mục cài đặt. Nếu một tệp do KA quản lý bị sửa, KA giữ nguyên và báo đường dẫn. Hãy lưu riêng thay đổi, đối chiếu với bản đã cài, sau đó khôi phục tệp về đúng bản gốc trước khi cập nhật lại.
+- KA tải gói KA-2027.zip của phiên bản cao hơn, kiểm tra SHA-256 do GitHub trả về, tên tệp và cấu trúc trước khi cài. Không đổi phiên bản khi mất mạng hoặc gói lỗi. Khi có lỗi ghi trong quá trình cập nhật, KA thử trả lại các tệp đã thay. Không tắt máy khi đang cập nhật. Mở lại Codex và trang học sau khi cập nhật.
+- Việc kiểm tra phiên bản chỉ liên hệ GitHub để đọc thông tin phát hành và tải gói. Lịch sử không đi kèm. Chế độ Python lưu ở `%USERPROFILE%\KA-2027\Bai-kiem-tra`. Chế độ ngoại tuyến lưu theo trình duyệt. Nếu chuyển từ bản ZIP, đổi cách mở hoặc đổi máy, **Sao lưu tất cả lượt của em** ở bản cũ rồi **Nhập bản sao** ở bản mới.
+- Để gỡ, đóng KA, sao lưu bài làm, bỏ lối tắt và thư mục cài đặt. Chỉ khi KA đã cài cho tài khoản cá nhân, kiểm tra rồi bỏ đúng bảy thư mục do KA cài trong `~/.agents/skills`. Không xóa thư mục chứa các skill khác hoặc dữ liệu học sinh.
+
+## Dành cho người phát hành
+
+Trên Windows có Git, GitHub CLI đã đăng nhập tài khoản được phép phát hành và .NET Framework 4.8, hãy cập nhật nội dung, kiểm tra rồi commit và push lên nhánh main. Trong thư mục kho, chạy một lệnh với số phiên bản **mới cao hơn**.
+
+```powershell
+.\installer\publish.cmd v1.0.1
+```
+
+Lệnh trên **công khai bản phát hành ngay** cho học sinh. Script kiểm tra thư mục làm việc và commit trên main, đóng gói tệp từ HEAD, biên dịch bộ cài, thử cài trong thư mục tạm và tạo GitHub Release mới. Mẫu ghi chú nằm ở [RELEASE.md](RELEASE.md). Hãy sửa trước khi commit nếu cần mô tả thay đổi. Các commit thường, bản nháp và bản thử nghiệm không kích hoạt cập nhật.
+
+Để chỉ biên dịch và kiểm tra tại máy, chạy lần lượt hai lệnh sau. Không cần phát hành trong bước này.
+
+```powershell
+.\installer\build.cmd v1.0.1
+.\installer\test.cmd
+```
+
+Sau khi phát hành, dùng `.\installer\test.cmd live` trên đúng bản vừa biên dịch để mô phỏng máy cài phiên bản cũ tải về và xác minh gói thật. Các tệp trong `output` không cần commit. Giữ nguyên tên tài sản `Cai-KA.exe` và `KA-2027.zip`. Nếu có lỗi học liệu, phát hành bản sửa với số cao hơn. Bản đã cài không tự hạ cấp.

@@ -2,9 +2,21 @@
 
 Ôn **Ngữ văn, Tiếng Anh, Lịch sử và Địa lí** cho kỳ thi tốt nghiệp THPT và từng phần của bài thi đánh giá Bộ Công an. KA có 7 skill cho Codex, hướng dẫn dùng với ChatGPT và phòng kiểm tra chạy trên máy của em.
 
+## Nhờ ChatGPT Desktop hoặc Codex cài KA
+
+Gửi tin nhắn sau trong tác vụ có quyền dùng máy Windows của em.
+
+> Cài KA cho em từ https://github.com/trongnguyen13/ka-on-thi-2027 theo INSTALL.md rồi kiểm tra 7 skill và lối tắt.
+
+**[Hướng dẫn dành cho trợ lý và học sinh](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md)** · **[Tải Cai-KA.exe](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)** · [Skill gộp cho ChatGPT](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip)
+
+Nếu đã nói muốn cài KA, em có thể gửi riêng liên kết kho trong cùng cuộc trò chuyện. Liên kết không tự cấp quyền chạy phần mềm. Nếu trợ lý không thao tác được trên máy, em mở Cai-KA.exe và chọn **Cài đặt**. Bộ cài chưa ký số. [Xem hướng dẫn và cách kiểm tra SHA-256](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/installer/README.md).
+
+Sau khi cài, mở **KA On thi 2027** trên màn hình nền mỗi lần học để tự nhận bản ổn định mới. Mở lại Codex và gõ $ka-assistant. Nếu máy có skill trùng tên, dùng **Mở thư mục KA** rồi chọn thư mục đó làm dự án trong Codex. Trong ChatGPT Desktop, mở tệp hướng dẫn gia sư hoặc dùng mục Skills nếu tài khoản hỗ trợ. Bộ cài Windows không tự thêm skill vào tài khoản ChatGPT.
+
 **[Tải trọn bộ KA (.zip)](https://github.com/trongnguyen13/ka-on-thi-2027/archive/refs/heads/main.zip)** · [Hướng dẫn chi tiết](BAT-DAU.md) · [Ngân hàng và nguồn tham khảo](Ngan-hang.md)
 
-## Bắt đầu trong 3 bước
+## Dùng bản ZIP thủ công
 
 1. Tải ZIP ở trên và **giải nén toàn bộ** vào một thư mục riêng. Giữ cả thư mục ẩn `.agents`. Không chạy các tệp trực tiếp bên trong ZIP.
 2. Mở `Hoc-va-tu-kiem.html` bằng trình duyệt để ôn bài hoặc `Kiem-tra.html` để thi thử. Hai trang này chạy ngoại tuyến, không cần tài khoản GitHub, Codex hoặc Python.

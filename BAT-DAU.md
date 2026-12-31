@@ -15,6 +15,8 @@ Khi thấy danh sách, em có thể nhắn “3, em có 15 phút, ôn Unit 6”.
 
 **Nếu em chỉ có 15 phút hôm nay**, hãy nhắn “Luyện nhanh Văn và Anh cho cả hai kỳ thi. Hỏi từng câu, đợi em trả lời rồi chỉ cho em một việc cần sửa ở mỗi môn.”
 
+Nếu đã cài bản Windows, mở KA On thi 2027 trên màn hình nền để kiểm tra cập nhật trước khi học. Xem [cách dùng với ChatGPT Desktop và Codex](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md).
+
 ## Kiểm tra có lưu lịch sử
 
 **Windows** · Sau khi giải nén, mở [Mo-KA.cmd](Mo-KA.cmd). Giữ cửa sổ chạy KA mở trong lúc học. Trình duyệt mở phòng kiểm tra trên máy. Muốn ôn trước, chọn “Về góc tự học”. Cuối bài, chọn “Mở phòng kiểm tra”. Cần Python 3.10 trở lên. Nếu cửa sổ KA đã chạy, mở lại trang theo địa chỉ hiển thị trong cửa sổ.
