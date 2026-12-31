@@ -1,0 +1,35 @@
+name: KA macOS
+on:
+  push:
+    paths:
+      - 'installer/**'
+      - '.github/workflows/macos.yml'
+      - '.agents/skills/**'
+  workflow_dispatch:
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: /bin/bash installer/test_mac.sh
+      - name: Check the public release
+        if: github.event_name == 'release'
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          export HOME="$(mktemp -d)"
+          /bin/bash installer/Cai-KA.command --install
+          /bin/bash installer/Cai-KA.command --verify
+          /bin/bash "$HOME/Library/Application Support/KA-On-Thi-2027/launcher.sh" --update
+          test "$(head -1 "$HOME/Library/Application Support/KA-On-Thi-2027/current/installed.txt")" = "$RELEASE_TAG"
