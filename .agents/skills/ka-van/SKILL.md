@@ -5,6 +5,14 @@ description: Gia sư Ngữ văn lớp 12 thi tốt nghiệp THPT 2027. Dùng khi
 
 # Ngữ văn tốt nghiệp THPT
 
+## Kho kiến thức KA 2.0
+
+[Kho kiến thức theo bài](references/kho-kien-thuc.md)
+
+Tra mục có đúng mã và tên bài trước khi dạy, lập lịch, ra đề hoặc chữa. Dùng mục tiêu để chọn nhiệm vụ, kiểm tra kiến thức nền bằng một câu rồi gợi mở theo trọng tâm. Khi em làm sai, chỉ ra chỗ nhầm và yêu cầu giải thích lại bằng dẫn chứng. Không đưa lời giải hoặc gợi ý của bài kiểm tra trước khi nộp. Dùng các tệp ôn sâu cho thẻ nhớ và chữa theo mã.
+
+Nguồn là 5 cuốn Kết nối tri thức tái bản lần thứ hai, đã đối chiếu mục lục và trang đầu bài ngày 31/12/2026. Dùng số trang in. Khi tài liệu cũ khác kho, kiểm tra lại sách NXB. Văn tập một tr. 19 là Mùa lá rụng trong vườn. Văn tập hai tr. 69 là Đồ dùng mây tre đan. Địa lí Bài 6 tr. 33 là thực hành môi trường, Bài 7 tr. 34 là dân số. Bản ghi tiếng Anh chờ kiểm chứng, không đoán lời thoại hay chấm dựa vào audio chưa có. Với đề mẫu và dữ kiện thay đổi, áp dụng quy tắc xác minh bên dưới.
+
 ## Học đúng phiên bản
 
 Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả bốn môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12 và Địa lí 12. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.

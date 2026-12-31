@@ -2,15 +2,15 @@
 
 [Ngữ văn · Tập 1](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-mot-940003905.940003905) · [Ngữ văn · Tập 2](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-hai-940165602.940165602)
 
-Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể khác ấn bản của em. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
+Tra theo tên bài. Mốc trang theo bản NXB tái bản lần thứ hai. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
 
-Bài tự soạn để ôn tập, không phải đề chính thức hay dự báo năm 2027. Các mã luyện tiếp trỏ đến tài liệu KA và kho tham khảo. Số trang theo bản thư viện, nhãn tra trang là gợi ý đọc. Khi trích dẫn, cần mở sách kiểm tra nguyên văn, hình, đơn vị và chú thích.
+Bài tự soạn để ôn tập, không phải đề chính thức hay dự báo năm 2027. Các mã luyện tiếp trỏ đến tài liệu KA và kho tham khảo. Số trang theo bản NXB đã tra. Nhãn từng mục dùng để gợi đọc. Khi trích dẫn, cần mở sách kiểm tra nguyên văn, hình, đơn vị và chú thích.
 
 Che phần ghi nhớ khi tự kiểm. Đọc hai mặt trước của thẻ rồi thử giải thích. Làm lần lượt ba câu, ghi mã và lí do. Chỉ mở phần chữa sau khi nộp. Nếu cần sửa, thử lại bằng ví dụ mới vào ngày hôm sau.
 
 ## VA01 · Bài 1 · Khả năng lớn lao của tiểu thuyết · Ngữ văn · Tập 1 · tr. 9–39
 
-Tra trang · 9 Tiểu thuyết và điểm nhìn · 11 Xuân Tóc Đỏ cứu quốc · Văn bản thứ hai · đối chiếu đúng bản · 26 Nói mỉa và nghịch ngữ · 27 So sánh truyện · 34 Trình bày kết quả so sánh · 37 Trên xuồng cứu nạn
+Tra trang · 9 Tiểu thuyết và điểm nhìn · 11 Xuân Tóc Đỏ cứu quốc · 19 Mùa lá rụng trong vườn · 26 Nói mỉa và nghịch ngữ · 27 So sánh truyện · 34 Trình bày kết quả so sánh · 37 Trên xuồng cứu nạn
 
 ### Hai thẻ nhớ
 
@@ -27,9 +27,9 @@ Tra trang · 9 Tiểu thuyết và điểm nhìn · 11 Xuân Tóc Đỏ cứu qu
 
 - Trọng tâm · Ngôi kể gắn với người kể và cách xưng hô. Điểm nhìn cho biết ta đang cảm nhận sự việc qua ai. Một người kể có thể chuyển điểm nhìn.
 - Dễ nhầm · “Tôi” có thể nằm trong lời thoại. Hãy tìm tiếng nói đưa người đọc từ sự việc này sang sự việc tiếp theo.
-- Cách làm · Với Xuân Tóc Đỏ cứu quốc, đối chiếu lời tán dương với kết quả thực tế. Với đoạn tiểu thuyết thứ hai trong sách của em, khoanh lời kể và đánh dấu chi tiết cho biết ai đang quan sát. Khi so sánh, dùng cùng tiêu chí và dẫn một chi tiết mỗi bên.
+- Cách làm · Với Xuân Tóc Đỏ cứu quốc, đối chiếu lời tán dương với kết quả thực tế. Với Mùa lá rụng trong vườn, khoanh lời kể và đánh dấu chi tiết cho biết ai đang quan sát. Khi so sánh, dùng cùng tiêu chí và dẫn một chi tiết mỗi bên.
 
-Xuân Tóc Đỏ cứu quốc (11), đọc thêm Trên xuồng cứu nạn (37). Với văn bản đọc thứ hai, kiểm tra nhan đề trong mục lục bản đang học. Nếu là Mùa lá rụng trong vườn của Ma Văn Kháng, xác định điểm nhìn từ lời kể và phản ứng của nhân vật trong đúng đoạn trích. Đề 14 khai thác một trích đoạn cùng tiểu thuyết, cần so văn bản trước khi đối chiếu.
+Xuân Tóc Đỏ cứu quốc (11), Mùa lá rụng trong vườn (19), đọc thêm Trên xuồng cứu nạn (37). Với đoạn trích của Ma Văn Kháng, xác định điểm nhìn từ lời kể và phản ứng của nhân vật trong đúng đoạn trích. Đối chiếu cử chỉ và lời kể để nhận ra điểm nhìn của Phượng.
 Phân biệt ai kể với ai nhìn và cảm nhận. Tìm khoảng cách giữa lời ngợi ca và tình huống thực tế để phân tích nói mỉa, nghịch ngữ (26). Khi so sánh truyện (27), trình bày kết quả (34), dùng cùng tiêu chí cho hai đoạn rồi lí giải vì sao cách kể tạo hiệu quả khác nhau.
 
 ### Luyện tiếp
@@ -241,7 +241,7 @@ Với phóng sự, kiểm tra chi tiết quan sát và nguồn tin. Với hồi 
 
 ## VA08 · Bài 8 · Dữ liệu trong văn bản thông tin · Ngữ văn · Tập 2 · tr. 63–90
 
-Tra trang · 63 Dữ liệu và nguồn · 65 Pa-ra-na · 69 Giáo dục khai phóng ở Việt Nam nhìn từ Đông Kinh Nghĩa Thục · 75 Đời muối · 78 Ghi nguồn · 80 Viết thư trao đổi · 85 Tranh biện và củng cố · 88 Sách thay đổi lịch sử loài người
+Tra trang · 63 Dữ liệu và nguồn · 65 Pa-ra-na · 69 Đồ dùng mây tre đan · 75 Đời muối · 78 Ghi nguồn · 80 Viết thư trao đổi · 85 Tranh biện và củng cố · 88 Sách thay đổi lịch sử loài người
 
 ### Hai thẻ nhớ
 
@@ -260,7 +260,7 @@ Tra trang · 63 Dữ liệu và nguồn · 65 Pa-ra-na · 69 Giáo dục khai ph
 - Dễ nhầm · Cách lấy mẫu, tiêu đề và cách chọn số có thể dẫn người đọc tới cách hiểu thiên lệch.
 - Cách làm · Khi đọc Đời muối, tách thông tin về sự vật khỏi cách kể. Khi viết thư trao đổi, nêu điều cần bàn, bằng chứng có giới hạn, đề nghị và lời mời phản hồi.
 
-Pa-ra-na (65), Giáo dục khai phóng ở Việt Nam nhìn từ Đông Kinh Nghĩa Thục (69), Đời muối (75), đọc thêm Sách thay đổi lịch sử loài người (88).
+Pa-ra-na (65), Đồ dùng mây tre đan (69), Đời muối (75), đọc thêm Sách thay đổi lịch sử loài người (88).
 Xác định ai thu thập dữ liệu, vào lúc nào, bằng cách nào và dữ liệu trả lời được câu hỏi gì. Phân biệt nguồn sơ cấp, thứ cấp, ý kiến và dữ kiện. Đối chiếu nhan đề, hình ảnh và phần chữ. Ghi nguồn (78), viết thư đúng người nhận và mục đích (80), dùng bằng chứng khi tranh biện (85).
 
 ### Luyện tiếp

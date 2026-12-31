@@ -44,6 +44,15 @@ public class Tests {
             string tag=Encoding.UTF8.GetString(Window.Resource("version")).Trim();
             var policy=payload["ChatGPT/Cap-nhat.txt"];
             Check(policy.SequenceEqual(payload[".agents/skills/ka-assistant/references/cap-nhat.md"]),"same review guidance for both clients");
+            var topics=new[]{"van","anh","su","dia"};
+            var files=new[]{"Ngu-van","Tieng-Anh","Lich-su","Dia-li"};
+            var counts=new[]{11,14,17,35};
+            for(int j=0;j<topics.Length;j++) {
+                var guide=payload[".agents/skills/ka-"+topics[j]+"/references/kho-kien-thuc.md"];
+                Check(guide.SequenceEqual(payload["ChatGPT/Kho-"+files[j]+".txt"]) &&
+                    Encoding.UTF8.GetString(guide).Split(new[]{"\n### "},StringSplitOptions.None).Length==counts[j]+1,"lesson count and sync "+topics[j]);
+            }
+            Check(Encoding.UTF8.GetString(payload["Theo-doi-trang.csv"]).Trim().Split('\n').Length==753,"all printed pages");
             const string series="Kết nối tri thức với cuộc sống";
             var tutors=payload.Keys.Where(p=>p.EndsWith("/SKILL.md")).ToArray();
             Check(tutors.Length==7 && tutors.Concat(new[]{"ChatGPT/Gia-su-2027.txt","ChatGPT/Cap-nhat.txt"}).All(p=>{

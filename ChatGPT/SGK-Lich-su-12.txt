@@ -1,6 +1,6 @@
 # Lịch sử 12 · Kết nối tri thức với cuộc sống
 
-[SGK tại NXB Giáo dục Việt Nam](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/lich-su-12-939853322.939853322). Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể khác ấn bản của em. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
+[SGK tại NXB Giáo dục Việt Nam](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/lich-su-12-939853322.939853322). Tra theo tên bài. Mốc trang theo bản NXB tái bản lần thứ hai. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
 
 **Chọn bài.** Mã LS06-T chỉ câu THPT cho Bài 6, LS06-C chỉ câu luyện Bộ Công an cùng bài. Mã S002 II.1 dẫn đến đề riêng trong kho, phần II câu 1. Tên chủ đề dưới đây đã rút gọn. Các câu LS là bài luyện do KA tự soạn, kể cả bảng thời gian và tình huống. Muốn làm câu gốc của sách, mở đúng trang có cả hình, chú thích hoặc tư liệu liên quan.
 

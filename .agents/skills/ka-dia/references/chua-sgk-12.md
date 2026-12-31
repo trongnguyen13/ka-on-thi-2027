@@ -49,7 +49,7 @@ Có thể kĩ năng người tìm việc chưa khớp yêu cầu. Đối chiếu
 Xã đầu 400 người/km², gấp đôi xã sau 200 người/km² dù ít dân hơn. Một lát cắt thời gian chưa cho biết xu hướng hoặc nguyên nhân.
 
 
-**G10 · Cơ cấu kinh tế · Đọc và tính tỉ trọng**
+**G10 · Chuyển dịch cơ cấu kinh tế**
 
 Sai. Giá trị tăng 14 đơn vị, tỉ trọng giảm từ 40% xuống 36%, tức giảm 4 điểm phần trăm.
 
@@ -69,7 +69,7 @@ Nuôi trồng 5 triệu tấn. Tỉ trọng 5 / 8 × 100 = 62,5%. Kiểm tra v�
 Có thể ghép kho lạnh để kéo dài thời gian bán với nhà máy chế biến hoặc hợp đồng thu mua để ổn định đầu ra. Mỗi đề xuất cần nêu cơ chế.
 
 
-**G14 · Thực hành biểu đồ quy mô và cơ cấu nông, lâm, thủy sản**
+**G14 · Thực hành về vai trò, phát triển và cơ cấu nông, lâm, thủy sản**
 
 Tổng 100 và 400, tỉ số bán kính bằng căn bậc hai của 4, tức 2. Tỉ trọng đầu 60%, sau 45%, giảm 15 điểm phần trăm dù giá trị tăng.
 

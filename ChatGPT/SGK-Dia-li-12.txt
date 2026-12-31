@@ -2,47 +2,47 @@
 
 [Tra SGK tại nhà xuất bản](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/dia-li-12-939943182.939943182) · [Thông báo năm học 2026–2027](https://xaydungchinhsach.chinhphu.vn/thong-bao-ve-su-dung-sach-giao-khoa-trong-nam-hoc-20262027-119260501091719617.htm) · [Chương trình điều chỉnh](https://congbao.chinhphu.vn/tai-ve-van-ban-so-17-2025-tt-bgddt-46255-59050?format=pdf)
 
-Mã KA dùng để lưu tiến độ, không suy ra số bài từ mã. Ưu tiên tên chủ đề trong SGK chỉnh sửa 2026. Số bài gợi tra, chưa xác nhận từng trang với bản mới.
+Mã KA dùng để lưu tiến độ, không suy ra số bài từ mã. Ưu tiên tên chủ đề trong SGK chỉnh sửa 2026. Mốc trang in theo mục lục NXB tr. 3, bản tái bản lần thứ hai có chỉnh lí, bổ sung. Tra kho kiến thức theo mã bài.
 
 Các mã G và M dành cho câu luyện, mã DL dành cho thẻ và tự kiểm. Dùng hai mã G26 và G28 để liên hệ ven biển với cao nguyên trong cùng vùng. DL28 cũ chuyển sang DL26. G32 và DL32 cũ đã nghỉ. Khi em nói “Bài 32”, tra biến đổi khí hậu ở Đồng bằng sông Cửu Long, mã DL31. Không dùng lại số trang bản mẫu. Đề D là tệp riêng, cần xem năm và phạm vi dữ liệu trước khi dùng.
 
-| Bài gợi tra | Chủ đề | Tự kiểm | Câu luyện |
-|---|---|---|---|
-| Bài 1 | Vị trí và lãnh thổ | DL01 | G01 |
-| Bài 2 | Khí hậu nhiệt đới ẩm gió mùa | DL02 | G02 |
-| Bài 3 | Phân hóa tự nhiên | DL03 | G03 |
-| Bài 4 | Thực hành báo cáo về phân hóa tự nhiên | DL04 | G04 |
-| Bài 5 | Tài nguyên và môi trường | DL05 | G05 |
-| Bài 6 | Thực hành tuyên truyền sử dụng hợp lí tài nguyên và bảo vệ môi trường | DL36 | M06 |
-| Bài 7 | Dân số và phân bố dân cư | DL06 | G06 |
-| Bài 8 | Lao động và việc làm | DL07 | G07 |
-| Bài 9 | Đô thị hóa | DL08 | G08 |
-| Bài 10 | Thực hành báo cáo dân cư | DL09 | G09 |
-| Bài 11 | Cơ cấu kinh tế · Đọc và tính tỉ trọng | DL10 | G10 |
-| Bài 12 | Nông nghiệp | DL11 | G11 |
-| Bài 13 | Lâm nghiệp và thủy sản | DL12 | G12 |
-| Bài 14 | Tổ chức sản xuất nông nghiệp theo lãnh thổ | DL13 | G13 |
-| Bài 15 | Thực hành biểu đồ quy mô và cơ cấu nông, lâm, thủy sản | DL14 | G14 |
-| Bài 16 | Chuyển dịch cơ cấu công nghiệp | DL15 | G15 |
-| Bài 17 | Các ngành công nghiệp | DL16 | G16 |
-| Bài 18 | Tổ chức lãnh thổ công nghiệp | DL17 | G17 |
-| Bài 19 | Thực hành biểu đồ công nghiệp | DL18 | G18 |
-| Bài 20 | Dịch vụ và các nhân tố phân bố | DL19 | G19 |
-| Bài 21 | Vận tải và viễn thông | DL20 | G20 |
-| Bài 22 | Thương mại và du lịch | DL21 | G21 |
-| Bài 23 | Thực hành tìm hiểu dịch vụ | DL22 | G22 |
-| Bài 24 | Khai thác thế mạnh ở Trung du và miền núi phía Bắc | DL23 | G23 |
-| Bài 25 | Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng | DL24 | G24 |
-| Bài 26 | Thực hành về kinh tế biển ở Đồng bằng sông Hồng | DL37 | M26 |
-| Bài 27 | Phát triển kinh tế – xã hội ở Bắc Trung Bộ | DL25 | G25 |
-| Bài 28 | Nam Trung Bộ · Liên kết Duyên hải Nam Trung Bộ và Tây Nguyên | DL26 | G26 và G28 |
-| Bài 29 | Thực hành về kinh tế và quốc phòng, an ninh ở Nam Trung Bộ | DL27 | G27 |
-| Bài 30 | Phát triển kinh tế – xã hội ở Đông Nam Bộ | DL29 | G29 |
-| Bài 31 | Đồng bằng sông Cửu Long và sử dụng tự nhiên | DL30 | G30 |
-| Bài 32 | Thực hành về biến đổi khí hậu ở Đồng bằng sông Cửu Long | DL31 | G31 |
-| Bài 33 | Kinh tế và an ninh biển, đảo | DL33 | G33 |
-| Bài 34 | Thực hành truyền thông về bảo vệ chủ quyền biển, đảo | DL34 | G34 |
-| Bài 35 | Thực hành địa lí địa phương | DL35 | G35 |
+| Bài | Trang in | Chủ đề | Tự kiểm | Câu luyện |
+|---|---|---|---|---|
+| Bài 1 | 5 | Vị trí và lãnh thổ | DL01 | G01 |
+| Bài 2 | 10 | Khí hậu nhiệt đới ẩm gió mùa | DL02 | G02 |
+| Bài 3 | 17 | Phân hóa tự nhiên | DL03 | G03 |
+| Bài 4 | 27 | Thực hành báo cáo về phân hóa tự nhiên | DL04 | G04 |
+| Bài 5 | 28 | Tài nguyên và môi trường | DL05 | G05 |
+| Bài 6 | 33 | Thực hành tuyên truyền sử dụng hợp lí tài nguyên hoặc bảo vệ môi trường ở địa phương | DL36 | M06 |
+| Bài 7 | 34 | Dân số và phân bố dân cư | DL06 | G06 |
+| Bài 8 | 39 | Lao động và việc làm | DL07 | G07 |
+| Bài 9 | 43 | Đô thị hóa | DL08 | G08 |
+| Bài 10 | 46 | Thực hành báo cáo dân cư | DL09 | G09 |
+| Bài 11 | 47 | Chuyển dịch cơ cấu kinh tế | DL10 | G10 |
+| Bài 12 | 51 | Nông nghiệp | DL11 | G11 |
+| Bài 13 | 59 | Lâm nghiệp và thủy sản | DL12 | G12 |
+| Bài 14 | 66 | Tổ chức sản xuất nông nghiệp theo lãnh thổ | DL13 | G13 |
+| Bài 15 | 69 | Thực hành về vai trò, phát triển và cơ cấu nông, lâm, thủy sản | DL14 | G14 |
+| Bài 16 | 70 | Chuyển dịch cơ cấu công nghiệp | DL15 | G15 |
+| Bài 17 | 74 | Các ngành công nghiệp | DL16 | G16 |
+| Bài 18 | 83 | Tổ chức lãnh thổ công nghiệp | DL17 | G17 |
+| Bài 19 | 86 | Thực hành biểu đồ công nghiệp | DL18 | G18 |
+| Bài 20 | 87 | Dịch vụ và các nhân tố phân bố | DL19 | G19 |
+| Bài 21 | 90 | Vận tải và viễn thông | DL20 | G20 |
+| Bài 22 | 96 | Thương mại và du lịch | DL21 | G21 |
+| Bài 23 | 102 | Thực hành tìm hiểu dịch vụ | DL22 | G22 |
+| Bài 24 | 103 | Khai thác thế mạnh ở Trung du và miền núi phía Bắc | DL23 | G23 |
+| Bài 25 | 110 | Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng | DL24 | G24 |
+| Bài 26 | 118 | Thực hành về kinh tế biển ở Đồng bằng sông Hồng | DL37 | M26 |
+| Bài 27 | 119 | Phát triển kinh tế – xã hội ở Bắc Trung Bộ | DL25 | G25 |
+| Bài 28 | 129 | Phát triển kinh tế – xã hội ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ) | DL26 | G26 và G28 |
+| Bài 29 | 141 | Thực hành về ý nghĩa của phát triển kinh tế – xã hội đối với quốc phòng, an ninh ở Nam Trung Bộ | DL27 | G27 |
+| Bài 30 | 142 | Phát triển kinh tế – xã hội ở Đông Nam Bộ | DL29 | G29 |
+| Bài 31 | 153 | Đồng bằng sông Cửu Long và sử dụng tự nhiên | DL30 | G30 |
+| Bài 32 | 162 | Thực hành về biến đổi khí hậu ở Đồng bằng sông Cửu Long | DL31 | G31 |
+| Bài 33 | 163 | Kinh tế và an ninh biển, đảo | DL33 | G33 |
+| Bài 34 | 171 | Thực hành truyền thông về bảo vệ chủ quyền biển, đảo | DL34 | G34 |
+| Bài 35 | 172 | Thực hành địa lí địa phương | DL35 | G35 |
 
 ## Bài luyện theo chủ đề
 
@@ -110,7 +110,7 @@ Hai xã rộng 20 và 60 km², có 8 000 và 12 000 người. Viết một nhậ
 
 ### Các ngành kinh tế
 
-**G10 · Cơ cấu kinh tế · Đọc và tính tỉ trọng**
+**G10 · Chuyển dịch cơ cấu kinh tế**
 
 Giá trị dịch vụ tăng từ 40 lên 54, tổng giá trị tăng từ 100 lên 150, cùng đơn vị. Nhận định “dịch vụ tăng cả giá trị và tỉ trọng” đúng hay sai?
 
@@ -134,7 +134,7 @@ Một vùng chuyên canh có sản lượng trái cây lớn nhưng hay phải b
 
 Đề liên hệ · D001 I.13 tr. 2
 
-**G14 · Thực hành biểu đồ quy mô và cơ cấu nông, lâm, thủy sản**
+**G14 · Thực hành về vai trò, phát triển và cơ cấu nông, lâm, thủy sản**
 
 Hai năm có giá trị ba ngành lần lượt (60, 10, 30) và (180, 40, 180), cùng đơn vị. Nếu dùng hai hình tròn có diện tích tỉ lệ với tổng, bán kính hình sau gấp mấy lần? Tỉ trọng ngành thứ nhất đổi thế nào?
 

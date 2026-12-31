@@ -2,7 +2,7 @@
 
 [Tập 1 tại NXB](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-mot-940003905.940003905) · [Tập 2 tại NXB](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-hai-940165602.940165602)
 
-Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể khác ấn bản của em. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
+Tra theo tên bài. Mốc trang theo bản NXB tái bản lần thứ hai. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
 
 **Ví dụ cách học trong 20 phút.** Dành 3 phút nhắc lại kiến thức không nhìn sách, 7 phút làm thử, 7 phút áp dụng vào câu trong kho và 3 phút sửa một chỗ bằng chứng còn yếu. Khi học cùng gia sư, có thể nhắn “Chỉ hỏi em một câu, đợi em trả lời rồi mới gợi ý”.
 
@@ -10,7 +10,7 @@ Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể kh�
 
 ### Bài 1 · Khả năng lớn lao của tiểu thuyết · tr. 9
 
-- **Đọc** · Xuân Tóc Đỏ cứu quốc (11), đọc thêm Trên xuồng cứu nạn (37). Với văn bản đọc thứ hai, kiểm tra nhan đề trong mục lục bản đang học. Nếu là Mùa lá rụng trong vườn của Ma Văn Kháng, xác định điểm nhìn từ lời kể và phản ứng của nhân vật trong đúng đoạn trích. Đề 14 khai thác một trích đoạn cùng tiểu thuyết, cần so văn bản trước khi đối chiếu.
+- **Đọc** · Xuân Tóc Đỏ cứu quốc (11), Mùa lá rụng trong vườn (19), đọc thêm Trên xuồng cứu nạn (37). Với đoạn trích của Ma Văn Kháng, xác định điểm nhìn từ lời kể và phản ứng của nhân vật trong đúng đoạn trích. Đối chiếu cử chỉ và lời kể để nhận ra điểm nhìn của Phượng.
 - **Ôn** · Phân biệt ai kể với ai nhìn và cảm nhận. Tìm khoảng cách giữa lời ngợi ca và tình huống thực tế để phân tích nói mỉa, nghịch ngữ (26). Khi so sánh truyện (27), trình bày kết quả (34), dùng cùng tiêu chí cho hai đoạn rồi lí giải vì sao cách kể tạo hiệu quả khác nhau.
 - **Thử ngay** · “Cả phòng vỗ tay khi Nam nhận giải. Nam chỉ nghe tiếng tờ giấy trong túi áo mình sột soạt.” Ai kể, điểm nhìn ở câu sau nghiêng về ai? Từ nào làm em nghĩ vậy?
 - **Luyện tiếp** · Đề 7 I.1 và I.4 về ngôi kể, điểm nhìn. Đề 14 II.1 về đặc trưng tiểu thuyết. Đề 19 II.2 để so sánh truyện.
@@ -65,7 +65,7 @@ Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể kh�
 
 ### Bài 8 · Dữ liệu trong văn bản thông tin · tr. 63
 
-- **Đọc** · Pa-ra-na (65), Giáo dục khai phóng ở Việt Nam nhìn từ Đông Kinh Nghĩa Thục (69), Đời muối (75), đọc thêm Sách thay đổi lịch sử loài người (88).
+- **Đọc** · Pa-ra-na (65), Đồ dùng mây tre đan (69), Đời muối (75), đọc thêm Sách thay đổi lịch sử loài người (88).
 - **Ôn** · Xác định ai thu thập dữ liệu, vào lúc nào, bằng cách nào và dữ liệu trả lời được câu hỏi gì. Phân biệt nguồn sơ cấp, thứ cấp, ý kiến và dữ kiện. Đối chiếu nhan đề, hình ảnh và phần chữ. Ghi nguồn (78), viết thư đúng người nhận và mục đích (80), dùng bằng chứng khi tranh biện (85).
 - **Thử ngay** · Trong một khảo sát giả định tại câu lạc bộ đọc sách, 24/30 thành viên muốn thư viện mở tối. Có thể dùng kết quả đó để nói 80% học sinh toàn trường muốn như vậy không? Hãy đề xuất một nhan đề chính xác hơn.
 - **Luyện tiếp** · Đề 29 I.3 hoặc 50 I.3 về dữ liệu. Đề 34 I.1–2 cần xem bản có hình, II.1 yêu cầu viết thư. Đề 36 I.3 cũng cần bản có hình.

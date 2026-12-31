@@ -2,11 +2,11 @@
 
 [Địa lí 12 tại NXB Giáo dục Việt Nam](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/dia-li-12-939943182.939943182)
 
-Mã KA dùng để lưu tiến độ, không suy ra số bài từ mã. Ưu tiên tên chủ đề trong SGK chỉnh sửa 2026. Số bài gợi tra, chưa xác nhận từng trang với bản mới.
+Mã KA dùng để lưu tiến độ, không suy ra số bài từ mã. Ưu tiên tên chủ đề trong SGK chỉnh sửa 2026. Mốc trang in theo mục lục NXB tr. 3, bản tái bản lần thứ hai có chỉnh lí, bổ sung. Tra kho kiến thức theo mã bài.
 
 Che phần ghi nhớ khi tự kiểm. Trả lời mỗi thẻ trước khi xem mặt sau trong tệp chữa. Câu luyện do KA soạn. Mã G và M dẫn tới bảng tra SGK.
 
-## DL01 · Bài 1 · Vị trí và lãnh thổ
+## DL01 · Bài 1 · Vị trí và lãnh thổ · tr. 5
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -24,7 +24,7 @@ THPT · G01 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G01 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL02 · Bài 2 · Khí hậu nhiệt đới ẩm gió mùa
+## DL02 · Bài 2 · Khí hậu nhiệt đới ẩm gió mùa · tr. 10
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -42,7 +42,7 @@ THPT · G02 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G02 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL03 · Bài 3 · Phân hóa tự nhiên
+## DL03 · Bài 3 · Phân hóa tự nhiên · tr. 17
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -60,7 +60,7 @@ THPT · G03 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G03 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL04 · Bài 4 · Thực hành báo cáo về phân hóa tự nhiên
+## DL04 · Bài 4 · Thực hành báo cáo về phân hóa tự nhiên · tr. 27
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -78,7 +78,7 @@ THPT · G04 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G04 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL05 · Bài 5 · Tài nguyên và môi trường
+## DL05 · Bài 5 · Tài nguyên và môi trường · tr. 28
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -96,7 +96,7 @@ THPT · G05 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G05 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL36 · Bài 6 · Thực hành tuyên truyền sử dụng hợp lí tài nguyên và bảo vệ môi trường
+## DL36 · Bài 6 · Thực hành tuyên truyền sử dụng hợp lí tài nguyên hoặc bảo vệ môi trường ở địa phương · tr. 33
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -114,7 +114,7 @@ THPT · M06 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển M06 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL06 · Bài 7 · Dân số và phân bố dân cư
+## DL06 · Bài 7 · Dân số và phân bố dân cư · tr. 34
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -132,7 +132,7 @@ THPT · G06 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G06 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL07 · Bài 8 · Lao động và việc làm
+## DL07 · Bài 8 · Lao động và việc làm · tr. 39
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -150,7 +150,7 @@ THPT · G07 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G07 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL08 · Bài 9 · Đô thị hóa
+## DL08 · Bài 9 · Đô thị hóa · tr. 43
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -168,7 +168,7 @@ THPT · G08 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G08 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL09 · Bài 10 · Thực hành báo cáo dân cư
+## DL09 · Bài 10 · Thực hành báo cáo dân cư · tr. 46
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -186,7 +186,7 @@ THPT · G09 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G09 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL10 · Bài 11 · Cơ cấu kinh tế · Đọc và tính tỉ trọng
+## DL10 · Bài 11 · Chuyển dịch cơ cấu kinh tế · tr. 47
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -204,7 +204,7 @@ THPT · G10 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G10 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL11 · Bài 12 · Nông nghiệp
+## DL11 · Bài 12 · Nông nghiệp · tr. 51
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -222,7 +222,7 @@ THPT · G11 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G11 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL12 · Bài 13 · Lâm nghiệp và thủy sản
+## DL12 · Bài 13 · Lâm nghiệp và thủy sản · tr. 59
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -240,7 +240,7 @@ THPT · G12 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G12 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL13 · Bài 14 · Tổ chức sản xuất nông nghiệp theo lãnh thổ
+## DL13 · Bài 14 · Tổ chức sản xuất nông nghiệp theo lãnh thổ · tr. 66
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -258,7 +258,7 @@ THPT · G13 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G13 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL14 · Bài 15 · Thực hành biểu đồ quy mô và cơ cấu nông, lâm, thủy sản
+## DL14 · Bài 15 · Thực hành về vai trò, phát triển và cơ cấu nông, lâm, thủy sản · tr. 69
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -276,7 +276,7 @@ THPT · G14 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G14 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL15 · Bài 16 · Chuyển dịch cơ cấu công nghiệp
+## DL15 · Bài 16 · Chuyển dịch cơ cấu công nghiệp · tr. 70
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -294,7 +294,7 @@ THPT · G15 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G15 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL16 · Bài 17 · Các ngành công nghiệp
+## DL16 · Bài 17 · Các ngành công nghiệp · tr. 74
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -312,7 +312,7 @@ THPT · G16 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G16 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL17 · Bài 18 · Tổ chức lãnh thổ công nghiệp
+## DL17 · Bài 18 · Tổ chức lãnh thổ công nghiệp · tr. 83
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -330,7 +330,7 @@ THPT · G17 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G17 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL18 · Bài 19 · Thực hành biểu đồ công nghiệp
+## DL18 · Bài 19 · Thực hành biểu đồ công nghiệp · tr. 86
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -348,7 +348,7 @@ THPT · G18 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G18 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL19 · Bài 20 · Dịch vụ và các nhân tố phân bố
+## DL19 · Bài 20 · Dịch vụ và các nhân tố phân bố · tr. 87
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -366,7 +366,7 @@ THPT · G19 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G19 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL20 · Bài 21 · Vận tải và viễn thông
+## DL20 · Bài 21 · Vận tải và viễn thông · tr. 90
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -384,7 +384,7 @@ THPT · G20 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G20 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL21 · Bài 22 · Thương mại và du lịch
+## DL21 · Bài 22 · Thương mại và du lịch · tr. 96
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -402,7 +402,7 @@ THPT · G21 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G21 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL22 · Bài 23 · Thực hành tìm hiểu dịch vụ
+## DL22 · Bài 23 · Thực hành tìm hiểu dịch vụ · tr. 102
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -420,7 +420,7 @@ THPT · G22 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G22 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL23 · Bài 24 · Khai thác thế mạnh ở Trung du và miền núi phía Bắc
+## DL23 · Bài 24 · Khai thác thế mạnh ở Trung du và miền núi phía Bắc · tr. 103
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -438,7 +438,7 @@ THPT · G23 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G23 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL24 · Bài 25 · Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng
+## DL24 · Bài 25 · Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng · tr. 110
 
 Liên hệ vận tải biển và dịch vụ cảng với bài thực hành tiếp theo. Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -456,7 +456,7 @@ THPT · G24 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G24 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL37 · Bài 26 · Thực hành về kinh tế biển ở Đồng bằng sông Hồng
+## DL37 · Bài 26 · Thực hành về kinh tế biển ở Đồng bằng sông Hồng · tr. 118
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -474,7 +474,7 @@ THPT · M26 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển M26 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL25 · Bài 27 · Phát triển kinh tế – xã hội ở Bắc Trung Bộ
+## DL25 · Bài 27 · Phát triển kinh tế – xã hội ở Bắc Trung Bộ · tr. 119
 
 Chú ý phát triển du lịch gắn với bảo tồn di sản. Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -492,7 +492,7 @@ THPT · G25 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G25 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL26 · Bài 28 · Nam Trung Bộ · Liên kết Duyên hải Nam Trung Bộ và Tây Nguyên
+## DL26 · Bài 28 · Phát triển kinh tế – xã hội ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ) · tr. 129
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -510,7 +510,7 @@ THPT · G26 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G26 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL27 · Bài 29 · Thực hành về kinh tế và quốc phòng, an ninh ở Nam Trung Bộ
+## DL27 · Bài 29 · Thực hành về ý nghĩa của phát triển kinh tế – xã hội đối với quốc phòng, an ninh ở Nam Trung Bộ · tr. 141
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -528,7 +528,7 @@ THPT · G27 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G27 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL29 · Bài 30 · Phát triển kinh tế – xã hội ở Đông Nam Bộ
+## DL29 · Bài 30 · Phát triển kinh tế – xã hội ở Đông Nam Bộ · tr. 142
 
 Liên hệ kinh tế biển với công nghiệp và dịch vụ. Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -546,7 +546,7 @@ THPT · G29 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G29 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL30 · Bài 31 · Đồng bằng sông Cửu Long và sử dụng tự nhiên
+## DL30 · Bài 31 · Đồng bằng sông Cửu Long và sử dụng tự nhiên · tr. 153
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -564,7 +564,7 @@ THPT · G30 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G30 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL31 · Bài 32 · Thực hành về biến đổi khí hậu ở Đồng bằng sông Cửu Long
+## DL31 · Bài 32 · Thực hành về biến đổi khí hậu ở Đồng bằng sông Cửu Long · tr. 162
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -582,7 +582,7 @@ THPT · G31 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G31 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL33 · Bài 33 · Kinh tế và an ninh biển, đảo
+## DL33 · Bài 33 · Kinh tế và an ninh biển, đảo · tr. 163
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -600,7 +600,7 @@ THPT · G33 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G33 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL34 · Bài 34 · Thực hành truyền thông về bảo vệ chủ quyền biển, đảo
+## DL34 · Bài 34 · Thực hành truyền thông về bảo vệ chủ quyền biển, đảo · tr. 171
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 
@@ -618,7 +618,7 @@ THPT · G34 · Giải thích lựa chọn bằng một dẫn chứng, ghi đơn 
 
 CA4 · Nhờ KA chuyển G34 thành một câu luyện bốn lựa chọn có một đáp án đúng.
 
-## DL35 · Bài 35 · Thực hành địa lí địa phương
+## DL35 · Bài 35 · Thực hành địa lí địa phương · tr. 172
 
 Tra theo tên chủ đề trong SGK chỉnh sửa 2026. Các số liệu tự kiểm là giả định.
 

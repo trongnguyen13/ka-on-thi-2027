@@ -2,9 +2,9 @@
 
 [Tiếng Anh · Global Success](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/tieng-anh-12-global-success-939893521.939893521)
 
-Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể khác ấn bản của em. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
+Tra theo tên bài. Mốc trang theo bản NXB tái bản lần thứ hai. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
 
-Bài tự soạn để ôn tập, không phải đề chính thức hay dự báo năm 2027. Các mã luyện tiếp trỏ đến tài liệu KA và kho tham khảo. Số trang theo bản thư viện, nhãn tra trang là gợi ý đọc. Khi trích dẫn, cần mở sách kiểm tra nguyên văn, hình, đơn vị và chú thích.
+Bài tự soạn để ôn tập, không phải đề chính thức hay dự báo năm 2027. Các mã luyện tiếp trỏ đến tài liệu KA và kho tham khảo. Số trang theo bản NXB đã tra. Nhãn từng mục dùng để gợi đọc. Khi trích dẫn, cần mở sách kiểm tra nguyên văn, hình, đơn vị và chú thích.
 
 Che phần ghi nhớ khi tự kiểm. Đọc hai mặt trước của thẻ rồi thử giải thích. Làm lần lượt ba câu, ghi mã và lí do. Chỉ mở phần chữa sau khi nộp. Nếu cần sửa, thử lại bằng ví dụ mới vào ngày hôm sau.
 

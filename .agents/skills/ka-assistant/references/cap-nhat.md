@@ -40,9 +40,19 @@ Chỉ tra cơ quan có thẩm quyền ngoài NXB để kiểm chứng quy địn
 3. Với yêu cầu cập nhật KA, xem [bản phát hành](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest). Phân biệt ngày phát hành phần mềm với ngày kiểm chứng kiến thức. Khi có bản mới, hướng dẫn mở KA On thi 2027 trên Windows hoặc nhập lại ka-assistant.zip trong ChatGPT. Không gửi tên, mã học sinh, bài làm hay lịch sử khi tra cứu.
 4. Nếu không có mạng, nêu mốc rà soát khi nó ảnh hưởng câu hỏi. Ví dụ “Mình chưa xác nhận được địa giới của năm này. Ta luyện tính mật độ dân số với bảng giả định trước nhé.” Sau 30 ngày nên kiểm tra lại cả danh mục sách. Không tự nâng ngày xác minh chỉ vì vừa mở KA.
 
+## Bản sách đã tra ngày 31/12/2026
+
+Đã đọc bằng nhận dạng chữ, kiểm tra mục lục, các trang mở đầu và chọn mẫu hình, bảng. Các trang in 1 đến trang xuất bản được tính một lần. Bìa và mặt trong bìa không tính. Phần nghe Tiếng Anh chờ kiểm chứng. Chưa xác nhận nguyên văn từng dòng hay mọi chi tiết nhỏ trên bản đồ.
+
+- [Ngữ văn 12, tập một](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-12-tap-mot.4701645717) · Tái bản lần thứ hai · ISBN 978-604-0-39276-3 · 168 trang in
+- [Ngữ văn 12, tập hai](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-12-tap-hai.4701652341) · Tái bản lần thứ hai · ISBN 978-604-0-39277-0 · 140 trang in
+- [Tiếng Anh 12 – Global Success](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tieng-anh-12-global-success.4879792656) · Tái bản lần thứ hai · ISBN 978-604-0-39370-8 · 156 trang in
+- [Lịch sử 12](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-12.4714903732) · Tái bản lần thứ hai · ISBN 978-604-0-39271-8 · 112 trang in
+- [Địa lí 12](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-dia-li-12.4847747175) · Tái bản lần thứ hai, có chỉnh lí, bổ sung · ISBN 978-604-0-39247-3 · 176 trang in
+
 ## Nguồn và phạm vi
 
-- [Thông báo SGK năm học 2026–2027](https://xaydungchinhsach.chinhphu.vn/thong-bao-ve-su-dung-sach-giao-khoa-trong-nam-hoc-20262027-119260501091719617.htm) · [Thông báo của NXB Giáo dục Việt Nam](https://www.nxbgd.vn/bai-viet/nha-xuat-ban-giao-duc-viet-nam-thong-bao-ve-viec-su-dung-sach-giao-khoa-nam-hoc-2026-2027). Địa lí 12 nằm trong danh mục chỉnh sửa. Các mốc trang Văn, Anh và Sử từ bản từng tra chỉ giúp tìm bài.
+- [Thông báo SGK năm học 2026–2027](https://xaydungchinhsach.chinhphu.vn/thong-bao-ve-su-dung-sach-giao-khoa-trong-nam-hoc-20262027-119260501091719617.htm) · [Thông báo của NXB Giáo dục Việt Nam](https://www.nxbgd.vn/bai-viet/nha-xuat-ban-giao-duc-viet-nam-thong-bao-ve-viec-su-dung-sach-giao-khoa-nam-hoc-2026-2027). Địa lí 12 nằm trong danh mục chỉnh sửa. Dùng mốc trang in của ấn bản đã tra trong kho KA 2.0.
 - [Ngữ văn 12 tập một](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-mot-940003905.940003905) · [tập hai](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-hai-940165602.940165602). Tra đúng nhan đề, tác giả, thể loại. Luyện đọc văn bản mới, không suy ra văn bản sẽ thi.
 - [Tiếng Anh 12 Global Success](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/tieng-anh-12-global-success-939893521.939893521). Dùng tên Unit, kĩ năng và mục Language. Đối chiếu tệp nghe trước khi nhận đáp án nghe.
 - [Lịch sử 12](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/lich-su-12-939853322.939853322). Tách mốc trong tư liệu khỏi hiện tại. ASEAN có 10 thành viên từ 1999 trước khi [Timor-Leste gia nhập ngày 26/10/2025](https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/).

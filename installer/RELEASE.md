@@ -1,4 +1,6 @@
-**Tìm tài liệu theo bộ Kết nối tri thức với cuộc sống** · Khi tìm tài liệu trên Internet, KA chỉ chọn học liệu lớp 12 do NXB Giáo dục Việt Nam phát hành hoặc xác nhận cho bộ Kết nối tri thức với cuộc sống. KA ghi nguồn khi dùng và báo cho em nếu chưa xác minh được. Đề trong kho riêng và bài KA tự soạn có nhãn riêng. Quy định và định dạng thi được kiểm tra riêng qua thông báo chính thức.
+**KA 2.0 · Kho kiến thức bốn môn**
+
+Tra 77 bài và phần ôn theo tên, mã hoặc từ khóa không dấu. Mỗi mục có kiến thức nền, mục tiêu, trọng tâm, lỗi thường gặp và câu tự kiểm. Đã đối chiếu mục lục và đầu bài theo năm cuốn Kết nối tri thức tái bản lần thứ hai. Phần nghe Tiếng Anh chờ kiểm chứng. Mở lại hai đoạn đọc Ngữ văn đã thay ở tập một tr. 19 và tập hai tr. 69. Lịch sử thi giữ nguyên. Máy tính cập nhật học liệu qua KA On thi 2027. Gói ChatGPT nhập riêng cần tải lại.
 
 **[Tải Cai-KA.exe cho Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)**
 

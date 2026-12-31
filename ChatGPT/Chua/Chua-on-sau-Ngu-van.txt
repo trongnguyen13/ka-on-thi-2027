@@ -12,7 +12,7 @@ Thẻ 2 · “Tôi” có thể nằm trong lời thoại. Hãy tìm tiếng nó
 2. Thông hiểu · Của Minh. Động từ “thấy” đưa người đọc vào cảm giác ngột ngạt của cậu.
 3. Vận dụng · Ví dụ “Qua khe cửa, tôi thấy Minh gấp thư. Cậu kéo cổ áo rồi mở tung cửa sổ.” Cử chỉ thay cho lời khẳng định nội tâm.
 
-Khi còn vướng · Với Xuân Tóc Đỏ cứu quốc, đối chiếu lời tán dương với kết quả thực tế. Với đoạn tiểu thuyết thứ hai trong sách của em, khoanh lời kể và đánh dấu chi tiết cho biết ai đang quan sát. Khi so sánh, dùng cùng tiêu chí và dẫn một chi tiết mỗi bên.
+Khi còn vướng · Với Xuân Tóc Đỏ cứu quốc, đối chiếu lời tán dương với kết quả thực tế. Với Mùa lá rụng trong vườn, khoanh lời kể và đánh dấu chi tiết cho biết ai đang quan sát. Khi so sánh, dùng cùng tiêu chí và dẫn một chi tiết mỗi bên.
 
 ## VA02 · Bài 2 · Những thế giới thơ · Ngữ văn · Tập 1 · tr. 40–61
 

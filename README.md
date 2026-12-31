@@ -2,6 +2,14 @@
 
 Ôn **Ngữ văn, Tiếng Anh, Lịch sử và Địa lí** cho kỳ thi tốt nghiệp THPT và từng phần của bài thi đánh giá Bộ Công an. KA có 7 skill cho Codex, hướng dẫn dùng với ChatGPT và phòng kiểm tra chạy trên máy của em.
 
+## Kho kiến thức KA 2.0
+
+[Ngữ văn](ChatGPT/Kho-Ngu-van.txt) · [Tiếng Anh](ChatGPT/Kho-Tieng-Anh.txt) · [Lịch sử](ChatGPT/Kho-Lich-su.txt) · [Địa lí](ChatGPT/Kho-Dia-li.txt)
+
+Mở [Góc tự học](Hoc-va-tu-kiem.html), gõ tên bài, mã hoặc chủ đề, chẳng hạn “mây tre đan” hoặc “câu sai khiến”. Em có thể đọc mục tiêu và kiến thức nền, thử giải thích bằng lời của mình rồi làm ba câu tự kiểm. Trong cuộc trò chuyện, nhắn “KA, cho em ôn VA08, đợi em trả lời rồi mới chữa”.
+
+Kho có 77 mục, 154 thẻ và 231 câu tự kiểm. Số trang theo 5 sách tái bản lần thứ hai. [Bảng tra theo trang](Theo-doi-trang.csv) liệt kê 752 trang in đã được nhận dạng chữ. Đã đối chiếu mục lục, đầu bài và kiểm tra chọn mẫu hình, bảng. Hãy xem bản gốc để lấy số liệu hoặc trích dẫn chính xác. Phần nghe Tiếng Anh chờ kiểm chứng.
+
 ## Học tiếp theo đúng sách
 
 Khi tìm tài liệu trên Internet, KA chỉ chọn học liệu lớp 12 do NXB Giáo dục Việt Nam phát hành hoặc xác nhận cho bộ Kết nối tri thức với cuộc sống. KA ghi nguồn khi dùng và báo cho em nếu chưa xác minh được. Đề trong kho riêng và bài KA tự soạn có nhãn riêng.
