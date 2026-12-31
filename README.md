@@ -2,9 +2,68 @@
 
 Ôn **Toán, Ngữ văn, Tiếng Anh, Lịch sử và Địa lí** theo bộ sách *Kết nối tri thức với cuộc sống*.
 
-## Bắt đầu học với ChatGPT
+[Cài đặt mới](#cài-đặt-mới) · [Cập nhật bộ skill](#cập-nhật-bộ-skill) · [Hướng dẫn](#hướng-dẫn)
 
-**1. Bấm nút sao chép ở góc phải khung tin nhắn.**
+## Cài đặt mới
+
+Muốn **thi thử có tính giờ và lưu điểm** trên Windows hoặc MacBook? Em làm theo các bước dưới đây. Nếu chỉ muốn ôn bài trong ChatGPT, [bắt đầu học ngay](#hướng-dẫn).
+
+**Bước 1.** Mở **ChatGPT** hoặc **Codex** trên máy tính. Sao chép cả khung dưới đây, dán vào ô nhắn tin rồi bấm **Gửi**.
+
+```text
+Cài KA trên máy này giúp em để em thi thử.
+https://github.com/trongnguyen13/ka-on-thi-2027
+```
+
+**Bước 2.** Nếu ứng dụng hỏi quyền cài đặt, đọc kỹ và chỉ đồng ý khi em muốn cài.
+
+**Bước 3.** Khi cài xong, mở **KA On thi 2027** trên màn hình nền. Chọn **Ôn theo bài** hoặc **Làm đề kiểm tra**.
+
+<details>
+<summary>ChatGPT không cài được trên máy của em?</summary>
+
+ChatGPT cần [quyền thao tác trên máy](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) để cài KA. Em cũng có thể tự tải về.
+
+- **Windows 10 hoặc 11** · [Tải bộ cài Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe), mở `Cai-KA.exe` và chọn **Cài đặt**. Bộ cài chưa ký số. Nếu máy chặn, dùng bản ZIP bên dưới.
+- **MacBook hoặc Windows** · [Tải bản ZIP](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip) và giải nén toàn bộ. Mở `Hoc-va-tu-kiem.html` để ôn bài hoặc `Kiem-tra.html` để thi thử.
+
+[Xem hướng dẫn cài đặt chi tiết](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md)
+
+</details>
+
+<details>
+<summary>Em chỉ muốn thêm gia sư KA vào ChatGPT hoặc dùng Codex?</summary>
+
+**ChatGPT** · Nếu tài khoản hỗ trợ tải skill lên, [tải gói gia sư KA](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) rồi [làm theo hướng dẫn nhập gói](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md#chatgpt-desktop). Cài KA trên máy không tự thêm gói này vào tài khoản ChatGPT.
+
+**Codex** · Mở lại Codex và gõ `$ka-assistant`. Nếu chưa thấy KA, chọn **Mở thư mục KA** trong ứng dụng KA rồi mở thư mục đó làm dự án trong Codex. Nếu dùng bản ZIP, giữ cả thư mục ẩn `.agents` khi giải nén.
+
+</details>
+
+## Cập nhật bộ skill
+
+Nếu máy em có biểu tượng **KA On thi 2027**, hãy kết nối mạng rồi mở biểu tượng đó trên màn hình nền. KA tự kiểm tra và cập nhật học liệu, phòng thi và 7 skill Codex khi có bản mới.
+
+Em cũng có thể nhắn **KA, cập nhật** nếu ChatGPT được phép mở ứng dụng trên máy. Khi cập nhật xong, mở lại trang học và Codex nếu đang dùng.
+
+<details>
+<summary>Em đã tải gói riêng hoặc bản ZIP thì cập nhật thế nào?</summary>
+
+| Em đang dùng | Cách cập nhật |
+| --- | --- |
+| Gia sư KA đã nhập vào ChatGPT | [Tải gói gia sư mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) rồi nhập lại vào ChatGPT. |
+| Bản ZIP trên máy | Trong **Lịch sử**, chọn **Sao lưu tất cả lượt của em**. [Tải bản mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip), giải nén vào thư mục mới, rồi chọn **Nhập bản sao** và dùng lại mã cũ. |
+| Lệnh `$ka-toan` cài riêng trong Codex | [Tải lại gói Toán](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip) rồi cập nhật thư mục `ka-toan` đã cài riêng. Nếu học Toán qua mục 9 của KA, em không cần tải gói này. |
+
+[Xem phiên bản mới nhất](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest) · [Xử lý lỗi cập nhật](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/installer/README.md)
+
+</details>
+
+## Hướng dẫn
+
+### Học với ChatGPT
+
+Sao chép cả khung dưới đây, dán vào ChatGPT rồi bấm **Gửi**.
 
 ```text
 Em muốn ôn lớp 12 với KA theo sách Kết nối tri thức.
@@ -12,9 +71,7 @@ Hãy hỏi em muốn ôn môn nào, rồi cho em làm từng câu.
 https://github.com/trongnguyen13/ka-on-thi-2027
 ```
 
-**2. Mở ChatGPT, dán vào ô nhắn tin rồi bấm Gửi.**
-
-Khi KA hỏi, em chỉ cần nhắn tên môn muốn học. Em cũng có thể nói rõ mình cần luyện gì.
+Khi KA hỏi, em chỉ cần nhắn tên môn. Nếu biết mình muốn luyện gì, em có thể nhắn cụ thể hơn.
 
 > Em muốn ôn Toán. Em có 15 phút để luyện đạo hàm.
 
@@ -41,41 +98,10 @@ Em vẫn có thể nhắn tên môn và bài muốn ôn. Ví dụ, “Em đang h
 
 </details>
 
-## Thi thử trên máy tính
-
-Nếu em đã cài KA, mở **KA On thi 2027 → Làm đề kiểm tra**, chọn môn, nhập mã học sinh rồi bấm **Bắt đầu làm bài**. Dùng lại cùng mã cho những lần sau để xem tiến bộ.
-
 <details>
-<summary>Em chưa cài KA trên Windows hoặc MacBook?</summary>
+<summary>Các câu em có thể nhắn cho KA</summary>
 
-Mở ứng dụng ChatGPT trên máy tính, sao chép cả khung và gửi.
-
-```text
-Cài KA trên máy này giúp em để em thi thử.
-https://github.com/trongnguyen13/ka-on-thi-2027
-```
-
-Nếu ChatGPT hỏi quyền thao tác trên máy, đọc kỹ rồi chỉ đồng ý khi em muốn cài. Khi cài xong, mở **KA On thi 2027** trên màn hình nền. KA kiểm tra bản mới mỗi lần em mở biểu tượng này.
-
-Nếu ChatGPT không thể cài trên máy, em có thể dùng [bộ cài Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe) hoặc [bản tải về cho MacBook và Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip). Bộ cài chưa ký số. Nếu máy chặn, dùng bản tải về và giải nén để mở trang học.
-
-</details>
-
-<details>
-<summary>Em muốn xem điểm và biết nên ôn gì tiếp?</summary>
-
-1. Trong phòng thi, nhập mã của em rồi chọn **Xem lịch sử**.
-2. Chọn **Tóm tắt cho ChatGPT**, đọc lại rồi bấm **Sao chép tóm tắt**.
-3. Dán vào cuộc trò chuyện riêng và hỏi **KA, hôm nay em nên học gì?**
-
-Chỉ gửi phần em muốn chia sẻ. Giữ tệp sao lưu bài thi cho riêng em.
-
-</details>
-
-<details>
-<summary>Em có thể nhờ KA làm gì trên máy?</summary>
-
-| Nhắn cho KA | Em sẽ làm gì? |
+| Nhắn cho KA | KA sẽ giúp em |
 | --- | --- |
 | Mở KA | Mở ứng dụng trên máy và kiểm tra phiên bản |
 | KA, em muốn học | Chọn trong 9 mục của 5 môn |
@@ -85,59 +111,52 @@ Chỉ gửi phần em muốn chia sẻ. Giữ tệp sao lưu bài thi cho riêng
 | KA, hôm nay em nên học gì? | Nhận kế hoạch theo thời gian và các lỗi đã chia sẻ |
 | KA, cập nhật | Kiểm tra bản mới cho ứng dụng và học liệu trên máy |
 
-ChatGPT cần [quyền dùng máy](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) để mở ứng dụng hoặc đọc tệp. Nếu không có quyền, em có thể tự mở phòng thi và học qua tin nhắn.
-
 </details>
 
-<details>
-<summary>Cách mở KA sau khi tải về</summary>
+### Làm bài thi thử
 
-**Nếu tải bộ cài Windows**
-
-1. Mở `Cai-KA.exe` và chọn **Cài đặt**.
-2. Mở **KA On thi 2027** trên màn hình nền. Mỗi lần mở, KA sẽ kiểm tra bản cập nhật.
-3. Chọn **Ôn theo bài** để học hoặc **Làm đề kiểm tra** để thi thử.
-
-Bộ cài chưa được ký số. Em có thể [kiểm tra tệp tải về](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/installer/README.md) hoặc dùng bản ZIP nếu Windows chặn cài đặt.
-
-**Nếu cài qua trợ lý trên MacBook**
-
-Nhấp đúp vào **KA On thi 2027** trên màn hình nền. Em có thể học và thi ngay bằng trình duyệt. Mở **Mở thư mục KA** để tìm học liệu. Khi không có mạng, KA giữ bản đã cài. [Hướng dẫn cài và cập nhật](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md).
-
-**Nếu tải bản ZIP** · Cập nhật thủ công
-
-Giải nén toàn bộ `KA-2027.zip`, mở thư mục vừa giải nén rồi nhấp đúp vào một trong hai tệp sau.
-
-- `Hoc-va-tu-kiem.html` để ôn theo bài.
-- `Kiem-tra.html` để thi thử.
-
-Nếu thấy nhiều dòng mã trên GitHub, em đang xem nội dung tệp. Hãy mở tệp đã giải nén trên máy bằng trình duyệt.
-
-</details>
-
-<details>
-<summary>Cách ôn theo bài, nộp bài và giữ lịch sử thi</summary>
-
-**Thử một bài Ngữ văn**
-
-1. Trong Góc tự học, gõ `may tre dan` vào ô **Tìm trong 4 môn** rồi nhấn **Enter**.
-2. KA mở bài **VA08** có văn bản *Đồ dùng mây tre đan*. Đọc trọng tâm, tự trả lời ba câu rồi chọn **Xem lời giải và tự chấm**.
-3. Bấm **Ghi ngày ôn hôm nay**. Em có thể dừng ở đây hoặc chọn **Mở phòng kiểm tra** để thi thử.
-
-**Khi sẵn sàng thi thử**
-
-1. Trong phòng kiểm tra, chọn kỳ thi, môn và nhập một biệt danh làm mã học sinh. Dùng lại mã này mỗi lần thi.
+1. Mở **KA On thi 2027 → Làm đề kiểm tra**. Chọn kỳ thi và môn, rồi nhập một biệt danh làm mã học sinh. Dùng lại mã này mỗi lần thi.
 2. Xem thời gian làm bài rồi bấm **Bắt đầu làm bài**. Nếu còn bài dở của cùng môn và kỳ thi, KA sẽ mở lại bài đó.
 3. Làm bài trực tiếp rồi chọn **Nộp bài**. Với Toán, Anh, Sử, Địa, em xem điểm và lời giải ngay. Với Văn, chọn **Tải bài gửi KA**, gửi tệp cho gia sư chấm rồi nhập phiếu nhận xét.
 
 KA ưu tiên câu chưa gặp và phần em hay sai. Khi luyện nhiều, em có thể gặp lại câu cũ.
 
-> **Giữ lịch sử thi.** Khi em mở trực tiếp tệp HTML, lịch sử được lưu trong trình duyệt. Dùng lại cùng máy, trình duyệt, cách mở và mã học sinh. Trước khi đổi máy, đổi trình duyệt hoặc cập nhật thủ công, chọn **Sao lưu tất cả lượt của em**. Ở bản mới, chọn **Nhập bản sao** và dùng lại mã cũ. Giữ tệp này riêng. Người khác dùng cùng máy có thể xem bài nếu biết mã của em.
+<details>
+<summary>Xem cách thi thử Toán THPT trong 90 phút</summary>
+
+1. Mở **KA On thi 2027 → Làm đề kiểm tra** hoặc mở tệp `Kiem-tra.html` đã giải nén. Chọn **Tốt nghiệp THPT → Toán**.
+2. Nhập mã học sinh, bấm **Bắt đầu làm bài**. Em có **90 phút** kể cả khi đóng trang. Dùng cùng mã, trình duyệt và cách mở để tiếp tục bài đang làm.
+3. Chọn A–D cho 12 câu phần I, đánh dấu từng ý trong 4 câu đúng/sai phần II và nhập số cho 6 câu phần III. Có thể nhập `12,5` hoặc `12.5`.
+4. Khi nộp hoặc hết giờ, KA chấm theo thang 10 (3 + 4 + 3 điểm). Kéo xuống xem lời giải. Trong **Lịch sử**, lọc **THPT · Toán** để xem điểm từng lượt hoặc làm lại dạng còn yếu.
+
+</details>
+
+### Xem điểm và chọn bài ôn tiếp
+
+1. Trong phòng thi, nhập mã của em rồi chọn **Xem lịch sử**.
+2. Chọn **Tóm tắt cho ChatGPT**, đọc lại rồi bấm **Sao chép tóm tắt**.
+3. Dán vào cuộc trò chuyện riêng và hỏi **KA, hôm nay em nên học gì?**
+
+Chỉ gửi phần em muốn chia sẻ. Giữ tệp sao lưu bài thi cho riêng em.
+
+<details>
+<summary>Cách giữ lịch sử khi đổi máy hoặc đổi trình duyệt</summary>
+
+Khi em mở trực tiếp tệp HTML, lịch sử được lưu trong trình duyệt. Dùng lại cùng máy, trình duyệt, cách mở và mã học sinh. Trước khi đổi máy, đổi trình duyệt hoặc cập nhật thủ công, chọn **Sao lưu tất cả lượt của em**. Ở bản mới, chọn **Nhập bản sao** và dùng lại mã cũ. Giữ tệp này riêng. Người khác dùng cùng máy có thể xem bài nếu biết mã của em.
 
 </details>
 
 <details>
-<summary>Ôn Toán 12 cả hai tập và thi thử trong 90 phút</summary>
+<summary>Thử một bài Ngữ văn ở Góc tự học</summary>
+
+1. Trong Góc tự học, gõ `may tre dan` vào ô **Tìm trong 4 môn** rồi nhấn **Enter**.
+2. KA mở bài **VA08** có văn bản *Đồ dùng mây tre đan*. Đọc trọng tâm, tự trả lời ba câu rồi chọn **Xem lời giải và tự chấm**.
+3. Bấm **Ghi ngày ôn hôm nay**. Em có thể dừng ở đây hoặc chọn **Mở phòng kiểm tra** để thi thử.
+
+</details>
+
+<details>
+<summary>Ôn Toán 12 cả hai tập</summary>
 
 Trong Codex, nhắn `$ka-assistant Em muốn ôn công thức Bayes, hỏi em từng câu.` Hoặc chọn **9** khi KA hiện danh sách. Trong ChatGPT, dùng [gói gia sư](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) hoặc gửi [hướng dẫn Toán](ChatGPT/Toan-12.txt) cùng [kho Toán](ChatGPT/Kho-Toan.txt). [Xem phần chữa](ChatGPT/Chua/Chua-Toan.txt) sau khi tự làm.
 
@@ -145,13 +164,6 @@ Kho Toán có **19 bài và 57 câu luyện** trong chat.
 
 - **Tập một (T01–T10)** · Đạo hàm và đồ thị, vectơ trong không gian, thống kê số liệu ghép nhóm. Thử nhắn “KA, cho em ôn T03. Vì sao mẫu bằng 0 chưa chắc có tiệm cận đứng?” [Đọc Tập một tại NXB](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-mot.4701677790).
 - **Tập hai (T11–T19)** · Nguyên hàm và tích phân, phương pháp tọa độ trong không gian, xác suất có điều kiện. Thử nhắn “KA, cho em luyện T19 bằng sơ đồ cây.” [Đọc Tập hai tại NXB](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-hai.4701686488).
-
-### Thi thử Toán THPT trên máy
-
-1. Mở **KA On thi 2027 → Làm đề kiểm tra** hoặc mở tệp `Kiem-tra.html` đã giải nén. Chọn **Tốt nghiệp THPT → Toán**.
-2. Nhập mã học sinh, bấm **Bắt đầu làm bài**. Em có **90 phút** kể cả khi đóng trang. Dùng cùng mã, trình duyệt và cách mở để tiếp tục bài đang làm.
-3. Chọn A–D cho 12 câu phần I, đánh dấu từng ý trong 4 câu đúng/sai phần II và nhập số cho 6 câu phần III. Có thể nhập `12,5` hoặc `12.5`.
-4. Khi nộp hoặc hết giờ, KA chấm theo thang 10 (3 + 4 + 3 điểm). Kéo xuống xem lời giải. Trong **Lịch sử**, lọc **THPT · Toán** để xem điểm từng lượt hoặc làm lại dạng còn yếu.
 
 <details>
 <summary>Em muốn dùng riêng lệnh $ka-toan trong Codex?</summary>
@@ -163,23 +175,9 @@ Kho Toán có **19 bài và 57 câu luyện** trong chat.
 </details>
 
 <details>
-<summary>Dùng học liệu đã tải về trong ChatGPT hoặc Codex</summary>
+<summary>Dùng tệp học liệu trong ChatGPT</summary>
 
 **ChatGPT dùng tệp rời** · Mở [tệp hướng dẫn](ChatGPT/Gia-su-2027.txt) và sao chép toàn bộ nội dung vào chat mới. Để gia sư tra đúng bài, gửi thêm tệp của môn em học. Chọn [Toán](ChatGPT/Kho-Toan.txt), [Ngữ văn](ChatGPT/Kho-Ngu-van.txt), [Tiếng Anh](ChatGPT/Kho-Tieng-Anh.txt), [Lịch sử](ChatGPT/Kho-Lich-su.txt) hoặc [Địa lí](ChatGPT/Kho-Dia-li.txt). Nếu đã cài KA, chọn **Mở thư mục KA** → **ChatGPT** để tìm các tệp này.
-
-**Codex** · Mở lại Codex sau khi cài KA. Nếu dùng bản ZIP, giữ thư mục ẩn `.agents` và mở thư mục chứa `Kiem-tra.html` làm dự án. Em chỉ cần nhớ `$ka-assistant`.
-
-Nếu tài khoản hỗ trợ, em có thể [nhập gói gia sư vào ChatGPT](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md#chatgpt-desktop). Gói nhập riêng cần cập nhật thủ công.
-
-</details>
-
-## Câu hỏi thường gặp
-
-<details>
-<summary>Em đã cài KA nhưng chưa thấy gia sư trong ChatGPT hoặc Codex?</summary>
-
-- **ChatGPT** · Bộ cài trên máy không tự thêm KA vào tài khoản ChatGPT. Em có thể dùng tệp hướng dẫn ở trên. Nếu tài khoản cho phép tải skill lên, hãy nhập [ka-assistant.zip](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) theo [hướng dẫn cho ChatGPT](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md#chatgpt-desktop). Khi có bản mới, em cần tải lại gói này.
-- **Codex** · Trong ứng dụng KA, chọn **Mở thư mục KA**. Mở chính thư mục đó làm dự án trong Codex, tạo cuộc trò chuyện mới rồi gõ `$ka-assistant`.
 
 </details>
 
@@ -206,7 +204,7 @@ KA dùng định dạng tốt nghiệp THPT từ năm 2025 và mẫu Bộ Công 
 <details>
 <summary>Hướng dẫn dành cho trợ lý ChatGPT Desktop và Codex</summary>
 
-Khi học sinh gửi lời nhắn học ở đầu trang, hỏi ngay “Em muốn ôn Toán, Ngữ văn, Tiếng Anh, Lịch sử hay Địa lí?” rồi đợi. Nếu đã nêu môn, vào bài ngay. Dùng [hướng dẫn gia sư](ChatGPT/Gia-su-2027.txt) và [cách tìm KA trên máy](ChatGPT/KA-Desktop.txt) khi có quyền. Nếu chưa đọc được học liệu, nói rõ và dùng bài tự soạn phù hợp thay vì nhận đã đọc.
+Khi học sinh gửi lời nhắn ở mục Học với ChatGPT, hỏi ngay “Em muốn ôn Toán, Ngữ văn, Tiếng Anh, Lịch sử hay Địa lí?” rồi đợi. Nếu đã nêu môn, vào bài ngay. Dùng [hướng dẫn gia sư](ChatGPT/Gia-su-2027.txt) và [cách tìm KA trên máy](ChatGPT/KA-Desktop.txt) khi có quyền. Nếu chưa đọc được học liệu, nói rõ và dùng bài tự soạn phù hợp thay vì nhận đã đọc.
 
 Khi em yêu cầu cài, làm theo [hướng dẫn cài KA](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md). Nếu chỉ có liên kết và chưa rõ mục đích, hỏi em muốn học hay cài trên máy. Không tự cài khi em chỉ muốn học.
 
