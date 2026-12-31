@@ -1,6 +1,6 @@
 # Lịch sử 12 · Kết nối tri thức với cuộc sống
 
-[Đọc sách tại thư viện THPT Lương Khánh Thiện](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-lich-su-12-ket-noi-tri-thuc-voi-cuoc-song-847093). Chọn **Đọc sách**. Bản có dấu “Bản mẫu” gồm 6 chủ đề, 17 bài. Mục lục ở trang in 3, cách dùng sách ở trang 4–5, thuật ngữ ở trang 110 và phiên âm ở trang 111. Ở chế độ xem đôi, ô 5/116 hiện trang in 2–3 và ô 33/116 hiện trang 30–31. Tra theo chân trang và tên bài nếu bản em dùng khác.
+[SGK tại NXB Giáo dục Việt Nam](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/lich-su-12-939853322.939853322). Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể khác ấn bản của em. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
 
 **Chọn bài.** Mã LS06-T chỉ câu THPT cho Bài 6, LS06-C chỉ câu luyện Bộ Công an cùng bài. Mã S002 II.1 dẫn đến đề riêng trong kho, phần II câu 1. Tên chủ đề dưới đây đã rút gọn. Các câu LS là bài luyện do KA tự soạn, kể cả bảng thời gian và tình huống. Muốn làm câu gốc của sách, mở đúng trang có cả hình, chú thích hoặc tư liệu liên quan.
 

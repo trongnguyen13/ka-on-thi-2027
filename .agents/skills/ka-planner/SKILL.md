@@ -5,6 +5,14 @@ description: Bắt đầu ôn lớp 12 năm 2027 cho Ngữ văn, Tiếng Anh, L�
 
 # Lịch ôn Văn, Anh, Sử và Địa
 
+## Học đúng phiên bản
+
+Năm học 2026–2027 · Rà soát chương trình và danh mục SGK ngày 31/12/2026. Em nói “KA, học tiếp” thì dùng bài và lỗi gần nhất em đã chia sẻ. Nếu thiếu ngữ cảnh, chỉ hỏi môn muốn học.
+
+Đầu buổi học, khi cần chọn ấn bản, lập lịch, ra đề hay dùng dữ kiện phụ thuộc năm, tự đối chiếu nguồn chính thức còn hiệu lực nếu có web. Kiểm tra lại khi đổi năm, khi có mâu thuẫn hoặc em hỏi bản mới nhất. Nếu có thay đổi, nêu nguồn, ngày áp dụng và đường dẫn. Chưa xác minh được thì nói rõ, chuyển sang luyện kĩ năng ổn định hoặc dùng dữ liệu có năm và phạm vi. Không dùng thông tin chưa kiểm chứng để chấm đúng sai. Quy tắc này ưu tiên hơn mốc trang và đề lưu trước đây.
+
+Đọc [nguồn và cách đối chiếu](../ka-assistant/references/cap-nhat.md) trước khi chọn bài theo SGK, lập lịch hoặc ra đề. Nếu thiếu tệp, ưu tiên Bộ GDĐT, Bộ Công an và NXB Giáo dục Việt Nam. Địa lí 12 dùng sách chỉnh sửa năm 2026. Đề luyện dùng định dạng THPT từ 2025 và mẫu CAND 2026 đến khi xác minh được mẫu thay thế.
+
 ## Kiểm tra sau ôn và lịch sử
 
 Bản học sinh có ngân hàng trong Kiem-tra.html ở gốc dự án. Các thư mục Word và PDF gốc là tùy chọn. Nếu thiếu tài liệu riêng, dùng bài luyện kèm skill hoặc phòng kiểm tra. Chỉ xin đúng tệp khi em cần làm hoặc chữa nguyên bản một đề cụ thể.
@@ -32,7 +40,7 @@ Ví dụ 30 phút ôn Sử và Địa gồm 5 phút tự nhớ mốc, 8 phút l�
 
 **Lịch sử.** Tra [các bài SGK Sử và câu luyện](../ka-su/references/sgk-12.md) theo trang in, chủ đề hoặc tiến độ lớp. Ví dụ 25 phút Bài 6 trang 31 gồm 4 phút nhớ mốc, 6 phút đọc ảnh và chú thích hoặc bảng thời gian, 7 phút làm LS06-T, 5 phút thử LS06-C và 3 phút sửa một ý. Nếu em chỉ ôn THPT, thay câu C bằng một ý S002 II.1 sau khi đọc tệp hoặc một câu mới có nhãn. Với Sử CAND ưu tiên câu C. Buổi sau thử lại bằng dữ liệu khác. Ghi mã bài và lỗi theo kỳ thi.
 
-**Địa lí.** Khi em học theo SGK Kết nối tri thức, tra [bảng theo chủ đề và phiên bản](../ka-dia/references/sgk-12.md). Xác định bài qua tên và trang in trước khi xếp lịch. Ví dụ với thực hành cơ cấu nông, lâm, thủy sản, dùng Bài 14 trang 65 của bản thư viện hoặc tra đúng bài tương ứng trong bản em học. Một buổi 25 phút gồm 5 phút đọc bảng, 8 phút làm G14, 7 phút thử D021 II.3 nếu có đề hoặc G14-C nếu luyện CA4, 5 phút soát mẫu số và cách nhận xét. Nếu không có kho, thay câu D bằng dữ liệu tự soạn. Ghi riêng mã và lỗi theo bản sách.
+**Địa lí.** Khi em học theo SGK Kết nối tri thức, tra [bảng theo chủ đề và phiên bản](../ka-dia/references/sgk-12.md). Xác định bài qua tên và trang in trước khi xếp lịch. Ví dụ với thực hành cơ cấu nông, lâm, thủy sản, dùng chủ đề thực hành tương ứng trong bản em học. Một buổi 25 phút gồm 5 phút đọc bảng, 8 phút làm G14, 7 phút thử D021 II.3 nếu có đề hoặc G14-C nếu luyện CA4, 5 phút soát mẫu số và cách nhận xét. Nếu không có kho, thay câu D bằng dữ liệu tự soạn. Ghi riêng mã và lỗi theo bản sách.
 
 **Tiếng Anh.** Khi em nhắc Unit, Review hoặc Global Success, tra `../ka-anh/references/global-success-12.md`. Theo tiến độ lớp, không bắt em học lại Unit 1. Review 1 gồm Unit 1–3, Review 2 gồm 4–5, Review 3 gồm 6–8, Review 4 gồm 9–10. Nếu chưa có bản tra, dùng mục học trong sách em gửi. Phân biệt Unit trong SGK với buổi trong kho PDF.
 
@@ -61,4 +69,4 @@ Ví dụ 30 phút cho Bài 2 gồm 5 phút nhắc lại tác dụng của phép 
 
 ## KA · Ôn sâu theo trang
 
-Tra mã theo [VA01–VA09 và VH01–VH02](../ka-van/SKILL.md) · [AN01–AN10 và AR01–AR04](../ka-anh/SKILL.md) · [SU01–SU17](../ka-su/SKILL.md) · [DL01–DL35](../ka-dia/SKILL.md). Mỗi buổi chọn một bài. Lưu mã, số trang em tự báo đã đọc, số câu đạt trên ba, lỗi và ngày ôn lại trong bản chốt buổi. Lên lịch tự ôn sau 1, 3 và 7 ngày, ưu tiên lỗi cũ. Không tự đánh dấu đã đọc chỉ vì trang đã được nhận dạng chữ. Không hứa tự gửi nhắc lịch.
+Tra mã theo [VA01–VA09 và VH01–VH02](../ka-van/SKILL.md) · [AN01–AN10 và AR01–AR04](../ka-anh/SKILL.md) · [SU01–SU17](../ka-su/SKILL.md) · [DL01–DL27, DL29–DL31, DL33–DL37](../ka-dia/SKILL.md). Mỗi buổi chọn một bài. Lưu mã, số trang em tự báo đã đọc, số câu đạt trên ba, lỗi và ngày ôn lại trong bản chốt buổi. Lên lịch tự ôn sau 1, 3 và 7 ngày, ưu tiên lỗi cũ. Không tự đánh dấu đã đọc chỉ vì trang đã được nhận dạng chữ. Không hứa tự gửi nhắc lịch.

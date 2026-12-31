@@ -1,6 +1,6 @@
 # Chữa bài tự luyện Địa lí 12
 
-Chỉ dùng khi em đã nộp hoặc chủ động xin giải. Mã G theo bản thư viện, M là câu bổ sung. Đây là lời giải cho câu tự soạn. Không dùng thay đáp án của SGK hay đề D. Với câu mở, chấp nhận lập luận khác nếu đúng phạm vi, có cơ chế và bằng chứng. Khi chữa báo cáo, kiểm tra nguồn, mốc năm, dữ liệu, lập luận và giới hạn.
+Chỉ dùng khi em đã nộp hoặc chủ động xin giải. Mã G và M theo chủ đề, tra bảng đối chiếu để biết số bài. Đây là lời giải cho câu tự soạn. Không dùng thay đáp án của SGK hay đề D. Với câu mở, chấp nhận lập luận khác nếu đúng phạm vi, có cơ chế và bằng chứng. Khi chữa báo cáo, kiểm tra nguồn, mốc năm, dữ liệu, lập luận và giới hạn.
 
 ## Bài theo chủ đề
 
@@ -49,7 +49,7 @@ Có thể kĩ năng người tìm việc chưa khớp yêu cầu. Đối chiếu
 Xã đầu 400 người/km², gấp đôi xã sau 200 người/km² dù ít dân hơn. Một lát cắt thời gian chưa cho biết xu hướng hoặc nguyên nhân.
 
 
-**G10 · Cơ cấu kinh tế**
+**G10 · Cơ cấu kinh tế · Đọc và tính tỉ trọng**
 
 Sai. Giá trị tăng 14 đơn vị, tỉ trọng giảm từ 40% xuống 36%, tức giảm 4 điểm phần trăm.
 
@@ -114,37 +114,37 @@ Cán cân bằng −8. Xuất khẩu (96 − 8) / 2 = 44 tỉ USD. Nhập khẩu
 Bình quân giảm từ 2 xuống 1,8 triệu đồng/lượt, giảm 10%. Tổng doanh thu vẫn tăng. Cần giữ đúng hệ số nghìn tỉ và triệu.
 
 
-**G23 · Trung du và miền núi Bắc Bộ**
+**G23 · Khai thác thế mạnh ở Trung du và miền núi phía Bắc**
 
 Có tiềm năng thủy điện nhờ độ chênh cao và lượng nước lớn. Dòng chảy theo mùa đòi hỏi điều tiết, lưu ý cấp nước hạ lưu.
 
 
-**G24 · Đồng bằng sông Hồng**
+**G24 · Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng**
 
 Dân đông tạo thị trường tiềm năng, đường thuận tiện giúp phân phối hàng. Cần xét thêm sức mua và mức độ tiếp cận.
 
 
-**G25 · Nông, lâm, thủy sản ở Bắc Trung Bộ**
+**G25 · Phát triển kinh tế – xã hội ở Bắc Trung Bộ**
 
 Rừng ở miền núi đầu nguồn, lúa ở đồng bằng, thủy sản nước lợ ở đầm phá. Chấp nhận lí giải về dốc, đất, nước hoặc độ mặn phù hợp.
 
 
-**G26 · Kinh tế biển ở Duyên hải Nam Trung Bộ**
+**G26 · Nam Trung Bộ · Kinh tế biển**
 
 Tàu du lịch có thể ảnh hưởng lồng nuôi. Phân khu, bố trí luồng tàu tách khỏi khu nuôi và theo dõi chất lượng nước. Khi so với đề về Nam Trung Bộ, chỉ lấy phần ven biển phù hợp.
 
 
-**G27 · Thực hành kinh tế biển và an ninh vùng duyên hải**
+**G27 · Thực hành về kinh tế và quốc phòng, an ninh ở Nam Trung Bộ**
 
 Đá lạnh, sửa chữa và tiếp tế giúp giảm hao hụt, duy trì sinh kế. Thông tin thời tiết và liên lạc giúp hỗ trợ tàu khi gặp sự cố. Chấp nhận ví dụ tương đương.
 
 
-**G28 · Thế mạnh của Tây Nguyên**
+**G28 · Nam Trung Bộ · Thế mạnh cao nguyên**
 
 Có thể tưới tiết kiệm theo nhu cầu cây, kết hợp phân loại và chế biến sâu. Đề liên hệ xét vùng rộng hơn, không gán mọi đặc điểm của Nam Trung Bộ cho Tây Nguyên.
 
 
-**G29 · Đông Nam Bộ**
+**G29 · Phát triển kinh tế – xã hội ở Đông Nam Bộ**
 
 Nguyên liệu gần giúp giảm thời gian vận chuyển vào nhà máy. Chế biến tạo sản phẩm giá trị cao hơn, đường vận tải giúp đưa hàng ra thị trường.
 
@@ -154,14 +154,9 @@ Nguyên liệu gần giúp giảm thời gian vận chuyển vào nhà máy. Ch�
 Chẳng hạn chuỗi độ mặn theo tháng và khả năng cấp nước ngọt. Đối chiếu chúng với giai đoạn cây cần nước. Không áp chung một lịch cho toàn đồng bằng.
 
 
-**G31 · Thực hành về biến đổi khí hậu ở đồng bằng**
+**G31 · Thực hành về biến đổi khí hậu ở Đồng bằng sông Cửu Long**
 
 Không, năm cuối giảm. Ba năm chưa đủ để quy nguyên nhân. Cần chuỗi dài hơn, ngưỡng đo thống nhất và thông tin về dòng chảy, thủy triều.
-
-
-**G32 · Vùng kinh tế trọng điểm**
-
-Chưa thể. Đối chiếu thành phần lãnh thổ và năm thống kê, sau đó cộng đúng các địa phương thuộc phạm vi cần tính nếu có dữ liệu tương thích.
 
 
 **G33 · Kinh tế và an ninh biển, đảo**
@@ -169,7 +164,7 @@ Chưa thể. Đối chiếu thành phần lãnh thổ và năm thống kê, sau 
 Có thể điều chỉnh lượng khách theo khả năng cấp nước, thu gom và xử lí chất thải trước khi xả. Giải thích vì sao mỗi biện pháp giảm áp lực.
 
 
-**G34 · Thực hành truyền thông về biển, đảo**
+**G34 · Thực hành truyền thông về bảo vệ chủ quyền biển, đảo**
 
 Cần lời kêu gọi vừa sức, chẳng hạn giảm rác nhựa, và kiểm tra cơ quan phát hành, thời điểm, chú giải của bản đồ chính thức. Không tự vẽ ranh giới chưa xác minh.
 

@@ -1,8 +1,8 @@
 # Ôn Ngữ văn 12 · Kết nối tri thức với cuộc sống
 
-[Tập 1 của thư viện THPT Lương Khánh Thiện](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-ngu-van-12-tap-1-ket-noi-tri-thuc-voi-cuoc-song-847113) · [Tập 2 của thư viện THPT Lương Khánh Thiện](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-ngu-van-12-tap-2-ket-noi-tri-thuc-voi-cuoc-song-847119)
+[Tập 1 tại NXB](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-mot-940003905.940003905) · [Tập 2 tại NXB](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-hai-940165602.940165602)
 
-**Cách tra.** Số trang là số in trên sách. Chọn “Đọc sách”, tìm mục lục ở trang in 4–5 của Tập 1 hoặc 2–3 của Tập 2. Ô chuyển trang trên màn hình có thể lệch do trang bìa và chế độ xem đôi. Tra theo nhan đề nếu bản đang học phân trang khác. Mỗi bài dưới đây có một bài tập tự soạn để em thử ngay, sau đó là câu vận dụng từ kho đề tham khảo 2025. Kí hiệu I.3 nghĩa là phần Đọc hiểu, câu 3. II.1 là phần Viết, câu 1. Bài trong kho có thể dùng văn bản khác với SGK.
+Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể khác ấn bản của em. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
 
 **Ví dụ cách học trong 20 phút.** Dành 3 phút nhắc lại kiến thức không nhìn sách, 7 phút làm thử, 7 phút áp dụng vào câu trong kho và 3 phút sửa một chỗ bằng chứng còn yếu. Khi học cùng gia sư, có thể nhắn “Chỉ hỏi em một câu, đợi em trả lời rồi mới gợi ý”.
 
@@ -10,7 +10,7 @@
 
 ### Bài 1 · Khả năng lớn lao của tiểu thuyết · tr. 9
 
-- **Đọc** · Xuân Tóc Đỏ cứu quốc (11), Nỗi buồn chiến tranh (19), đọc thêm Trên xuồng cứu nạn (37). Ở bản thư viện, trang 19 là đoạn trích của Bảo Ninh. Nếu em đang học Mùa lá rụng trong vườn của Ma Văn Kháng, dùng đúng đoạn em có. Đề 14 khai thác một trích đoạn cùng tiểu thuyết, cần so văn bản trước khi đối chiếu.
+- **Đọc** · Xuân Tóc Đỏ cứu quốc (11), đọc thêm Trên xuồng cứu nạn (37). Với văn bản đọc thứ hai, kiểm tra nhan đề trong mục lục bản đang học. Nếu là Mùa lá rụng trong vườn của Ma Văn Kháng, xác định điểm nhìn từ lời kể và phản ứng của nhân vật trong đúng đoạn trích. Đề 14 khai thác một trích đoạn cùng tiểu thuyết, cần so văn bản trước khi đối chiếu.
 - **Ôn** · Phân biệt ai kể với ai nhìn và cảm nhận. Tìm khoảng cách giữa lời ngợi ca và tình huống thực tế để phân tích nói mỉa, nghịch ngữ (26). Khi so sánh truyện (27), trình bày kết quả (34), dùng cùng tiêu chí cho hai đoạn rồi lí giải vì sao cách kể tạo hiệu quả khác nhau.
 - **Thử ngay** · “Cả phòng vỗ tay khi Nam nhận giải. Nam chỉ nghe tiếng tờ giấy trong túi áo mình sột soạt.” Ai kể, điểm nhìn ở câu sau nghiêng về ai? Từ nào làm em nghĩ vậy?
 - **Luyện tiếp** · Đề 7 I.1 và I.4 về ngôi kể, điểm nhìn. Đề 14 II.1 về đặc trưng tiểu thuyết. Đề 19 II.2 để so sánh truyện.

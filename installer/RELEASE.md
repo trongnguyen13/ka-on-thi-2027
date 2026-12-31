@@ -1,3 +1,5 @@
+**Học theo SGK 2026–2027** · Đối chiếu nguồn cho bốn môn, cập nhật chủ đề Địa lí và hai bài thực hành. Góc tự học và Phòng kiểm tra hiển thị ngày rà soát, nhắc đối chiếu lại và có nút kiểm tra phiên bản. Giữ lịch sử đã lưu. Bài đã thay câu dùng ô trả lời mới. Bản cài riêng trong ChatGPT cần nhập lại khi có phiên bản mới.
+
 **[Tải Cai-KA.exe cho Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)**
 
 - Lần đầu, mở `Cai-KA.exe` và bấm **Cài đặt**. Tệp có sẵn 7 skill Codex, phòng thi, góc tự học và ngân hàng tích hợp cho Văn, Anh, Sử, Địa.

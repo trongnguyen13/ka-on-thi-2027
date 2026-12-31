@@ -2,6 +2,12 @@
 
 Ôn **Ngữ văn, Tiếng Anh, Lịch sử và Địa lí** cho kỳ thi tốt nghiệp THPT và từng phần của bài thi đánh giá Bộ Công an. KA có 7 skill cho Codex, hướng dẫn dùng với ChatGPT và phòng kiểm tra chạy trên máy của em.
 
+## Học tiếp theo đúng sách
+
+Nhắn **KA, học tiếp** hoặc **KA, cho em ôn Địa lí Bài 6 về môi trường**. Nếu dùng Codex, bắt đầu bằng $ka-assistant. Khi đã có bài làm trong cuộc trò chuyện, KA ưu tiên phần em còn vướng.
+
+Mở **KA On thi 2027** trên Windows để nhận bản phát hành mới. Trong hai trang học và kiểm tra, mở dòng phiên bản để kiểm tra thủ công. Skill ChatGPT nhập riêng cần [tải lại gói mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip). [Xem nguồn và ngày rà soát](ChatGPT/Cap-nhat.txt). Mốc 31/12/2026 áp dụng cho chương trình và danh mục sách. KA nhắc kiểm tra lại sau 30 ngày. Khi mất mạng, dùng bài kĩ năng và dữ liệu có năm rõ ràng.
+
 ## Nhờ ChatGPT Desktop hoặc Codex cài KA
 
 Gửi tin nhắn sau trong tác vụ có quyền dùng máy Windows của em.

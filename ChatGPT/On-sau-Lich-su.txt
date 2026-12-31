@@ -1,6 +1,8 @@
 # KA · Ôn sâu Lịch sử 12
 
-[Lịch sử](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-lich-su-12-ket-noi-tri-thuc-voi-cuoc-song-847093)
+[Lịch sử](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/lich-su-12-939853322.939853322)
+
+Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể khác ấn bản của em. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
 
 Bài tự soạn để ôn tập, không phải đề chính thức hay dự báo năm 2027. Các mã luyện tiếp trỏ đến tài liệu KA và kho tham khảo. Số trang theo bản thư viện, nhãn tra trang là gợi ý đọc. Khi trích dẫn, cần mở sách kiểm tra nguyên văn, hình, đơn vị và chú thích.
 

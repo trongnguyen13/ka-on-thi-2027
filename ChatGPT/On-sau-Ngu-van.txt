@@ -1,6 +1,8 @@
 # KA · Ôn sâu Ngữ văn 12
 
-[Ngữ văn · Tập 1](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-ngu-van-12-tap-1-ket-noi-tri-thuc-voi-cuoc-song-847113) · [Ngữ văn · Tập 2](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-ngu-van-12-tap-2-ket-noi-tri-thuc-voi-cuoc-song-847119)
+[Ngữ văn · Tập 1](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-mot-940003905.940003905) · [Ngữ văn · Tập 2](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-hai-940165602.940165602)
+
+Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể khác ấn bản của em. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
 
 Bài tự soạn để ôn tập, không phải đề chính thức hay dự báo năm 2027. Các mã luyện tiếp trỏ đến tài liệu KA và kho tham khảo. Số trang theo bản thư viện, nhãn tra trang là gợi ý đọc. Khi trích dẫn, cần mở sách kiểm tra nguyên văn, hình, đơn vị và chú thích.
 
@@ -8,7 +10,7 @@ Che phần ghi nhớ khi tự kiểm. Đọc hai mặt trước của thẻ rồ
 
 ## VA01 · Bài 1 · Khả năng lớn lao của tiểu thuyết · Ngữ văn · Tập 1 · tr. 9–39
 
-Tra trang · 9 Tiểu thuyết và điểm nhìn · 11 Xuân Tóc Đỏ cứu quốc · 19 Nỗi buồn chiến tranh · 26 Nói mỉa và nghịch ngữ · 27 So sánh truyện · 34 Trình bày kết quả so sánh · 37 Trên xuồng cứu nạn
+Tra trang · 9 Tiểu thuyết và điểm nhìn · 11 Xuân Tóc Đỏ cứu quốc · Văn bản thứ hai · đối chiếu đúng bản · 26 Nói mỉa và nghịch ngữ · 27 So sánh truyện · 34 Trình bày kết quả so sánh · 37 Trên xuồng cứu nạn
 
 ### Hai thẻ nhớ
 
@@ -25,9 +27,9 @@ Tra trang · 9 Tiểu thuyết và điểm nhìn · 11 Xuân Tóc Đỏ cứu qu
 
 - Trọng tâm · Ngôi kể gắn với người kể và cách xưng hô. Điểm nhìn cho biết ta đang cảm nhận sự việc qua ai. Một người kể có thể chuyển điểm nhìn.
 - Dễ nhầm · “Tôi” có thể nằm trong lời thoại. Hãy tìm tiếng nói đưa người đọc từ sự việc này sang sự việc tiếp theo.
-- Cách làm · Với Xuân Tóc Đỏ cứu quốc, đối chiếu lời tán dương với kết quả thực tế. Với Nỗi buồn chiến tranh, đánh dấu lúc kí ức chen vào hiện tại. Khi so sánh, dùng cùng tiêu chí và dẫn một chi tiết mỗi bên.
+- Cách làm · Với Xuân Tóc Đỏ cứu quốc, đối chiếu lời tán dương với kết quả thực tế. Với đoạn tiểu thuyết thứ hai trong sách của em, khoanh lời kể và đánh dấu chi tiết cho biết ai đang quan sát. Khi so sánh, dùng cùng tiêu chí và dẫn một chi tiết mỗi bên.
 
-Xuân Tóc Đỏ cứu quốc (11), Nỗi buồn chiến tranh (19), đọc thêm Trên xuồng cứu nạn (37). Ở bản thư viện, trang 19 là đoạn trích của Bảo Ninh. Nếu em đang học Mùa lá rụng trong vườn của Ma Văn Kháng, dùng đúng đoạn em có. Đề 14 khai thác một trích đoạn cùng tiểu thuyết, cần so văn bản trước khi đối chiếu.
+Xuân Tóc Đỏ cứu quốc (11), đọc thêm Trên xuồng cứu nạn (37). Với văn bản đọc thứ hai, kiểm tra nhan đề trong mục lục bản đang học. Nếu là Mùa lá rụng trong vườn của Ma Văn Kháng, xác định điểm nhìn từ lời kể và phản ứng của nhân vật trong đúng đoạn trích. Đề 14 khai thác một trích đoạn cùng tiểu thuyết, cần so văn bản trước khi đối chiếu.
 Phân biệt ai kể với ai nhìn và cảm nhận. Tìm khoảng cách giữa lời ngợi ca và tình huống thực tế để phân tích nói mỉa, nghịch ngữ (26). Khi so sánh truyện (27), trình bày kết quả (34), dùng cùng tiêu chí cho hai đoạn rồi lí giải vì sao cách kể tạo hiệu quả khác nhau.
 
 ### Luyện tiếp

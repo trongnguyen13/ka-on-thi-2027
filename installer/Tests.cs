@@ -40,6 +40,15 @@ public class Tests {
             var home=Path.Combine(temp,"Hoc sinh 12");
             var local=Path.Combine(home,"Local");
             byte[] initial=Window.Resource("bank");
+            var payload=new Package(initial).Files;
+            string tag=Encoding.UTF8.GetString(Window.Resource("version")).Trim();
+            var policy=payload["ChatGPT/Cap-nhat.txt"];
+            Check(policy.SequenceEqual(payload[".agents/skills/ka-assistant/references/cap-nhat.md"]),"same review guidance for both clients");
+            foreach(var page in new[]{"Hoc-va-tu-kiem.html","Kiem-tra.html"}) {
+                var html=Encoding.UTF8.GetString(payload[page]);
+                Check(html.Contains("<strong>KA "+tag+"</strong>"),"release label in "+page);
+                Check(html.Contains("id=\"checkKA\"") && html.Contains("id=\"ageKA\""),"review and update controls in "+page);
+            }
             var app=new Installer(local,home);
             var cli=new Installer(Path.Combine(temp,"assist"),Path.Combine(temp,"ka-user"));
             var cliDesktop=Path.Combine(temp,"desk");

@@ -26,10 +26,14 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Cai-KA.exe
 
 ## Dành cho người phát hành
 
+Trước mỗi đợt phát hành, đối chiếu [nguồn theo môn](../ChatGPT/Cap-nhat.txt) và các văn bản thay thế của đúng năm. Xem lại các thông báo mới trước khi ra đề. Kiểm tra riêng số liệu, phạm vi vùng, tên bài và mẫu thi. Với thay đổi nội dung, cập nhật cả bài, câu luyện, đáp án, ngân hàng đề và hai bản hướng dẫn Cap-nhat.txt và cap-nhat.md. Giữ mã cũ trong lịch sử. Chỉ đổi mốc rà soát sau khi đối chiếu nguồn. Đặt ngày nhắc lại trong hai tệp HTML sau khoảng 30 ngày.
+
+Cập nhật nhãn phiên bản trong hai trang HTML cùng với mã phát hành. Bài kiểm tra tự động so khớp nhãn và hai tệp hướng dẫn. Phát hành bản sửa phần mềm không tự gia hạn ngày kiểm chứng kiến thức.
+
 Trên Windows có Git, GitHub CLI đã đăng nhập tài khoản được phép phát hành và .NET Framework 4.8, hãy cập nhật nội dung, kiểm tra rồi commit và push lên nhánh main. Trong thư mục kho, chạy một lệnh với số phiên bản **mới cao hơn**.
 
 ```powershell
-.\installer\publish.cmd v1.0.1
+.\installer\publish.cmd v1.1.1
 ```
 
 Lệnh trên **công khai bản phát hành ngay** cho học sinh. Script kiểm tra thư mục làm việc và commit trên main, đóng gói tệp từ HEAD, biên dịch bộ cài, thử cài trong thư mục tạm và tạo GitHub Release mới. Mẫu ghi chú nằm ở [RELEASE.md](RELEASE.md). Hãy sửa trước khi commit nếu cần mô tả thay đổi. Các commit thường, bản nháp và bản thử nghiệm không kích hoạt cập nhật.
@@ -37,7 +41,7 @@ Lệnh trên **công khai bản phát hành ngay** cho học sinh. Script kiểm
 Để chỉ biên dịch và kiểm tra tại máy, chạy lần lượt hai lệnh sau. Không cần phát hành trong bước này.
 
 ```powershell
-.\installer\build.cmd v1.0.1
+.\installer\build.cmd v1.1.1
 .\installer\test.cmd
 ```
 

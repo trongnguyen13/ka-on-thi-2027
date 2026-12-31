@@ -2,6 +2,12 @@
 
 **Trong Codex, em chỉ cần nhớ `$ka-assistant`.** Gõ lệnh này để chọn bài, hoặc nói luôn điều em muốn học. Trong ChatGPT, dán [hướng dẫn KA](ChatGPT/Gia-su-2027.txt) vào chat mới để có cùng danh sách lựa chọn.
 
+## Học tiếp theo đúng sách
+
+Nhắn **KA, học tiếp** hoặc **KA, cho em ôn Địa lí Bài 6 về môi trường**. Nếu dùng Codex, bắt đầu bằng $ka-assistant. Khi đã có bài làm trong cuộc trò chuyện, KA ưu tiên phần em còn vướng.
+
+Mở **KA On thi 2027** trên Windows để nhận bản phát hành mới. Trong hai trang học và kiểm tra, mở dòng phiên bản để kiểm tra thủ công. Skill ChatGPT nhập riêng cần [tải lại gói mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip). [Xem nguồn và ngày rà soát](ChatGPT/Cap-nhat.txt). Mốc 31/12/2026 áp dụng cho chương trình và danh mục sách. KA nhắc kiểm tra lại sau 30 ngày. Khi mất mạng, dùng bài kĩ năng và dữ liệu có năm rõ ràng.
+
 1. Luyện nhanh Văn và Anh
 2. Ngữ văn THPT
 3. Tiếng Anh THPT
@@ -70,11 +76,11 @@ Mỗi môn THPT tối đa 10. Với mỗi cụm đúng sai, đúng 0, 1, 2, 3, 4
 | Ngữ văn | VA01–VA09 và VH01–VH02 | [Phiếu](ChatGPT/On-sau-Ngu-van.txt) | [Chữa](ChatGPT/Chua/Chua-on-sau-Ngu-van.txt) |
 | Tiếng Anh | AN01–AN10 và AR01–AR04 | [Phiếu](ChatGPT/On-sau-Tieng-Anh.txt) | [Chữa](ChatGPT/Chua/Chua-on-sau-Tieng-Anh.txt) |
 | Lịch sử | SU01–SU17 | [Phiếu](ChatGPT/On-sau-Lich-su.txt) | [Chữa](ChatGPT/Chua/Chua-on-sau-Lich-su.txt) |
-| Địa lí | DL01–DL35 | [Phiếu](ChatGPT/On-sau-Dia-li.txt) | [Chữa](ChatGPT/Chua/Chua-on-sau-Dia-li.txt) |
+| Địa lí | DL01–DL27, DL29–DL31, DL33–DL37 | [Phiếu](ChatGPT/On-sau-Dia-li.txt) | [Chữa](ChatGPT/Chua/Chua-on-sau-Dia-li.txt) |
 
-Có 71 bài chính và 6 phần ôn, tổng cộng 154 thẻ và 231 câu tự soạn. Mã VH là ôn học kì Văn, AR là Review Tiếng Anh. Mã DL theo bản thư viện, hãy so tên bài nếu sách khác phiên bản. Bài thi Bộ Công an dùng mẫu tham khảo đã ghi trong tài liệu, cần đối chiếu thông báo năm 2027 khi có.
+Có 71 bài chính và 6 phần ôn, tổng cộng 154 thẻ và 231 câu tự soạn. Mã VH là ôn học kì Văn, AR là Review Tiếng Anh. Mã DL theo chủ đề, tra tên trước khi chọn bài. Bài thi Bộ Công an dùng mẫu tham khảo đã ghi trong tài liệu, cần đối chiếu thông báo năm 2027 khi có.
 
-**[Bảng đọc từng trang](Theo-doi-trang.csv)** có 775 dòng, gồm 690 trang bài học và ôn tập, 57 trang giới thiệu hoặc tra cứu, 28 trang ngoài nội dung. Trang tệp được đếm từ bìa. Số trang sách theo thứ tự in, kể cả trang tên sách. Nhãn trang là gợi ý để tra, một trang có thể chứa nhiều mục. Từ khóa tự động có thể nhận nhầm. Cả năm bản đã qua nhận dạng chữ và đối chiếu chọn mẫu, chưa hiệu đính từng dòng, xác minh từng hình hoặc nghe âm thanh. Mở bản gốc trước khi trích dẫn. Hai cột “Em đã đọc” và “Em cần hỏi” có thể điền trên bản sao CSV, độc lập với trang tự học.
+**Lưu trữ bản cũ.** Chỉ dùng CSV để đối chiếu lịch sử, không dùng phân trang Địa lí ở đây cho năm học 2026–2027. **[Bảng đọc từng trang](Theo-doi-trang.csv)** có 775 dòng, gồm 690 trang bài học và ôn tập, 57 trang giới thiệu hoặc tra cứu, 28 trang ngoài nội dung. Trang tệp được đếm từ bìa. Số trang sách theo thứ tự in, kể cả trang tên sách. Nhãn trang là gợi ý để tra, một trang có thể chứa nhiều mục. Từ khóa tự động có thể nhận nhầm. Cả năm bản đã qua nhận dạng chữ và đối chiếu chọn mẫu, chưa hiệu đính từng dòng, xác minh từng hình hoặc nghe âm thanh. Mở bản gốc trước khi trích dẫn. Hai cột “Em đã đọc” và “Em cần hỏi” có thể điền trên bản sao CSV, độc lập với trang tự học.
 
 ## Em dùng ChatGPT
 
@@ -116,7 +122,7 @@ Tra [152 tệp Word Lịch sử](.agents/skills/ka-su/references/kho-su.md) và 
 
 ## Học theo SGK Ngữ văn 12 · Kết nối tri thức với cuộc sống
 
-Mở [bản tra 9 bài, trang sách và câu luyện thi](.agents/skills/ka-van/references/sgk-12.md). Sách gốc ở [Tập 1](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-ngu-van-12-tap-1-ket-noi-tri-thuc-voi-cuoc-song-847113) và [Tập 2](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-ngu-van-12-tap-2-ket-noi-tri-thuc-voi-cuoc-song-847119). Nhấn **Đọc sách** và đối chiếu số trang in. Nếu sách của em có văn bản khác, gửi đúng nhan đề hoặc ảnh trang em đang học.
+Mở [bản tra 9 bài, trang sách và câu luyện thi](.agents/skills/ka-van/references/sgk-12.md). Sách gốc ở [Tập 1](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-mot-940003905.940003905) và [Tập 2](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-12-tap-hai-940165602.940165602). Chọn đúng phiên bản sách điện tử và đối chiếu tên bài. Nếu sách của em có văn bản khác, gửi đúng nhan đề hoặc ảnh trang em đang học.
 
 **Trong Codex**, em có thể nhắn `$ka-assistant Em đang học Tây Tiến, Tập 1 trang 44. Hỏi em một câu về hình ảnh thơ rồi cho em thử trên một đoạn thơ khác.`
 
@@ -126,7 +132,7 @@ Mở [bản tra 9 bài, trang sách và câu luyện thi](.agents/skills/ka-van/
 
 ## Học theo Tiếng Anh 12 · Global Success
 
-Mở [sách gốc trên thư viện](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-tieng-anh-12-global-success-847203) hoặc [bản tra 10 Unit và 4 Review](.agents/skills/ka-anh/references/global-success-12.md). Mỗi Unit có hai câu tự soạn. Chọn mã T để luyện tốt nghiệp THPT, mã C để luyện thi Bộ Công an.
+Mở [SGK tại NXB](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/tieng-anh-12-global-success-939893521.939893521) hoặc [bản tra 10 Unit và 4 Review](.agents/skills/ka-anh/references/global-success-12.md). Mỗi Unit có hai câu tự soạn. Chọn mã T để luyện tốt nghiệp THPT, mã C để luyện thi Bộ Công an.
 
 - **Codex** · `$ka-assistant Em đang học Unit 6 trang 79. Cho em làm U06-T trước, rồi U06-C. Đợi em nộp cả hai câu mới chữa.`
 - **ChatGPT** · Dán [hướng dẫn gia sư](ChatGPT/Gia-su-2027.txt), đính kèm [bản tra và 20 câu luyện](ChatGPT/SGK-Tieng-Anh-12.txt). Nhắn “Em muốn ôn Review 3. Cho em làm 6 câu Unit 6–8, không gợi ý”. Khi đã nộp, gửi [tệp đáp án và giải thích](ChatGPT/Chua/Dap-an-Global-Success-12.txt).
@@ -136,7 +142,7 @@ Nếu cần chữa bài trong sách, ghi Unit, mục, số trang in và số bà
 
 ## Học theo Lịch sử 12 · Kết nối tri thức với cuộc sống
 
-Mở [sách tại thư viện](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-lich-su-12-ket-noi-tri-thuc-voi-cuoc-song-847093) rồi chọn **Đọc sách**. Tra [6 chủ đề, 17 bài và câu luyện](.agents/skills/ka-su/references/sgk-12.md) theo số trang in. Mỗi bài có một câu THPT (T), một câu Bộ Công an (C) và một câu liên hệ với kho Word.
+Mở [SGK tại NXB](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/lich-su-12-939853322.939853322). Tra [6 chủ đề, 17 bài và câu luyện](.agents/skills/ka-su/references/sgk-12.md) theo số trang in. Mỗi bài có một câu THPT (T), một câu Bộ Công an (C) và một câu liên hệ với kho Word.
 
 - **Codex** · `$ka-assistant Em học Sử Bài 6 trang 31. Cho em làm LS06-T, đợi em nộp rồi luyện đọc tư liệu S002 phần II câu 1.`
 - **ChatGPT** · Dán [hướng dẫn KA](ChatGPT/Gia-su-2027.txt), gửi [bảng tra và 34 câu tự soạn](ChatGPT/SGK-Lich-su-12.txt). Nhắn “Cho em thử LS05-C về ASEAN, đừng gợi ý trước”. Sau khi nộp, gửi [tệp chữa theo mã](ChatGPT/Chua/Dap-an-SGK-Lich-su-12.txt).
@@ -146,9 +152,9 @@ Nếu muốn chữa câu trong sách, em gửi ảnh có đủ câu hỏi và ch
 
 ## Học theo Địa lí 12 · Kết nối tri thức với cuộc sống
 
-Mở [sách của thư viện](https://thptluongkhanhthien-hp.thuvien.edu.vn/tai-lieu/sach-dien-tu/sgk-dia-ly-12-ket-noi-tri-thuc-voi-cuoc-song-846839) và nhấn **Đọc sách**. Dùng [bảng tra 35 bài và câu luyện](.agents/skills/ka-dia/references/sgk-12.md) theo trang in. [Nhà xuất bản thông báo Địa lí 12 được chỉnh sửa năm 2026](https://nxbgd.vn/bai-viet/nha-xuat-ban-giao-duc-viet-nam-thong-bao-ve-viec-su-dung-sach-giao-khoa-nam-hoc-2026-2027). Để chọn đúng bản, em chỉ cần nói tên bài. Ví dụ, dân số là Bài 6 trong sách thư viện và Bài 7 trong bản có Bài 6 về môi trường.
+Mở [Địa lí 12 tại NXB](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/dia-li-12-939943182.939943182) và tra [bảng 35 chủ đề, mã và bài luyện](.agents/skills/ka-dia/references/sgk-12.md). Dùng tên chủ đề Địa lí theo SGK chỉnh sửa 2026. Mã KA độc lập với số bài. Bài 6 thực hành môi trường dùng DL36, Bài 7 dân số dùng DL06, Bài 26 kinh tế biển Đồng bằng sông Hồng dùng DL37, Bài 28 Nam Trung Bộ dùng DL26, Bài 32 biến đổi khí hậu ở Đồng bằng sông Cửu Long dùng DL31. DL28 cũ chuyển sang DL26. Ngừng DL32 và G32 về vùng kinh tế trọng điểm, gợi ý em ôn Nam Trung Bộ. Khi số bài khác sách của em, đối chiếu tên.
 
-- **Codex** · `$ka-assistant Em học Địa lí, bản thư viện Bài 14 trang 65. Cho em thử G14 rồi luyện phần II câu 3 của D021. Đợi em nộp mới chữa.`
+- **Codex** · `$ka-assistant Em học Địa lí Bài 6 về môi trường. Cho em làm M06 rồi chữa khi em nộp.`
 - **ChatGPT** · Dán [hướng dẫn KA](ChatGPT/Gia-su-2027.txt) và đính kèm [bảng tra SGK và bài luyện](ChatGPT/SGK-Dia-li-12.txt). Thử nhắn “Sách em học dân số ở Bài 7. Cho em luyện một câu, đợi em trả lời”. Sau khi nộp, gửi [tệp chữa theo mã](ChatGPT/Chua/Dap-an-SGK-Dia-li-12.txt). Muốn làm đúng câu trong SGK, gửi ảnh trang có đủ chú giải và dữ liệu.
 - **CA4** · `$ka-dia Cho em làm G08-C và G14-C. Sau khi nộp, giúp em phân biệt phần trăm tăng với điểm phần trăm.`
 

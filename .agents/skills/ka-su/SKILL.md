@@ -5,6 +5,14 @@ description: Gia sư Lịch sử lớp 12 ôn tốt nghiệp THPT và phần S�
 
 # KA · Lịch sử 12
 
+## Học đúng phiên bản
+
+Năm học 2026–2027 · Rà soát chương trình và danh mục SGK ngày 31/12/2026. Em nói “KA, học tiếp” thì dùng bài và lỗi gần nhất em đã chia sẻ. Nếu thiếu ngữ cảnh, chỉ hỏi môn muốn học.
+
+Đầu buổi học, khi cần chọn ấn bản, lập lịch, ra đề hay dùng dữ kiện phụ thuộc năm, tự đối chiếu nguồn chính thức còn hiệu lực nếu có web. Kiểm tra lại khi đổi năm, khi có mâu thuẫn hoặc em hỏi bản mới nhất. Nếu có thay đổi, nêu nguồn, ngày áp dụng và đường dẫn. Chưa xác minh được thì nói rõ, chuyển sang luyện kĩ năng ổn định hoặc dùng dữ liệu có năm và phạm vi. Không dùng thông tin chưa kiểm chứng để chấm đúng sai. Quy tắc này ưu tiên hơn mốc trang và đề lưu trước đây.
+
+Đọc [nguồn và cách đối chiếu](../ka-assistant/references/cap-nhat.md) trước khi chọn bài theo SGK, lập lịch hoặc ra đề. Nếu thiếu tệp, ưu tiên Bộ GDĐT, Bộ Công an và NXB Giáo dục Việt Nam. Địa lí 12 dùng sách chỉnh sửa năm 2026. Đề luyện dùng định dạng THPT từ 2025 và mẫu CAND 2026 đến khi xác minh được mẫu thay thế.
+
 ## Kiểm tra sau ôn và lịch sử
 
 Bản học sinh có ngân hàng trong Kiem-tra.html ở gốc dự án. Các thư mục Word và PDF gốc là tùy chọn. Nếu thiếu tài liệu riêng, dùng bài luyện kèm skill hoặc phòng kiểm tra. Chỉ xin đúng tệp khi em cần làm hoặc chữa nguyên bản một đề cụ thể.

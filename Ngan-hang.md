@@ -1,5 +1,8 @@
 # Ngân hàng đề lớp 12 · Bản mở rộng
 
+**Phạm vi năm học 2026–2027.** Số lượng phía dưới mô tả dữ liệu nguồn và các lần thử trước. Phòng kiểm tra lọc tiếp các câu Địa lí theo mã, từ khóa về chủ đề đã bỏ và thông tin dễ thay đổi, sau đó dùng cả bốn câu tự soạn cho hai bài thực hành. Bộ lọc không thay thế việc thẩm định từng câu. Lịch sử giữ đề gốc. Không suy ra mọi câu trong kho đều có thể được chọn hay cam kết số lượt không lặp.
+
+
 [Phòng kiểm tra](Kiem-tra.html) · [Bảng tra theo tệp](Doi-chieu-nguon.csv) · [Hướng dẫn dùng và sao lưu](BAT-DAU.md)
 
 ## Nội dung được thêm
