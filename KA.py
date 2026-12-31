@@ -8,7 +8,7 @@ FOLDER = Path.home() / 'KA-2027' / 'Bai-kiem-tra'
 LOCK = threading.RLock()
 RUNNING = set()
 SESSION = secrets.token_urlsafe(32)
-FORMATS = dict(TV=(7,10,120), TA=(40,10,50), TS=(28,10,50), TD=(28,10,50),
+FORMATS = dict(TM=(22,10,90), TV=(7,10,120), TA=(40,10,50), TS=(28,10,50), TD=(28,10,50),
                CV=(1,25,180), CA=(20,15,180), CS=(10,10,180), CD=(15,15,180))
 
 def path_for(name):
@@ -46,6 +46,14 @@ def save(r):
             raise ValueError
         if sum(q['max'] for q in r['questions'])!=total:
             raise ValueError
+        if r['k']=='TM':
+            for i,q in enumerate(r['questions']):
+                kind,points,pattern=(('mc',.25,'[ABCD]') if i<12 else
+                                     ('tf',1,'[ĐS]{4}') if i<16 else ('num',.5,r'-?\d+(?:\.\d+)?'))
+                if (q['type']!=kind or q['max']!=points or not isinstance(q['a'],str)
+                    or not re.fullmatch(pattern,q['a']) or not re.fullmatch(r'T(?:0[1-9]|1\d)',q['tag'])
+                    or q['skill']!=q['tag'] or (i<16 and (not isinstance(q['o'],list) or len(q['o'])!=4))):
+                    raise ValueError
         if r.get('review'):
             if not r['end'] or not r['k'].endswith('V'):
                 raise ValueError

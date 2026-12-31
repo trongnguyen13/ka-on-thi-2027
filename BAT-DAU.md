@@ -4,7 +4,7 @@
 
 ## Toán 12 cả hai tập trong chat
 
-Chọn **9** sau khi mở menu hoặc gửi `$ka-assistant Em muốn ôn T09 về tứ phân vị, đợi em trả lời rồi chữa.` [Hướng dẫn Toán](ChatGPT/Toan-12.txt) · [19 bài và 57 câu luyện](ChatGPT/Kho-Toan.txt) · [Chữa sau khi làm](ChatGPT/Chua/Chua-Toan.txt). Toán chưa có trong hai tệp HTML.
+Chọn **9** sau khi mở menu hoặc gửi `$ka-assistant Em muốn ôn T09 về tứ phân vị, đợi em trả lời rồi chữa.` [Hướng dẫn Toán](ChatGPT/Toan-12.txt) · [19 bài và 57 câu luyện](ChatGPT/Kho-Toan.txt) · [Chữa sau khi làm](ChatGPT/Chua/Chua-Toan.txt). Muốn thi thử, mở **Làm đề kiểm tra → Tốt nghiệp THPT → Toán**, nhập mã học sinh rồi bấm **Bắt đầu làm bài**. Đề kiểm tra cả hai tập. Dùng cùng mã khi học tiếp.
 
 ## Kho kiến thức KA 2.0 · Văn, Anh, Sử, Địa
 
@@ -46,7 +46,7 @@ Nếu đã cài bản Windows, mở KA On thi 2027 trên màn hình nền để 
 
 1. Nhập mã học sinh cố định, chẳng hạn An12A. Dùng biệt danh, tránh nhập thông tin riêng tư. Chọn kì thi và môn. Bấm “Bắt đầu làm bài” khi đã sẵn sàng. Đề kiểm tra luôn đủ cấu trúc. Ba câu luyện trong bài chỉ là bài tập ôn, không tính vào lịch sử kiểm tra.
 2. Trả lời ngay trong đề. Mỗi lần chọn hoặc gõ sẽ lưu nháp. Chờ “Đã lưu” trước khi rời trang. Thời gian chạy liên tục. Nếu đang đóng trang khi hết giờ, lần mở lại sẽ chốt bài theo hạn cũ. Tránh mở cùng lượt ở hai tab. Nộp sớm cần xác nhận, ý bỏ trống không có điểm.
-3. Với Anh, Sử, Địa, xem điểm từng phần, đáp án và cách sửa sau khi nộp. Với Văn, dùng “Chấm bằng Codex” nếu đã cài và đăng nhập Codex CLI. Xác nhận để gửi đề và bài viết qua tài khoản đang đăng nhập. Cần mạng, có dùng hạn mức. Nhận xét của AI là gợi ý luyện tập, nên đối chiếu với giáo viên nếu có điểm chưa thỏa đáng.
+3. Với Toán, Anh, Sử, Địa, xem điểm từng phần, đáp án và cách sửa sau khi nộp. Với Văn, dùng “Chấm bằng Codex” nếu đã cài và đăng nhập Codex CLI. Xác nhận để gửi đề và bài viết qua tài khoản đang đăng nhập. Cần mạng, có dùng hạn mức. Nhận xét của AI là gợi ý luyện tập, nên đối chiếu với giáo viên nếu có điểm chưa thỏa đáng.
 4. Nếu dùng ChatGPT, bấm “Tải bài gửi KA”, đính kèm tệp và nhắn “Chấm theo hướng dẫn trong bài, cho em tệp phiếu JSON để nhập lại KA”. Dùng “Nhập phiếu chấm” hoặc dán JSON tại chính lượt ấy. Khi chưa có phiếu hợp lệ, bài Văn hiện “Chờ chấm”. Có thể gửi riêng tệp cho Codex theo cách tương tự.
 5. Trong Lịch sử, lọc theo môn và kì thi để so kết quả với lần trước, xem lại đề, thời gian, bài làm và nhận xét. Nếu còn bài dở cùng môn và kì thi, nút “Bắt đầu làm bài” sẽ mở lại bài đó. Sau khi nộp, bấm nút này để tạo đề mới. Muốn xem lại đề cũ, chọn lượt đã nộp trong Lịch sử.
 
@@ -70,14 +70,15 @@ Xem [quy mô ngân hàng, nguồn và kết quả kiểm thử](Ngan-hang.md) ho
 
 | Môn | Tốt nghiệp THPT | Từng phần Bộ Công an |
 |---|---|---|
+| Toán | 90 phút · 12 câu chọn một, 4 cụm đúng sai, 6 câu trả lời ngắn | Chưa tích hợp phần Toán Bộ Công an |
 | Văn | 120 phút · Đọc 5 câu 4 điểm, viết 2 câu 6 điểm | Nghị luận xã hội tối thiểu 500 chữ · 25 điểm |
 | Anh | 50 phút · 40 câu | Câu 46–65 · 15 điểm |
 | Sử | 50 phút · 24 câu chọn một, 4 cụm đúng sai | Câu 36–45 · 10 điểm |
 | Địa | 50 phút · 18 câu chọn một, 4 cụm đúng sai, 6 câu ngắn | CA4 · Câu 66–80 · 15 điểm |
 
-Mỗi môn THPT tối đa 10. Với mỗi cụm đúng sai, đúng 0, 1, 2, 3, 4 ý tương ứng 0, 0,1, 0,25, 0,5 và 1 điểm. Phần câu ngắn chỉ nhập số và dùng dấu phẩy hoặc chấm thập phân.
+Mỗi môn THPT tối đa 10. Với Toán, phần I mỗi câu đúng 0,25 điểm và phần III mỗi câu đúng 0,5 điểm. Với mỗi cụm đúng sai, đúng 0, 1, 2, 3, 4 ý tương ứng 0, 0,1, 0,25, 0,5 và 1 điểm. Phần câu ngắn chỉ nhập số và dùng dấu phẩy hoặc chấm thập phân.
 
-**180 phút là giới hạn chung của toàn bài Bộ Công an**, bao gồm cả Toán và phần tự chọn. Khi làm liên tiếp các phần môn khác nhau, giữ tùy chọn dùng chung giờ để kế thừa hạn nộp. Học sinh tự dành thời gian cho các phần khác. Phòng kiểm tra chỉ luyện từng phần của Văn, Anh, Sử, Địa, không tính tổng tuyển sinh hay tự đặt định mức phút cho từng phần.
+**180 phút là giới hạn chung của toàn bài Bộ Công an**, bao gồm cả Toán và phần tự chọn. Khi làm liên tiếp các phần môn khác nhau, giữ tùy chọn dùng chung giờ để kế thừa hạn nộp. Học sinh tự dành thời gian cho các phần khác. Với Bộ Công an, phòng kiểm tra chỉ luyện từng phần của Văn, Anh, Sử, Địa, không tính tổng tuyển sinh hay tự đặt định mức phút cho từng phần.
 
 Đối chiếu [mã bài và môn thi do Học viện CSND công bố cho năm 2027–2028](https://hvcsnd.bocongan.gov.vn/thong-tin-tuyen-sinh-nam-hoc-2027-2028-14717). Tham khảo [định dạng THPT từ năm 2025](https://xaydungchinhsach.chinhphu.vn/cau-truc-de-thi-tot-nghiep-thpt-tu-nam-2025-119240308200554932.htm), [mẫu Bộ Công an 2026 cho học sinh THPT](https://cdcsnd1.bocongan.gov.vn/print/14902/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cand-nam-2026) và [thời gian toàn bài](https://www.mps.gov.vn/bai-viet/thong-tin-tuyen-sinh-cac-hoc-vien-truong-cong-an-nhan-dan-nam-2026-1773897621). Đề tự soạn, điểm và nhận xét để luyện. Chưa xác nhận mẫu năm 2027.
 
@@ -133,7 +134,7 @@ Học sinh có thể luyện với ngân hàng tích hợp ngay sau khi giải n
 - **Mục 7** · `$ka-assistant Em có 15 phút ôn Sử. Dùng đề Ninh Bình lần 1, phần II câu 1. Cho em đọc tư liệu rồi tự đánh giá từng ý.`
 - **Mục 8** · `$ka-assistant Cho em làm Địa 25.pdf, phần III câu 4. Nếu em sai, chỉ gợi cách đổi đơn vị.`
 - **Thi Bộ Công an** · `$ka-assistant Cho em 3 câu Sử và 3 câu Địa CA4. Chờ em nộp mới giải thích.`
-- **Lên lịch** · `$ka-assistant Em có 5 buổi, mỗi buổi 25 phút. Giúp em ôn cả bốn môn, ưu tiên đọc tư liệu và bảng số liệu.`
+- **Lên lịch** · `$ka-assistant Em có 5 buổi, mỗi buổi 25 phút. Giúp em ôn cả năm môn, ưu tiên đọc tư liệu và bảng số liệu.`
 
 Tra [152 tệp Word Lịch sử](.agents/skills/ka-su/references/kho-su.md) và [56 PDF Địa lí](.agents/skills/ka-dia/references/kho-dia.md). Mã S002, D032 giúp tìm tệp, khác số đầu tên đề. Với Địa, ưu tiên mỗi nhóm một đề để tránh luyện lại phần chữ giống nhau. Ôn cách đổi đơn vị bằng [phiếu tính nhanh](ChatGPT/Phep-tinh-Dia.txt). Trong ChatGPT, em gửi tệp bài tập trong bảng trên hoặc đúng trang muốn chữa. Nếu chỉ muốn luyện, em có thể bắt đầu ngay bằng mục 7 hoặc 8.
 
@@ -185,4 +186,4 @@ Bảng tra có câu tự soạn và liên hệ kho PDF. Bộ cài không kèm b�
 
 ## Mẫu đề dùng để ôn năm 2027
 
-Mẫu tốt nghiệp dựa trên [Cục Quản lý chất lượng](https://vqa.moet.gov.vn/vi/news/thong-bao/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-74.html) và [bảng định dạng từ 2025](https://xaydungchinhsach.chinhphu.vn/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-11923122912242127.htm), kết hợp đề tham khảo Văn 2025 và chuyên đề Anh của em. [Thông tin tuyển sinh 2027–2028 của Học viện CSND, mục III.1.2](https://hvcsnd.bocongan.gov.vn/thong-tin-tuyen-sinh-nam-hoc-2027-2028-14717) cho biết cả bốn mã đều có Văn, Anh và Lịch sử. Địa lí là phần tự chọn của CA4. Số câu luyện Sử và Địa tham chiếu [dạng thức CAND 2026](https://cdcsnd1.bocongan.gov.vn/print/14902/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cand-nam-2026). KA hỗ trợ bốn môn này, chưa bao gồm Toán và các môn tự chọn khác. Dạng bài và điểm luyện Văn, Anh dựa vào [Công bố đề minh họa 2026](https://hvcsnd.bocongan.gov.vn/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cong-an-nhan-dan-nam-2026-13996) và [mã CA1, trang in 1 và 10–13](https://cdn.hvcsnd.edu.vn/uploads/2026/05/28/9/CA1.pdf). Khi có mẫu mới, ưu tiên công bố áp dụng cho kỳ thi 2027.
+Mẫu tốt nghiệp dựa trên [Cục Quản lý chất lượng](https://vqa.moet.gov.vn/vi/news/thong-bao/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-74.html) và [bảng định dạng từ 2025](https://xaydungchinhsach.chinhphu.vn/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-11923122912242127.htm), kết hợp đề tham khảo Văn 2025 và chuyên đề Anh của em. [Thông tin tuyển sinh 2027–2028 của Học viện CSND, mục III.1.2](https://hvcsnd.bocongan.gov.vn/thong-tin-tuyen-sinh-nam-hoc-2027-2028-14717) cho biết cả bốn mã đều có Văn, Anh và Lịch sử. Địa lí là phần tự chọn của CA4. Số câu luyện Sử và Địa tham chiếu [dạng thức CAND 2026](https://cdcsnd1.bocongan.gov.vn/print/14902/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cand-nam-2026). Trong đề Bộ Công an, KA hỗ trợ bốn môn này, chưa bao gồm Toán và các môn tự chọn khác. Dạng bài và điểm luyện Văn, Anh dựa vào [Công bố đề minh họa 2026](https://hvcsnd.bocongan.gov.vn/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cong-an-nhan-dan-nam-2026-13996) và [mã CA1, trang in 1 và 10–13](https://cdn.hvcsnd.edu.vn/uploads/2026/05/28/9/CA1.pdf). Khi có mẫu mới, ưu tiên công bố áp dụng cho kỳ thi 2027.

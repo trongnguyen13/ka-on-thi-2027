@@ -289,7 +289,7 @@ public class Window:Form {
         info.Text=done?
             (setup.Project?"Đã có skill trùng tên. Mở thư mục KA làm dự án trong Codex.":"7 skill đã cài cho tài khoản này. Mở Codex và gõ $ka-assistant.")+
             "\nÔn và thi trên trình duyệt lưu riêng với chế độ Python.\nDùng cùng một cách mở để theo dõi tiến bộ.":
-            "7 skill Codex  ·  Văn, Anh, Sử, Địa  ·  Ngân hàng tích hợp\n"+
+            "7 skill Codex  ·  Văn, Toán, Anh, Sử, Địa  ·  Thi thử THPT\n"+
             (setup.Project?"Đã có skill cùng tên. KA sẽ cài riêng trong dự án tại ":"Thư mục cài đặt cho tài khoản Windows hiện tại\n")+
             setup.Root;
         study.Visible=folder.Visible=python.Visible=check.Visible=done;

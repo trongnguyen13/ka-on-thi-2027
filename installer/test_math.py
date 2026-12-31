@@ -1,0 +1,152 @@
+"""KA THPT math smoke test. Run with Python, Playwright and Edge on Windows."""
+import copy, json, sys, tempfile, threading
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import KA
+
+
+def exercise(page, url):
+    page.goto(url + '#T09')
+    page.wait_for_selector('#start')
+    assert page.locator('.chosen').inner_text().startswith('Toán')
+    page.fill('#name', 'TestMath')
+    page.click('#ca')
+    assert not page.locator('[data-sub=M]').count()
+    page.click('#th')
+    page.click('[data-sub=M]')
+    page.click('#start')
+    page.wait_for_selector('#q21')
+    assert page.locator('article').count() == 22
+    assert page.locator('#time').inner_text().startswith('01:2') or page.inner_text('#time') == '01:30:00'
+    assert not page.locator('.explain').count()
+    assert page.evaluate("active.deadline-active.start===5400000 && validMath(active)")
+    # Answer the first MC, two of four true/false statements, and one short item.
+    page.evaluate("""()=>{
+        const correct=(i)=>active.questions[i].a;
+        document.querySelector('#q0 input[value="'+correct(0)+'"]').click();
+        for(let j=0;j<2;j++)
+            document.querySelector('#q12 input[data-j="'+j+'"][value="'+correct(12)[j]+'"]').click();
+        let n=document.querySelector('#q16 input');
+        n.value=correct(16).replace('.',',');n.dispatchEvent(new Event('input'));
+        return writer
+    }""")
+    data=page.evaluate('active')
+    assert page.inner_text('#count')=='2/22 câu'
+    page.reload()
+    page.click('[data-test]')
+    page.wait_for_selector('#q21')
+    assert page.evaluate('active')==data
+    page.click('#submit')
+    page.click('#ok')
+    page.wait_for_selector('#copy')
+    r=page.evaluate('active')
+    assert r['result']['total']==1 and not r['auto'] and r['end']
+    assert page.locator('.explain').count()==22
+    assert page.locator('article input:enabled').count()==0
+    page.click('#exit')
+    page.select_option('#fil','TM')
+    assert page.locator('[data-test]').count()==1
+    page.click('#start')
+    page.wait_for_selector('#q21')
+    assert page.evaluate('active.questions.every(q=>!q.reused)')
+    page.evaluate("""()=>{for(let [i,q] of active.questions.entries()){
+        let el=document.getElementById('q'+i);
+        if(q.type==='mc')el.querySelector('input[value="'+q.a+'"]').click();
+        if(q.type==='tf')for(let [j,a] of [...q.a].entries())el.querySelector('input[data-j="'+j+'"][value="'+a+'"]').click();
+        if(q.type==='num'){let e=el.querySelector('input');e.value=q.a.replace('.',',');e.dispatchEvent(new Event('input'))}
+    }return writer}""")
+    assert page.inner_text('#count')=='22/22 câu'
+    page.evaluate('Date.now=()=>active.deadline+1;clock()')
+    page.wait_for_selector('#copy')
+    assert page.evaluate("active.auto && active.end===active.deadline && active.result.total===10")
+    page.reload()
+    page.select_option('#fil','TM')
+    assert page.locator('[data-test]').count()==2
+    assert '+9 điểm' in page.inner_text('#log')
+    page.fill('#name','Another')
+    assert page.locator('[data-test]').count()==0
+    page.fill('#name','TestMath')
+    return page.evaluate("records()")
+
+
+def check_generator(page):
+    print(page.evaluate("""()=>{
+        let bank=mathBank(), keys=new Set(),h=[];
+        for(let q of bank){
+            if(keys.has(q.q)||!q.why||!q.ref)throw Error(q.q);
+            keys.add(q.q);
+            if(q.type==='mc'&&(q.o.length!==4||new Set(q.o).size!==4))throw Error(q.q);
+            if(q.type==='num'&&(!Number.isFinite(numeric(q.a))||q.a.length>4))throw Error(q.q);
+            if(q.type==='tf'&&(!/^[ĐS]{4}$/.test(q.a)||q.why.split('\\n').length!==4))throw Error(q.q)
+        }
+        for(let [type,n] of [['mc',19],['tf',9],['num',16]]){
+            if(bank.filter(q=>q.type===type).length!==n*24)throw Error(type+' capacity');
+        }
+        for(let i=0;i<19;i++){
+            let focus='T'+pad(i+1),qs=make('TM',focus,0,h);
+            if(qs.some(q=>q.reused)||!qs.some(q=>q.skill===focus))throw Error('coverage '+focus);
+            let r={k:'TM',questions:qs,answers:qs.map(q=>q.a),start:i,end:i+1,deadline:i+5400000};
+            if(!validMath(r)||sum(grade(r))!==10)throw Error('paper');
+            let tf=qs[12];
+            for(let j=0;j<=4;j++)if(points(tf,tf.a.slice(0,j))!==[0,.1,.25,.5,1][j])throw Error('tf');
+            h.unshift(r);
+        }
+        let q={type:'num',a:'6.5',max:.5};
+        if(points(q,'6,5')!==.5||points(q,'6.50')!==.5||points(q,'6,5%')!==0||points(q,'')!==0)throw Error('numeric');
+        return {variants:bank.length, forms:h.length, questions:h.flatMap(r=>r.questions).length}
+    }"""))
+
+
+def main():
+    with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
+        KA.FOLDER=Path(tmp)
+        server=KA.ThreadingHTTPServer(('127.0.0.1',0), KA.Handler)
+        threading.Thread(target=server.serve_forever,daemon=True).start()
+        url='http://127.0.0.1:'+str(server.server_port)+'/'
+        edge=pw.chromium.launch(channel='msedge',headless=True)
+        try:
+            errors=[]
+            page=edge.new_page(viewport={'width':1080,'height':820})
+            page.set_default_timeout(15000)
+            page.on('pageerror',lambda err:errors.append(str(err)))
+            page.goto(url+'Hoc-va-tu-kiem.html')
+            page.click('[href="Kiem-tra.html#TM"]')
+            page.wait_for_selector('[data-sub=M].chosen')
+            check_generator(page)
+            saved=exercise(page,url)
+            assert len(list(KA.FOLDER.glob('*.json')))==2
+            for r in saved:
+                assert json.loads((KA.FOLDER/(r['id']+'.json')).read_text(encoding='utf-8'))==r
+            print('PASS Python save, resume, auto-submit, score and progress')
+            page.set_viewport_size({'width':360,'height':800})
+            local=(KA.ROOT/'Kiem-tra.html').as_uri()
+            exercise(page,local)
+            assert page.evaluate('document.documentElement.scrollWidth<=360')
+            def restore(records):
+                page.set_input_files('#restore',{'name':'math.json','mimeType':'application/json',
+                                                'buffer':json.dumps(records).encode()})
+                page.wait_for_function("document.getElementById('alert').textContent.length>0")
+            bad=copy.deepcopy(saved[0])
+            bad['questions'][0]['type']='num'
+            restore(bad)
+            assert 'Không nhập' in page.inner_text('#alert')
+            page.reload()
+            restore(saved)
+            page.wait_for_function('records().length===4')
+            page.click('[data-test="'+saved[0]['id']+'"]')
+            page.wait_for_selector('#copy')
+            assert page.evaluate('active.result.total')==10
+            assert page.evaluate('document.documentElement.scrollWidth<=360')
+            assert not errors,errors
+            print('PASS offline, mobile, cross-mode restore and invalid backup rejection')
+        finally:
+            edge.close()
+            server.shutdown()
+            server.server_close()
+
+
+if __name__=='__main__':
+    main()

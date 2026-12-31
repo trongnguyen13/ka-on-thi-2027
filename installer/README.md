@@ -46,3 +46,8 @@ Lệnh trên **công khai bản phát hành ngay** cho học sinh. Script kiểm
 ```
 
 Sau khi phát hành, dùng `.\installer\test.cmd live` trên đúng bản vừa biên dịch để mô phỏng máy cài phiên bản cũ tải về và xác minh gói thật. Các tệp trong `output` không cần commit. Giữ nguyên tên tài sản `Cai-KA.exe` và `KA-2027.zip`. Nếu có lỗi học liệu, phát hành bản sửa với số cao hơn. Bản đã cài không tự hạ cấp.
+
+
+## Kiểm tra phòng thi Toán THPT
+
+Với môi trường phát triển có Python, Playwright và Edge, chạy `python -B installer/test_math.py` từ gốc dự án. Bài thử dùng thư mục tạm và trình duyệt riêng. Kiểm tra 19 chủ đề, tính giờ, điểm thành phần, tải lại bài dở, lịch sử, bản sao, chế độ ngoại tuyến và lưu qua KA.py. Học sinh không cần cài công cụ kiểm thử.

@@ -22,7 +22,12 @@ Kho Toán có **19 bài và 57 câu luyện** trong chat.
 - **Tập một (T01–T10)** · Đạo hàm và đồ thị, vectơ trong không gian, thống kê số liệu ghép nhóm. Thử nhắn “KA, cho em ôn T03. Vì sao mẫu bằng 0 chưa chắc có tiệm cận đứng?” [Đọc Tập một tại NXB](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-mot.4701677790).
 - **Tập hai (T11–T19)** · Nguyên hàm và tích phân, phương pháp tọa độ trong không gian, xác suất có điều kiện. Thử nhắn “KA, cho em luyện T19 bằng sơ đồ cây.” [Đọc Tập hai tại NXB](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-hai.4701686488).
 
-Hai trang HTML vẫn dành cho Văn, Anh, Sử, Địa.
+### Thi thử Toán THPT trên máy
+
+1. Mở **KA On thi 2027 → Làm đề kiểm tra** hoặc mở tệp `Kiem-tra.html` đã giải nén. Chọn **Tốt nghiệp THPT → Toán**.
+2. Nhập mã học sinh, bấm **Bắt đầu làm bài**. Em có **90 phút** kể cả khi đóng trang. Dùng cùng mã, trình duyệt và cách mở để tiếp tục bài đang làm.
+3. Chọn A–D cho 12 câu phần I, đánh dấu từng ý trong 4 câu đúng/sai phần II và nhập số cho 6 câu phần III. Có thể nhập `12,5` hoặc `12.5`.
+4. Khi nộp hoặc hết giờ, KA chấm theo thang 10 (3 + 4 + 3 điểm). Kéo xuống xem lời giải. Trong **Lịch sử**, lọc **THPT · Toán** để xem điểm từng lượt hoặc làm lại dạng còn yếu.
 
 <details>
 <summary>Em muốn dùng riêng lệnh $ka-toan trong Codex?</summary>
@@ -62,7 +67,7 @@ Nếu thấy nhiều dòng mã trên GitHub, em đang xem nội dung tệp. Hãy
 
 1. Trong phòng kiểm tra, chọn kỳ thi, môn và nhập một biệt danh làm mã học sinh. Dùng lại mã này mỗi lần thi.
 2. Xem thời gian làm bài rồi bấm **Bắt đầu làm bài**. Nếu còn bài dở của cùng môn và kỳ thi, KA sẽ mở lại bài đó.
-3. Làm bài trực tiếp rồi chọn **Nộp bài**. Với Anh, Sử, Địa, em xem điểm và lời giải ngay. Với Văn, chọn **Tải bài gửi KA**, gửi tệp cho gia sư chấm rồi nhập phiếu nhận xét.
+3. Làm bài trực tiếp rồi chọn **Nộp bài**. Với Toán, Anh, Sử, Địa, em xem điểm và lời giải ngay. Với Văn, chọn **Tải bài gửi KA**, gửi tệp cho gia sư chấm rồi nhập phiếu nhận xét.
 
 KA ưu tiên câu chưa gặp và phần em hay sai. Khi luyện nhiều, em có thể gặp lại câu cũ.
 
@@ -123,7 +128,7 @@ Góc tự học của Văn, Anh, Sử, Địa có **77 bài và phần ôn, 154 
 
 KA đã đối chiếu mục lục và trang mở đầu từng bài. Khi cần trích dẫn hoặc đọc số liệu, hãy kiểm tra trang sách gốc. [Tra 752 trang sách](Theo-doi-trang.csv) · [Xem nguồn và ngày rà soát](ChatGPT/Cap-nhat.txt).
 
-KA dùng định dạng tốt nghiệp THPT từ năm 2025 và mẫu Bộ Công an năm 2026 để luyện tập. Cấu trúc thi năm 2027 cần đối chiếu với công bố chính thức. KA luyện từng phần thi Bộ Công an của Văn, Anh, Sử và Địa trong phòng kiểm tra. Toán hiện ôn theo bài trong chat. Thời gian 180 phút dành cho toàn bài thi Bộ Công an.
+KA dùng định dạng tốt nghiệp THPT từ năm 2025 và mẫu Bộ Công an năm 2026 để luyện tập. Cấu trúc thi năm 2027 cần đối chiếu với công bố chính thức. KA luyện từng phần thi Bộ Công an của Văn, Anh, Sử và Địa trong phòng kiểm tra. Đề Toán tính giờ hiện dành cho thi tốt nghiệp THPT. Thời gian 180 phút dành cho toàn bài thi Bộ Công an.
 
 </details>
 
