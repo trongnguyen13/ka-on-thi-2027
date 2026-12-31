@@ -22,7 +22,7 @@ KA chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc s
 
 Nhắn **KA, học tiếp** hoặc **KA, cho em ôn Địa lí Bài 6 về môi trường**. Nếu dùng Codex, bắt đầu bằng $ka-assistant. Khi đã có bài làm trong cuộc trò chuyện, KA ưu tiên phần em còn vướng.
 
-Mở **KA On thi 2027** trên Windows để nhận bản phát hành mới. Trong hai trang học và kiểm tra, mở dòng phiên bản để kiểm tra thủ công. Skill ChatGPT nhập riêng cần [tải lại gói mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip). [Xem nguồn và ngày rà soát](ChatGPT/Cap-nhat.txt). Mốc 31/12/2026 áp dụng cho chương trình và danh mục sách. KA nhắc kiểm tra lại sau 30 ngày. Khi mất mạng, dùng bài kĩ năng và dữ liệu có năm rõ ràng.
+Mở **KA On thi 2027** trên Windows hoặc MacBook để nhận bản phát hành mới. Trong hai trang học và kiểm tra, mở dòng phiên bản để kiểm tra thủ công. Skill ChatGPT nhập riêng cần [tải lại gói mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip). [Xem nguồn và ngày rà soát](ChatGPT/Cap-nhat.txt). Mốc 31/12/2026 áp dụng cho chương trình và danh mục sách. KA nhắc kiểm tra lại sau 30 ngày. Khi mất mạng, dùng bài kĩ năng và dữ liệu có năm rõ ràng.
 
 1. Luyện nhanh Văn và Anh
 2. Ngữ văn THPT
@@ -38,7 +38,7 @@ Khi thấy danh sách, em có thể nhắn “3, em có 15 phút, ôn Unit 6”.
 
 **Nếu em chỉ có 15 phút hôm nay**, hãy nhắn “Luyện nhanh Văn và Anh cho cả hai kỳ thi. Hỏi từng câu, đợi em trả lời rồi chỉ cho em một việc cần sửa ở mỗi môn.”
 
-Nếu đã cài bản Windows, mở KA On thi 2027 trên màn hình nền để kiểm tra cập nhật trước khi học. Xem [cách dùng với ChatGPT Desktop và Codex](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md).
+Nếu đã cài KA trên Windows hoặc MacBook, mở KA On thi 2027 trên màn hình nền để kiểm tra cập nhật trước khi học. Xem [cách dùng với ChatGPT Desktop và Codex](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md).
 
 ## Kiểm tra có lưu lịch sử
 

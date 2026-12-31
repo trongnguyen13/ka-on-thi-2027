@@ -2,12 +2,29 @@
 
 Ôn **Ngữ văn, Tiếng Anh, Lịch sử, Địa lí và Toán 12** theo bộ *Kết nối tri thức với cuộc sống*. Em có thể ôn từng bài, hỏi gia sư, thi thử tốt nghiệp THPT hoặc luyện từng phần thi đánh giá của Bộ Công an.
 
-## Em muốn bắt đầu thế nào?
+## Cài qua ChatGPT Desktop hoặc Codex · Windows và MacBook
+
+**[Hướng dẫn cho trợ lý cài KA trên máy học sinh](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md)** · Đọc `INSTALL.md`, xác định hệ điều hành, kiểm tra bộ cài và xác nhận kết quả trên máy. Nếu chỉ nhận liên kết và chưa rõ ý định, hỏi em muốn cài KA hay học ngay.
+
+1. Mở ChatGPT Desktop hoặc Codex ở chế độ làm việc trên máy của em. Dán liên kết bên dưới. Nếu trợ lý hỏi mục đích, trả lời **Cài KA trên máy này**.
+
+   ```text
+   https://github.com/trongnguyen13/ka-on-thi-2027
+   ```
+
+2. Đọc yêu cầu cấp quyền. Khi em đồng ý và ứng dụng hỗ trợ tải tệp, chạy chương trình trên máy, trợ lý có thể cài giúp em. Em không cần tự tải ZIP hay nhập lệnh.
+3. Mở **KA On thi 2027** trên màn hình nền mỗi lần học. KA tự kiểm tra bản mới khi mở biểu tượng. Chọn **Ôn theo bài** hoặc **Làm đề kiểm tra**. Nếu dùng Codex, mở lại Codex rồi gõ `$ka-assistant`.
+
+**Muốn gửi một tin nhắn duy nhất trong chat mới?** Dán cả dòng sau để nói rõ ý định ngay từ đầu.
+
+> Cài KA cho em từ https://github.com/trongnguyen13/ka-on-thi-2027 theo INSTALL.md rồi kiểm tra 7 skill và lối tắt.
+
+## Nếu trợ lý không có quyền thao tác trên máy
 
 | Em muốn… | Chọn một cách |
 | --- | --- |
 | Tự học và thi thử trên Windows 10 hoặc 11 | **[Tải bộ cài Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)** |
-| Học trên Mac, Linux hoặc máy không cho cài ứng dụng | **[Tải bản ZIP](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip)** |
+| Học thủ công trên Mac, Linux hoặc máy không cho cài ứng dụng | **[Tải bản ZIP](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip)** |
 | Hỏi bài ngay trong ChatGPT | **[Mở hướng dẫn gia sư](ChatGPT/Gia-su-2027.txt)** rồi đính kèm tệp hoặc dán nội dung vào chat mới |
 | Đã cài KA và muốn học trong Codex | Mở lại Codex và gõ `$ka-assistant` |
 
@@ -46,7 +63,11 @@ Kho Toán có **19 bài và 57 câu luyện** trong chat.
 
 Bộ cài chưa được ký số. Em có thể [kiểm tra tệp tải về](installer/README.md) hoặc dùng bản ZIP nếu Windows chặn cài đặt.
 
-**Nếu tải bản ZIP**
+**Nếu cài qua trợ lý trên MacBook**
+
+Nhấp đúp vào **KA On thi 2027** trên màn hình nền. Em có thể học và thi ngay bằng trình duyệt. Mở **Mở thư mục KA** để tìm học liệu. Khi không có mạng, KA giữ bản đã cài. [Hướng dẫn cài và cập nhật](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md).
+
+**Nếu tải bản ZIP** · Cập nhật thủ công
 
 Giải nén toàn bộ `KA-2027.zip`, mở thư mục vừa giải nén rồi nhấp đúp vào một trong hai tệp sau.
 
@@ -75,7 +96,7 @@ KA ưu tiên câu chưa gặp và phần em hay sai. Khi luyện nhiều, em có
 
 ## Học cùng gia sư trong ChatGPT hoặc Codex
 
-**ChatGPT** · Mở [tệp hướng dẫn](ChatGPT/Gia-su-2027.txt) và sao chép toàn bộ nội dung vào chat mới. Để gia sư tra đúng bài, gửi thêm tệp của môn em học. Chọn [Ngữ văn](ChatGPT/Kho-Ngu-van.txt), [Tiếng Anh](ChatGPT/Kho-Tieng-Anh.txt), [Lịch sử](ChatGPT/Kho-Lich-su.txt) hoặc [Địa lí](ChatGPT/Kho-Dia-li.txt). Nếu đã cài KA, chọn **Mở thư mục KA** → **ChatGPT** để tìm các tệp này.
+**ChatGPT** · Mở [tệp hướng dẫn](ChatGPT/Gia-su-2027.txt) và sao chép toàn bộ nội dung vào chat mới. Để gia sư tra đúng bài, gửi thêm tệp của môn em học. Chọn [Toán](ChatGPT/Kho-Toan.txt), [Ngữ văn](ChatGPT/Kho-Ngu-van.txt), [Tiếng Anh](ChatGPT/Kho-Tieng-Anh.txt), [Lịch sử](ChatGPT/Kho-Lich-su.txt) hoặc [Địa lí](ChatGPT/Kho-Dia-li.txt). Nếu đã cài KA, chọn **Mở thư mục KA** → **ChatGPT** để tìm các tệp này.
 
 **Codex** · Mở lại Codex sau khi cài KA. Nếu dùng bản ZIP, giữ thư mục ẩn `.agents` và mở thư mục chứa `Kiem-tra.html` làm dự án. Em chỉ cần nhớ `$ka-assistant`.
 
@@ -92,22 +113,9 @@ Buổi sau, nhắn **“KA, học tiếp”** trong cùng cuộc trò chuyện. 
 ## Câu hỏi thường gặp
 
 <details>
-<summary>Em có thể nhờ ChatGPT Desktop hoặc Codex cài KA không?</summary>
-
-Nếu trợ lý có quyền thao tác trên máy Windows của em, hãy sao chép và gửi tin nhắn này.
-
-```text
-Cài KA cho em từ https://github.com/trongnguyen13/ka-on-thi-2027 theo INSTALL.md rồi kiểm tra 7 skill và lối tắt.
-```
-
-Nếu trợ lý không truy cập được máy, em dùng bộ cài hoặc bản ZIP ở đầu trang. [Xem hướng dẫn cài đặt](INSTALL.md).
-
-</details>
-
-<details>
 <summary>Em đã cài KA nhưng chưa thấy gia sư trong ChatGPT hoặc Codex?</summary>
 
-- **ChatGPT** · Bộ cài Windows không tự thêm KA vào tài khoản ChatGPT. Em có thể dùng tệp hướng dẫn ở trên. Nếu tài khoản cho phép tải skill lên, hãy nhập [ka-assistant.zip](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) theo [hướng dẫn cho ChatGPT](INSTALL.md#chatgpt-desktop). Khi có bản mới, em cần tải lại gói này.
+- **ChatGPT** · Bộ cài trên máy không tự thêm KA vào tài khoản ChatGPT. Em có thể dùng tệp hướng dẫn ở trên. Nếu tài khoản cho phép tải skill lên, hãy nhập [ka-assistant.zip](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) theo [hướng dẫn cho ChatGPT](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md#chatgpt-desktop). Khi có bản mới, em cần tải lại gói này.
 - **Codex** · Trong ứng dụng KA, chọn **Mở thư mục KA**. Mở chính thư mục đó làm dự án trong Codex, tạo cuộc trò chuyện mới rồi gõ `$ka-assistant`.
 
 </details>

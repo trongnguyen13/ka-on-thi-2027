@@ -1,5 +1,7 @@
 # Cài KA cho học sinh
 
+## Windows
+
 **[Tải bộ cài Windows mới nhất](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)** · [Xem bản phát hành](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest)
 
 1. Dùng Windows 10 hoặc 11 với .NET Framework 4.8. Tải tệp ở trên, mở và nhấn **Cài đặt**. Không cần quyền quản trị, Git hay Python. Ứng dụng không cài Codex thay em.
@@ -15,10 +17,19 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Cai-KA.exe
 
 [Nhờ ChatGPT Desktop hoặc Codex cài đặt](../INSTALL.md). Đối số --install chỉ dùng khi người sử dụng đã yêu cầu cài qua trợ lý. Chế độ này cài bản được nhúng và kiểm tra tệp, không mở giao diện. Mã thoát 0 là thành công, 1 là lỗi tệp hoặc cài đặt, 2 là đối số không hợp lệ, 3 là KA đang mở.
 
+## MacBook · Intel và Apple Silicon
+
+Dùng [hướng dẫn cho ChatGPT Desktop hoặc Codex](../INSTALL.md) để cài qua liên kết kho. Bản Mac dùng công cụ sẵn có của macOS, không cần cài Git, Python hoặc trình quản lý gói. Bộ cài chưa được ký bằng Developer ID. Không bỏ qua cảnh báo bảo mật. Nếu máy trường chặn, dùng bản ZIP thủ công.
+
+- Bộ cài `Cai-KA.command` tạo ứng dụng **KA On thi 2027** trong `~/Library/Application Support/KA-On-Thi-2027` và liên kết trên Desktop. Nếu không thấy biểu tượng, trong Finder nhấn ⇧⌘G rồi dán đường dẫn thư mục trên. Mở ứng dụng, chọn **Ôn theo bài**, **Làm đề kiểm tra** hoặc **Mở thư mục KA**.
+- Mỗi lần mở, ứng dụng kiểm tra bản ổn định và tự cập nhật nếu có bản mới. Khi không kết nối được GitHub, vẫn có thể chọn bài. Các tệp học nằm trong `current/KA`. Đây cũng là thư mục cần mở trong Codex nếu máy có skill trùng tên.
+- Bộ cài kiểm tra SHA-256, tên tệp, dung lượng, cấu trúc và đủ bảy skill trước khi thay bản. KA so sánh với bản đang dùng, dừng khi thấy tệp đã sửa hoặc thêm và hoàn tác nếu gặp lỗi ghi. Không đặt tệp cá nhân trong thư mục do KA quản lý. Nếu ứng dụng báo còn thư mục `.busy` sau sự cố mất điện, giữ nguyên các bản sao trong `.work.*` và kiểm tra lại trước khi cài tiếp.
+- Để gỡ, sao lưu bài thi trước. Xem dòng thứ hai của `current/installed.txt`. Chỉ với `user`, kiểm tra và bỏ đúng 7 thư mục KA đã cài trong `~/.agents/skills`. Với `project`, giữ nguyên các skill bên ngoài KA. Bỏ liên kết trên Desktop và thư mục cài riêng trên Mac. Không xóa dữ liệu trình duyệt hoặc `~/KA-2027/Bai-kiem-tra`.
+
 ## Cập nhật và dữ liệu
 
-- KA kiểm tra bản **Latest** trên GitHub Releases khi mở lối tắt, khi chạy bộ cài và khi bấm **Kiểm tra cập nhật**. Mở trực tiếp Codex, HTML hoặc Mo-KA.cmd sẽ không kích hoạt kiểm tra. Không cài tác vụ nền. Trình khởi động tự giữ nguyên, nếu sau này chính bộ cài thay đổi, xem ghi chú phát hành.
-- Gói học và tệp trạng thái ở `%LOCALAPPDATA%\KA-On-Thi-2027`. Các skill được cài ở `%USERPROFILE%\.agents\skills\ka-*`. Khi có thư mục cùng tên từ trước trong .agents hoặc .codex, KA cài riêng cả 7 skill vào `KA\.agents\skills` trong gói. [Hướng dẫn vị trí skill Codex](https://developers.openai.com/codex/skills/).
+- KA kiểm tra bản **Latest** trên GitHub Releases khi mở lối tắt trên cả hai hệ điều hành. Trên Windows, KA còn kiểm tra khi chạy bộ cài và khi bấm **Kiểm tra cập nhật**. Mở trực tiếp Codex, HTML hoặc Mo-KA.cmd sẽ không kích hoạt kiểm tra. Không cài tác vụ nền. Trình khởi động tự giữ nguyên, nếu sau này chính bộ cài thay đổi, xem ghi chú phát hành.
+- Trên Windows, gói học và tệp trạng thái ở `%LOCALAPPDATA%\KA-On-Thi-2027`. Các skill được cài ở `%USERPROFILE%\.agents\skills\ka-*`. Khi có thư mục cùng tên từ trước trong .agents hoặc .codex, KA cài riêng cả 7 skill vào `KA\.agents\skills` trong gói. [Hướng dẫn vị trí skill Codex](https://developers.openai.com/codex/skills/).
 - Giữ bài tự soạn và tệp bổ sung ngoài các thư mục cài đặt. Nếu một tệp do KA quản lý bị sửa, KA giữ nguyên và báo đường dẫn. Hãy lưu riêng thay đổi, đối chiếu với bản đã cài, sau đó khôi phục tệp về đúng bản gốc trước khi cập nhật lại.
 - KA tải gói KA-2027.zip của phiên bản cao hơn, kiểm tra SHA-256 do GitHub trả về, tên tệp và cấu trúc trước khi cài. Không đổi phiên bản khi mất mạng hoặc gói lỗi. Khi có lỗi ghi trong quá trình cập nhật, KA thử trả lại các tệp đã thay. Không tắt máy khi đang cập nhật. Mở lại Codex và trang học sau khi cập nhật.
 - Việc kiểm tra phiên bản chỉ liên hệ GitHub để đọc thông tin phát hành và tải gói. Lịch sử không đi kèm. Chế độ Python lưu ở `%USERPROFILE%\KA-2027\Bai-kiem-tra`. Chế độ ngoại tuyến lưu theo trình duyệt. Nếu chuyển từ bản ZIP, đổi cách mở hoặc đổi máy, **Sao lưu tất cả lượt của em** ở bản cũ rồi **Nhập bản sao** ở bản mới.
@@ -45,9 +56,14 @@ Lệnh trên **công khai bản phát hành ngay** cho học sinh. Script kiểm
 .\installer\test.cmd
 ```
 
-Sau khi phát hành, dùng `.\installer\test.cmd live` trên đúng bản vừa biên dịch để mô phỏng máy cài phiên bản cũ tải về và xác minh gói thật. Các tệp trong `output` không cần commit. Giữ nguyên tên tài sản `Cai-KA.exe` và `KA-2027.zip`. Nếu có lỗi học liệu, phát hành bản sửa với số cao hơn. Bản đã cài không tự hạ cấp.
+Sau khi phát hành, dùng `.\installer\test.cmd live` trên đúng bản vừa biên dịch để mô phỏng máy cài phiên bản cũ tải về và xác minh gói thật. Các tệp trong `output` không cần commit. Giữ nguyên tên tài sản `Cai-KA.command`, `Cai-KA.exe` và `KA-2027.zip`. Nếu có lỗi học liệu, phát hành bản sửa với số cao hơn. Bản đã cài không tự hạ cấp.
 
 
 ## Kiểm tra phòng thi Toán THPT
 
 Với môi trường phát triển có Python, Playwright và Edge, chạy `python -B installer/test_math.py` từ gốc dự án. Bài thử dùng thư mục tạm và trình duyệt riêng. Kiểm tra 19 chủ đề, tính giờ, điểm thành phần, tải lại bài dở, lịch sử, bản sao, chế độ ngoại tuyến và lưu qua KA.py. Học sinh không cần cài công cụ kiểm thử.
+
+
+## Kiểm thử macOS
+
+Trên macOS, chạy `/bin/bash installer/test_mac.sh` ở gốc dự án. Thử trong thư mục cá nhân tạm, mô phỏng bản phát hành, dựng ứng dụng và lối tắt thật, kiểm tra cài lại, cập nhật, giữ nguyên khi lỗi và không hạ cấp. GitHub Actions chạy trên cả Apple Silicon và Intel. Khi phát hành, kiểm tra thêm bộ cài công khai khớp mã nguồn và cài từ GitHub trong tài khoản tạm.

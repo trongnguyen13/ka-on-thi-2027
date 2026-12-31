@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15, macos-15-intel]
+        os: [macos-26, macos-15-intel]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     steps:
@@ -30,7 +30,9 @@ jobs:
         run: |
           folder=$(mktemp -d)
           export HOME="$(cd "$folder" && pwd -P)"
-          /bin/bash installer/Cai-KA.command --install
+          curl -fsSL --proto '=https' --proto-redir '=https' "https://github.com/trongnguyen13/ka-on-thi-2027/releases/download/$RELEASE_TAG/Cai-KA.command" -o "$folder/Cai-KA.command"
+          cmp installer/Cai-KA.command "$folder/Cai-KA.command"
+          /bin/bash "$folder/Cai-KA.command" --install
           /bin/bash installer/Cai-KA.command --verify
           /bin/bash "$HOME/Library/Application Support/KA-On-Thi-2027/launcher.sh" --update
           test "$(head -1 "$HOME/Library/Application Support/KA-On-Thi-2027/current/installed.txt")" = "$RELEASE_TAG"

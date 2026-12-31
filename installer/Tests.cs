@@ -30,7 +30,7 @@ public class Tests {
     public static void Main(string[] args) {
         System.Net.ServicePointManager.SecurityProtocol=System.Net.SecurityProtocolType.Tls12;
         if(args.Contains("checksums")) {
-            var names=new[]{"Cai-KA.exe","KA-2027.zip","ka-assistant.zip","ka-toan.zip"};
+            var names=new[]{"Cai-KA.exe","Cai-KA.command","KA-2027.zip","ka-assistant.zip","ka-toan.zip"};
             File.WriteAllLines("output/SHA256SUMS.txt",names.Select(n=>Package.Hash(File.ReadAllBytes(Path.Combine("output",n)))+"  "+n),Encoding.ASCII);
             return;
         }
@@ -41,6 +41,9 @@ public class Tests {
             var local=Path.Combine(home,"Local");
             byte[] initial=Window.Resource("bank");
             var payload=new Package(initial).Files;
+            byte[] mac=File.ReadAllBytes("output/Cai-KA.command");
+            Check(mac.SequenceEqual(File.ReadAllBytes("installer/Cai-KA.command")) &&
+                Encoding.UTF8.GetString(mac).StartsWith("#!/bin/bash\n") && !mac.Contains((byte)13),"Mac release is exact LF source");
             string tag=Encoding.UTF8.GetString(Window.Resource("version")).Trim();
             var policy=payload["ChatGPT/Cap-nhat.txt"];
             Check(policy.SequenceEqual(payload[".agents/skills/ka-assistant/references/cap-nhat.md"]),"same review guidance for both clients");
