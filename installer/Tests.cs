@@ -44,8 +44,15 @@ public class Tests {
             string tag=Encoding.UTF8.GetString(Window.Resource("version")).Trim();
             var policy=payload["ChatGPT/Cap-nhat.txt"];
             Check(policy.SequenceEqual(payload[".agents/skills/ka-assistant/references/cap-nhat.md"]),"same review guidance for both clients");
+            const string series="Kết nối tri thức với cuộc sống";
+            var tutors=payload.Keys.Where(p=>p.EndsWith("/SKILL.md")).ToArray();
+            Check(tutors.Length==7 && tutors.Concat(new[]{"ChatGPT/Gia-su-2027.txt","ChatGPT/Cap-nhat.txt"}).All(p=>{
+                var text=Encoding.UTF8.GetString(payload[p]);
+                return text.Contains("Chỉ dùng SGK lớp 12 thuộc bộ **"+series+"**") && text.Contains("Tiếng Anh 12 – Global Success");
+            }),"one textbook series across all KA tutors");
             foreach(var page in new[]{"Hoc-va-tu-kiem.html","Kiem-tra.html"}) {
                 var html=Encoding.UTF8.GetString(payload[page]);
+                Check(html.Contains(series) && html.Contains("Tiếng Anh 12 – Global Success"),"textbook series in "+page);
                 Check(html.Contains("<strong>KA "+tag+"</strong>"),"release label in "+page);
                 Check(html.Contains("id=\"checkKA\"") && html.Contains("id=\"ageKA\""),"review and update controls in "+page);
             }

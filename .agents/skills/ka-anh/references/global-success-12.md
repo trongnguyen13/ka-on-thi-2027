@@ -1,4 +1,4 @@
-# Tiếng Anh 12 · Global Success
+# Tiếng Anh 12 – Global Success · Kết nối tri thức với cuộc sống
 
 [SGK tại NXB Giáo dục Việt Nam](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/tieng-anh-12-global-success-939893521.939893521). Tra theo tên bài. Trang in gợi ý lấy từ bản từng tra, có thể khác ấn bản của em. Khi cần trích dẫn, hình, bảng hoặc dữ liệu, đối chiếu bản SGK đang áp dụng.
 

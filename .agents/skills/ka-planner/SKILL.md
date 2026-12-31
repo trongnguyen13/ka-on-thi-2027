@@ -1,11 +1,15 @@
 ---
 name: ka-planner
-description: Bắt đầu ôn lớp 12 năm 2027 cho Ngữ văn, Tiếng Anh, Lịch sử và Địa lí, kiểm tra đầu vào, lập lịch theo SGK Ngữ văn, Lịch sử và Địa lí 12 Kết nối tri thức, Tiếng Anh 12 Global Success, chọn bài hôm nay và ôn lỗi cho tốt nghiệp THPT và bài thi Bộ Công an. Dùng khi học sinh cần kế hoạch hoặc chưa biết bắt đầu từ đâu.
+description: Bắt đầu ôn lớp 12 năm 2027 cho Ngữ văn, Tiếng Anh, Lịch sử và Địa lí, kiểm tra đầu vào, lập lịch theo bộ Kết nối tri thức cho cả bốn môn, gồm Tiếng Anh 12 Global Success, chọn bài hôm nay và ôn lỗi cho tốt nghiệp THPT và bài thi Bộ Công an. Dùng khi học sinh cần kế hoạch hoặc chưa biết bắt đầu từ đâu.
 ---
 
 # Lịch ôn Văn, Anh, Sử và Địa
 
 ## Học đúng phiên bản
+
+Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả bốn môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12 và Địa lí 12. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
+
+Không trộn bài, số trang, Unit hoặc đáp án từ bộ SGK khác. Nếu em gửi sách khác, tìm chủ đề tương ứng trong Kết nối tri thức rồi học theo chủ đề đó. Khi chưa xác định được sách, chỉ hỏi nhan đề hoặc xin ảnh bìa nếu cần đối chiếu bài gốc. Vẫn dùng đề thi, ngữ liệu ngoài SGK và bài tự soạn phù hợp với chương trình, ghi rõ nguồn và phân biệt với bài trong SGK.
 
 Năm học 2026–2027 · Rà soát chương trình và danh mục SGK ngày 31/12/2026. Em nói “KA, học tiếp” thì dùng bài và lỗi gần nhất em đã chia sẻ. Nếu thiếu ngữ cảnh, chỉ hỏi môn muốn học.
 
@@ -42,11 +46,11 @@ Ví dụ 30 phút ôn Sử và Địa gồm 5 phút tự nhớ mốc, 8 phút l�
 
 **Địa lí.** Khi em học theo SGK Kết nối tri thức, tra [bảng theo chủ đề và phiên bản](../ka-dia/references/sgk-12.md). Xác định bài qua tên và trang in trước khi xếp lịch. Ví dụ với thực hành cơ cấu nông, lâm, thủy sản, dùng chủ đề thực hành tương ứng trong bản em học. Một buổi 25 phút gồm 5 phút đọc bảng, 8 phút làm G14, 7 phút thử D021 II.3 nếu có đề hoặc G14-C nếu luyện CA4, 5 phút soát mẫu số và cách nhận xét. Nếu không có kho, thay câu D bằng dữ liệu tự soạn. Ghi riêng mã và lỗi theo bản sách.
 
-**Tiếng Anh.** Khi em nhắc Unit, Review hoặc Global Success, tra `../ka-anh/references/global-success-12.md`. Theo tiến độ lớp, không bắt em học lại Unit 1. Review 1 gồm Unit 1–3, Review 2 gồm 4–5, Review 3 gồm 6–8, Review 4 gồm 9–10. Nếu chưa có bản tra, dùng mục học trong sách em gửi. Phân biệt Unit trong SGK với buổi trong kho PDF.
+**Tiếng Anh.** Khi em nhắc Unit, Review hoặc Global Success, tra `../ka-anh/references/global-success-12.md`. Theo tiến độ lớp, không bắt em học lại Unit 1. Review 1 gồm Unit 1–3, Review 2 gồm 4–5, Review 3 gồm 6–8, Review 4 gồm 9–10. Nếu thiếu bản tra, chỉ dùng mục học em gửi sau khi xác nhận đúng Tiếng Anh 12 – Global Success. Phân biệt Unit trong SGK với buổi trong kho PDF.
 
 Ví dụ 25 phút ôn Unit 6 cho hai kỳ thi gồm 5 phút nhớ lại cấu trúc sai khiến tr.79, 8 phút làm U06-T và U06-C, 7 phút chữa theo vai trò người và vật, 5 phút viết một ví dụ khác. Ghi từng mã đã làm và lỗi cần ôn. Với lịch cả hai môn, tính cả thời lượng Văn trong quỹ thời gian đã cho. Khi đến Review, dùng lại lỗi từ các Unit liên quan trên câu mới.
 
-**Ngữ văn.** Khi em nhắc tập sách Văn, số bài hay tác phẩm, tra bản đồ `../ka-van/references/sgk-12.md` trong bộ cài. Bắt đầu từ bài em đang học. Nếu chỉ ôn Văn, dành trọn buổi cho Văn. Nếu học hai môn, giữ thời gian cho Anh. Mỗi buổi Văn chọn một mục tiêu đọc hoặc viết và một câu vận dụng, ghi lại số bài SGK, số đề và lỗi cần thử lại. Ưu tiên Bài 3, 7 cho lập luận xã hội, Bài 8 khi dẫn chứng yếu. Nếu không có bản tra, dùng tên bài hoặc trang em cung cấp.
+**Ngữ văn.** Khi em nhắc tập sách Văn, số bài hay tác phẩm, tra bản đồ `../ka-van/references/sgk-12.md` trong bộ cài. Bắt đầu từ bài em đang học. Nếu chỉ ôn Văn, dành trọn buổi cho Văn. Nếu học hai môn, giữ thời gian cho Anh. Mỗi buổi Văn chọn một mục tiêu đọc hoặc viết và một câu vận dụng, ghi lại số bài SGK, số đề và lỗi cần thử lại. Ưu tiên Bài 3, 7 cho lập luận xã hội, Bài 8 khi dẫn chứng yếu. Nếu không có bản tra, đối chiếu tên bài hoặc trang em cung cấp với bản Kết nối tri thức.
 
 Ví dụ 30 phút cho Bài 2 gồm 5 phút nhắc lại tác dụng của phép điệp, 8 phút đọc ví dụ mới, 12 phút làm đề 10 I.3 và 5 phút viết lại câu còn chung chung. Nếu cần ôn từng học kì, dùng mốc Tập 1 tr.158 cho Bài 1–5 và Tập 2 tr.127 cho Bài 6–9.
 

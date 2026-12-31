@@ -1,4 +1,4 @@
-**Học theo SGK 2026–2027** · Đối chiếu nguồn cho bốn môn, cập nhật chủ đề Địa lí và hai bài thực hành. Góc tự học và Phòng kiểm tra hiển thị ngày rà soát, nhắc đối chiếu lại và có nút kiểm tra phiên bản. Giữ lịch sử đã lưu. Bài đã thay câu dùng ô trả lời mới. Bản cài riêng trong ChatGPT cần nhập lại khi có phiên bản mới.
+**SGK Kết nối tri thức với cuộc sống** · KA dùng cùng bộ SGK cho Ngữ văn, Tiếng Anh, Lịch sử và Địa lí 12. Tiếng Anh 12 giữ tên Global Success. Khi em gửi bài từ bộ khác, KA đối chiếu theo chủ đề để tránh nhầm bài hoặc trang.
 
 **[Tải Cai-KA.exe cho Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)**
 

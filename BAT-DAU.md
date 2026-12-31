@@ -4,6 +4,8 @@
 
 ## Học tiếp theo đúng sách
 
+KA chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** cho bốn môn. Sách Tiếng Anh trong bộ có tên [Tiếng Anh 12 – Global Success](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/tieng-anh-12-global-success-939893521.939893521). Nếu số bài hoặc trang khác, em chỉ cần nhắn tên chủ đề.
+
 Nhắn **KA, học tiếp** hoặc **KA, cho em ôn Địa lí Bài 6 về môi trường**. Nếu dùng Codex, bắt đầu bằng $ka-assistant. Khi đã có bài làm trong cuộc trò chuyện, KA ưu tiên phần em còn vướng.
 
 Mở **KA On thi 2027** trên Windows để nhận bản phát hành mới. Trong hai trang học và kiểm tra, mở dòng phiên bản để kiểm tra thủ công. Skill ChatGPT nhập riêng cần [tải lại gói mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip). [Xem nguồn và ngày rà soát](ChatGPT/Cap-nhat.txt). Mốc 31/12/2026 áp dụng cho chương trình và danh mục sách. KA nhắc kiểm tra lại sau 30 ngày. Khi mất mạng, dùng bài kĩ năng và dữ liệu có năm rõ ràng.
@@ -130,7 +132,7 @@ Mở [bản tra 9 bài, trang sách và câu luyện thi](.agents/skills/ka-van/
 
 **Để ôn theo tuần**, nhắn `$ka-assistant Em đang học Bài 3 Tập 1. Xếp 3 buổi, mỗi buổi 25 phút, để em lập luận tốt hơn trong cả hai kỳ thi.`
 
-## Học theo Tiếng Anh 12 · Global Success
+## Học theo Tiếng Anh 12 – Global Success · Kết nối tri thức với cuộc sống
 
 Mở [SGK tại NXB](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/tieng-anh-12-global-success-939893521.939893521) hoặc [bản tra 10 Unit và 4 Review](.agents/skills/ka-anh/references/global-success-12.md). Mỗi Unit có hai câu tự soạn. Chọn mã T để luyện tốt nghiệp THPT, mã C để luyện thi Bộ Công an.
 
