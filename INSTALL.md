@@ -10,7 +10,7 @@ Nếu đã báo trước muốn cài KA, em chỉ cần gửi [liên kết kho](
 
 - Chọn tác vụ trên máy của em nếu tài khoản hỗ trợ. Nếu trợ lý không thể dùng tệp hoặc chạy chương trình trên máy, [tải Cai-KA.exe](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe), mở tệp và bấm **Cài đặt**.
 - Nếu muốn dùng gia sư ngay trong ChatGPT, nhờ trợ lý mở `ChatGPT/Gia-su-2027.txt` trong thư mục KA và áp dụng cho cuộc trò chuyện này. Nếu cần, đính kèm tệp đó hoặc dán nội dung vào chat.
-- Tài khoản có quyền tải skill lên có thể chọn **Skills → Add → Upload from your computer** và chọn [ka-assistant.zip](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip). Đây là một skill gộp cho 4 môn, có phiếu luyện và hướng dẫn. Việc tải lên cần qua bước kiểm tra của ChatGPT. Gói này tách biệt với 7 skill của Codex. Khi có bản mới, tải lại nếu muốn cập nhật bản đã nhập vào ChatGPT.
+- Tài khoản có quyền tải skill lên có thể chọn **Skills → Add → Upload from your computer** và chọn [ka-assistant.zip](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip). Đây là một skill gộp cho 5 môn, có phiếu luyện và hướng dẫn. Việc tải lên cần qua bước kiểm tra của ChatGPT. Gói này tách biệt với 7 skill của Codex. Khi có bản mới, tải lại nếu muốn cập nhật bản đã nhập vào ChatGPT.
 - [Quyền truy cập máy trong ChatGPT Desktop](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) · [Tài khoản có hỗ trợ Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 
 ## Codex
@@ -18,6 +18,10 @@ Nếu đã báo trước muốn cài KA, em chỉ cần gửi [liên kết kho](
 Sau khi cài, mở lại Codex, gõ `$ka-assistant`. Nếu máy đã có thư mục skill trùng tên, KA cài trong dự án riêng. Khi đó mở thư mục `%LOCALAPPDATA%\KA-On-Thi-2027\KA` trong Codex. Không cài hai lần vào cùng tài khoản.
 
 Trên macOS, tải [KA-2027.zip](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip), giải nén cả thư mục ẩn `.agents` và mở thư mục chứa README.md trong Codex. Bản ZIP cập nhật thủ công.
+
+## Toán Tập hai
+
+Trên Windows và trong KA-2027.zip, học Toán qua mục 9 của `$ka-assistant`. Bản gộp ChatGPT cũng có mục này. Nếu cần lệnh Codex độc lập `$ka-toan`, dùng [gói Toán](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip) và giải nén thư mục ka-toan vào .agents/skills của dự án nếu chưa có. Khi mở kho Git đầy đủ trong Codex, cả 8 skill đã nằm trong dự án. Tránh cài trùng.
 
 ## Quy trình cho trợ lý có quyền thao tác trên Windows
 

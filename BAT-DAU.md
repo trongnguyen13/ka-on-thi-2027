@@ -1,8 +1,12 @@
-# KA · Ôn Văn, Anh, Sử và Địa lớp 12 năm 2027
+# KA · Ôn Văn, Anh, Sử, Địa và Toán lớp 12 năm 2027
 
 **Trong Codex, em chỉ cần nhớ `$ka-assistant`.** Gõ lệnh này để chọn bài, hoặc nói luôn điều em muốn học. Trong ChatGPT, dán [hướng dẫn KA](ChatGPT/Gia-su-2027.txt) vào chat mới để có cùng danh sách lựa chọn.
 
-## Kho kiến thức KA 2.0
+## Toán 12 Tập hai trong chat
+
+Chọn **9** sau khi mở menu hoặc gửi `$ka-assistant Em muốn ôn T19, đợi em trả lời rồi chữa.` [Hướng dẫn Toán](ChatGPT/Toan-12.txt) · [9 bài và 27 câu luyện](ChatGPT/Kho-Toan.txt) · [Chữa sau khi làm](ChatGPT/Chua/Chua-Toan.txt). Toán chưa có trong hai tệp HTML.
+
+## Kho kiến thức KA 2.0 · Văn, Anh, Sử, Địa
 
 [Ngữ văn](ChatGPT/Kho-Ngu-van.txt) · [Tiếng Anh](ChatGPT/Kho-Tieng-Anh.txt) · [Lịch sử](ChatGPT/Kho-Lich-su.txt) · [Địa lí](ChatGPT/Kho-Dia-li.txt)
 
@@ -14,7 +18,7 @@ Kho có 77 mục, 154 thẻ và 231 câu tự kiểm. Số trang theo 5 sách t�
 
 Khi tìm tài liệu trên Internet, KA chỉ chọn học liệu lớp 12 do NXB Giáo dục Việt Nam phát hành hoặc xác nhận cho bộ Kết nối tri thức với cuộc sống. KA ghi nguồn khi dùng và báo cho em nếu chưa xác minh được. Đề trong kho riêng và bài KA tự soạn có nhãn riêng.
 
-KA chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** cho bốn môn. Sách Tiếng Anh trong bộ có tên [Tiếng Anh 12 – Global Success](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/tieng-anh-12-global-success-939893521.939893521). Nếu số bài hoặc trang khác, em chỉ cần nhắn tên chủ đề.
+KA chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** cho năm môn. Sách Tiếng Anh trong bộ có tên [Tiếng Anh 12 – Global Success](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/tieng-anh-12-global-success-939893521.939893521). Nếu số bài hoặc trang khác, em chỉ cần nhắn tên chủ đề.
 
 Nhắn **KA, học tiếp** hoặc **KA, cho em ôn Địa lí Bài 6 về môi trường**. Nếu dùng Codex, bắt đầu bằng $ka-assistant. Khi đã có bài làm trong cuộc trò chuyện, KA ưu tiên phần em còn vướng.
 
@@ -28,6 +32,7 @@ Mở **KA On thi 2027** trên Windows để nhận bản phát hành mới. Tron
 6. Lập lịch ôn tập
 7. Lịch sử THPT hoặc Bộ Công an
 8. Địa lí THPT hoặc CA4
+9. Toán 12 Tập hai · Nguyên hàm, tích phân, Oxyz, xác suất
 
 Khi thấy danh sách, em có thể nhắn “3, em có 15 phút, ôn Unit 6”. Trong lúc học, nhắn “Gợi ý”, “Nộp bài”, “Chốt buổi” hoặc “Menu” khi cần.
 
@@ -72,7 +77,7 @@ Xem [quy mô ngân hàng, nguồn và kết quả kiểm thử](Ngan-hang.md) ho
 
 Mỗi môn THPT tối đa 10. Với mỗi cụm đúng sai, đúng 0, 1, 2, 3, 4 ý tương ứng 0, 0,1, 0,25, 0,5 và 1 điểm. Phần câu ngắn chỉ nhập số và dùng dấu phẩy hoặc chấm thập phân.
 
-**180 phút là giới hạn chung của toàn bài Bộ Công an**, bao gồm cả Toán và phần tự chọn. Khi làm liên tiếp các phần môn khác nhau, giữ tùy chọn dùng chung giờ để kế thừa hạn nộp. Học sinh tự dành thời gian cho các phần khác. KA chỉ luyện từng phần trong bốn môn đang học, không tính tổng tuyển sinh hay tự đặt định mức phút cho từng phần.
+**180 phút là giới hạn chung của toàn bài Bộ Công an**, bao gồm cả Toán và phần tự chọn. Khi làm liên tiếp các phần môn khác nhau, giữ tùy chọn dùng chung giờ để kế thừa hạn nộp. Học sinh tự dành thời gian cho các phần khác. Phòng kiểm tra chỉ luyện từng phần của Văn, Anh, Sử, Địa, không tính tổng tuyển sinh hay tự đặt định mức phút cho từng phần.
 
 Đối chiếu [mã bài và môn thi do Học viện CSND công bố cho năm 2027–2028](https://hvcsnd.bocongan.gov.vn/thong-tin-tuyen-sinh-nam-hoc-2027-2028-14717). Tham khảo [định dạng THPT từ năm 2025](https://xaydungchinhsach.chinhphu.vn/cau-truc-de-thi-tot-nghiep-thpt-tu-nam-2025-119240308200554932.htm), [mẫu Bộ Công an 2026 cho học sinh THPT](https://cdcsnd1.bocongan.gov.vn/print/14902/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cand-nam-2026) và [thời gian toàn bài](https://www.mps.gov.vn/bai-viet/thong-tin-tuyen-sinh-cac-hoc-vien-truong-cong-an-nhan-dan-nam-2026-1773897621). Đề tự soạn, điểm và nhận xét để luyện. Chưa xác nhận mẫu năm 2027.
 

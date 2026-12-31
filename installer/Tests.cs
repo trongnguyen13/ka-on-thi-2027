@@ -30,7 +30,7 @@ public class Tests {
     public static void Main(string[] args) {
         System.Net.ServicePointManager.SecurityProtocol=System.Net.SecurityProtocolType.Tls12;
         if(args.Contains("checksums")) {
-            var names=new[]{"Cai-KA.exe","KA-2027.zip","ka-assistant.zip"};
+            var names=new[]{"Cai-KA.exe","KA-2027.zip","ka-assistant.zip","ka-toan.zip"};
             File.WriteAllLines("output/SHA256SUMS.txt",names.Select(n=>Package.Hash(File.ReadAllBytes(Path.Combine("output",n)))+"  "+n),Encoding.ASCII);
             return;
         }
@@ -44,6 +44,22 @@ public class Tests {
             string tag=Encoding.UTF8.GetString(Window.Resource("version")).Trim();
             var policy=payload["ChatGPT/Cap-nhat.txt"];
             Check(policy.SequenceEqual(payload[".agents/skills/ka-assistant/references/cap-nhat.md"]),"same review guidance for both clients");
+            // Older Windows versions accept seven top-level skill names. Keep math reachable from that package.
+            var mathRoot=Package.Prefix+"ka-assistant/references/";
+            Check(payload.ContainsKey(mathRoot+"toan-12.md") && payload.ContainsKey("ChatGPT/Toan-12.txt") &&
+                payload[mathRoot+"kho-toan.md"].SequenceEqual(payload["ChatGPT/Kho-Toan.txt"]) &&
+                payload[mathRoot+"chua-toan.md"].SequenceEqual(payload["ChatGPT/Chua/Chua-Toan.txt"]),"math in both tutor packages");
+            using(var archive=new ZipArchive(File.OpenRead("output/ka-toan.zip"),ZipArchiveMode.Read)) {
+                Check(archive.GetEntry("ka-toan/SKILL.md")!=null && archive.GetEntry("ka-toan/agents/openai.yaml")!=null,"standalone math skill");
+                foreach(var part in new[]{"kho-kien-thuc","chua"}) {
+                    var key=part=="chua"?"chua-toan.md":"kho-toan.md";
+                    using(var stream=archive.GetEntry("ka-toan/references/"+part+".md").Open())
+                        Check(Package.Read(stream,1000000).SequenceEqual(payload[mathRoot+key]),"standalone math sync "+part);
+                    var body=Encoding.UTF8.GetString(payload[mathRoot+key]);
+                    Check(Enumerable.Range(11,9).All(n=>Enumerable.Range(1,3).All(i=>
+                        body.Split(new[]{"**T"+n+"."+i+"**"},StringSplitOptions.None).Length==2)),"27 math items "+part);
+                }
+            }
             var topics=new[]{"van","anh","su","dia"};
             var files=new[]{"Ngu-van","Tieng-Anh","Lich-su","Dia-li"};
             var counts=new[]{11,14,17,35};

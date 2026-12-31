@@ -1,4 +1,4 @@
 interface:
   display_name: "KA · Lịch ôn tập"
-  short_description: "Lên lịch, kiểm tra đầu vào và ôn lại lỗi Văn, Anh, Sử, Địa"
+  short_description: "Lên lịch, kiểm tra đầu vào và ôn lại lỗi Văn, Anh, Sử, Địa, Toán"
   default_prompt: "Dùng $ka-planner luyện nhanh Văn, Anh, Sử và Địa rồi lên lịch học 30 phút mỗi ngày cho hai kỳ thi."

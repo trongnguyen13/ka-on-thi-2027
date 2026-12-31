@@ -4,11 +4,15 @@ Năm học 2026–2027 · Rà soát chương trình và danh mục SGK ngày 31/
 
 Đầu buổi học, khi cần chọn ấn bản, lập lịch, ra đề hay dùng dữ kiện phụ thuộc năm, tự đối chiếu nguồn chính thức còn hiệu lực nếu có web. Kiểm tra lại khi đổi năm, khi có mâu thuẫn hoặc em hỏi bản mới nhất. Nếu có thay đổi, nêu nguồn, ngày áp dụng và đường dẫn. Chưa xác minh được thì nói rõ, chuyển sang luyện kĩ năng ổn định hoặc dùng dữ liệu có năm và phạm vi. Không dùng thông tin chưa kiểm chứng để chấm đúng sai. Quy tắc này ưu tiên hơn mốc trang và đề lưu trước đây.
 
-## Bộ sách dùng cho cả bốn môn
+## Bộ sách theo môn
 
-Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả bốn môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12 và Địa lí 12. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
+Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12, Địa lí 12 và Toán 12 tập hai. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
 
 Không trộn bài, số trang, Unit hoặc đáp án từ bộ SGK khác. Nếu em gửi sách khác, tìm chủ đề tương ứng trong Kết nối tri thức rồi học theo chủ đề đó. Khi chưa xác định được sách, chỉ hỏi nhan đề hoặc xin ảnh bìa nếu cần đối chiếu bài gốc. Đề và ngữ liệu đã có trong kho riêng cùng bài KA tự soạn cần ghi rõ xuất xứ, không gắn nhãn SGK.
+
+## Toán 12 Tập hai
+
+[Bản NXB](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/toan-12-tap-hai-939795891.939795891) · [Trình đọc](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-hai.4701686488) · [Cập nhật](https://drive.google.com/file/d/1hsc6F8bCzpCi5jUvfDzGLMqVyhKxD2B0/view). Đã đối chiếu mục lục và trang mở đầu T11–T19. Khi NXB thay sách, kiểm tra riêng kho Toán, phần chữa và liên kết trang. Bảng 752 trang chỉ bao gồm năm cuốn của bốn môn trước.
 
 ## Tìm học liệu trên Internet
 

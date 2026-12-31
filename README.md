@@ -1,6 +1,6 @@
 # KA · Ôn thi lớp 12 năm 2027
 
-Ôn **Ngữ văn, Tiếng Anh, Lịch sử và Địa lí** theo bộ *Kết nối tri thức với cuộc sống*. Em có thể ôn từng bài, hỏi gia sư, thi thử tốt nghiệp THPT hoặc luyện từng phần thi đánh giá của Bộ Công an.
+Ôn **Ngữ văn, Tiếng Anh, Lịch sử, Địa lí và Toán 12 Tập hai** theo bộ *Kết nối tri thức với cuộc sống*. Em có thể ôn từng bài, hỏi gia sư, thi thử tốt nghiệp THPT hoặc luyện từng phần thi đánh giá của Bộ Công an.
 
 ## Em muốn bắt đầu thế nào?
 
@@ -12,6 +12,19 @@
 | Đã cài KA và muốn học trong Codex | Mở lại Codex và gõ `$ka-assistant` |
 
 Sau khi tải bộ cài hoặc bản ZIP, em có thể học ngoại tuyến. Em không cần tài khoản GitHub, ChatGPT hay Codex để tự học và thi thử trên máy.
+
+## Ôn Toán 12 Tập hai
+
+Trong Codex, nhắn `$ka-assistant Em muốn ôn công thức Bayes, hỏi em từng câu.` Hoặc chọn **9** khi KA hiện danh sách. Trong ChatGPT, dùng [gói gia sư](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) hoặc gửi [hướng dẫn Toán](ChatGPT/Toan-12.txt) cùng [kho Toán](ChatGPT/Kho-Toan.txt). [Xem phần chữa](ChatGPT/Chua/Chua-Toan.txt) sau khi tự làm.
+
+Em có thể ôn Bài 11–19 với 27 câu luyện trong chat. Hai trang HTML vẫn dành cho Văn, Anh, Sử, Địa.
+
+<details>
+<summary>Em muốn dùng riêng lệnh $ka-toan trong Codex?</summary>
+
+[Tải skill Toán](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip) rồi giải nén. Chép thư mục `ka-toan` chứa `SKILL.md` vào thư mục `.agents/skills` của dự án Codex và mở lại dự án. Thử `$ka-toan Em muốn học T16 về góc trong không gian.` Nếu đã có lệnh này, em không cần cài thêm. Bản tải riêng cập nhật thủ công.
+
+</details>
 
 ## Mở KA trên máy
 
@@ -58,6 +71,7 @@ KA ưu tiên câu chưa gặp và phần em hay sai. Khi luyện nhiều, em có
 
 Chọn một câu dưới đây để bắt đầu. Nếu dùng Codex, thêm `$ka-assistant` vào đầu câu.
 
+- **Toán** · KA, em hay nhầm độ dịch chuyển với quãng đường. Cho em thử một câu T12.
 - **Văn** · KA, cho em tập viết một đoạn nghị luận. Đợi em gửi đoạn văn rồi góp ý từng luận điểm.
 - **Anh** · KA, em hay nhầm quá khứ đơn và quá khứ tiếp diễn. Hỏi em từng câu một.
 - **Sử** · KA, em có 20 phút. Giúp em sắp xếp các mốc chính của Cách mạng tháng Tám năm 1945.
@@ -100,11 +114,11 @@ Bài làm nằm trong `KA-2027/Bai-kiem-tra` ở thư mục cá nhân. Nếu đ�
 <details>
 <summary>KA dùng sách và mẫu thi nào?</summary>
 
-Kho tự học có **77 bài và phần ôn, 154 thẻ ghi nhớ, 231 câu tự kiểm**. KA dùng 5 cuốn lớp 12 thuộc bộ Kết nối tri thức với cuộc sống, gồm cả *Tiếng Anh 12 – Global Success*. Phần nghe Tiếng Anh đang chờ kiểm chứng.
+Góc tự học của Văn, Anh, Sử, Địa có **77 bài và phần ôn, 154 thẻ ghi nhớ, 231 câu tự kiểm**. Góc tự học dùng 5 cuốn lớp 12 thuộc bộ Kết nối tri thức với cuộc sống, gồm cả *Tiếng Anh 12 – Global Success*. Phần nghe Tiếng Anh đang chờ kiểm chứng.
 
 KA đã đối chiếu mục lục và trang mở đầu từng bài. Khi cần trích dẫn hoặc đọc số liệu, hãy kiểm tra trang sách gốc. [Tra 752 trang sách](Theo-doi-trang.csv) · [Xem nguồn và ngày rà soát](ChatGPT/Cap-nhat.txt).
 
-KA dùng định dạng tốt nghiệp THPT từ năm 2025 và mẫu Bộ Công an năm 2026 để luyện tập. Cấu trúc thi năm 2027 cần đối chiếu với công bố chính thức. KA luyện từng phần thi Bộ Công an của bốn môn trên, chưa có Toán. Thời gian 180 phút dành cho toàn bài thi Bộ Công an.
+KA dùng định dạng tốt nghiệp THPT từ năm 2025 và mẫu Bộ Công an năm 2026 để luyện tập. Cấu trúc thi năm 2027 cần đối chiếu với công bố chính thức. KA luyện từng phần thi Bộ Công an của Văn, Anh, Sử và Địa trong phòng kiểm tra. Toán hiện ôn theo bài trong chat. Thời gian 180 phút dành cho toàn bài thi Bộ Công an.
 
 </details>
 

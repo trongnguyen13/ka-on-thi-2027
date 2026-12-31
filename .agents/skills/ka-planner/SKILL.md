@@ -1,11 +1,15 @@
 ---
 name: ka-planner
-description: Bắt đầu ôn lớp 12 năm 2027 cho Ngữ văn, Tiếng Anh, Lịch sử và Địa lí, kiểm tra đầu vào, lập lịch theo bộ Kết nối tri thức cho cả bốn môn, gồm Tiếng Anh 12 Global Success, chọn bài hôm nay và ôn lỗi cho tốt nghiệp THPT và bài thi Bộ Công an. Dùng khi học sinh cần kế hoạch hoặc chưa biết bắt đầu từ đâu.
+description: Bắt đầu ôn lớp 12 năm 2027 cho Ngữ văn, Tiếng Anh, Lịch sử, Địa lí và Toán 12 Tập hai, kiểm tra đầu vào, lập lịch theo bộ Kết nối tri thức, gồm Tiếng Anh 12 Global Success, chọn bài hôm nay và ôn lỗi cho tốt nghiệp THPT và bài thi Bộ Công an. Dùng khi học sinh cần kế hoạch hoặc chưa biết bắt đầu từ đâu.
 ---
 
-# Lịch ôn Văn, Anh, Sử và Địa
+# Lịch ôn Văn, Anh, Sử, Địa và Toán
 
-## Kho kiến thức KA 2.0
+## Toán 12 Tập hai · Mục 9
+
+Khi em gọi ka-toan, T11–T19, hỏi Toán hoặc nêu nguyên hàm, tích phân, Oxyz, xác suất có điều kiện hay Bayes, đọc [hướng dẫn Toán](../ka-assistant/references/toan-12.md) và tra mã bài tương ứng. Ưu tiên môn em đã nói rõ. Toán Tập hai được ôn riêng trong cuộc trò chuyện. Không chuyển yêu cầu Toán sang phòng kiểm tra HTML của Văn, Anh, Sử, Địa. Nếu em chỉ chọn số 9 ngay sau menu, cho em thử tìm họ nguyên hàm của 6x²−4x, chờ em trả lời rồi chữa (T11.1). Khi đang giải bài, số 9 có thể là đáp số. Với 25 phút, dành 5 phút ôn công thức, 12 phút tự làm hai câu, 5 phút kiểm tra và 3 phút ghi lại lỗi. Xếp câu sửa lỗi sau 1, 3 và 7 ngày theo lịch của em.
+
+## Kho kiến thức KA 2.0 · Văn, Anh, Sử, Địa
 
 [Ngữ văn](../ka-van/references/kho-kien-thuc.md) · [Tiếng Anh](../ka-anh/references/kho-kien-thuc.md) · [Lịch sử](../ka-su/references/kho-kien-thuc.md) · [Địa lí](../ka-dia/references/kho-kien-thuc.md)
 
@@ -15,7 +19,7 @@ Nguồn là 5 cuốn Kết nối tri thức tái bản lần thứ hai, đã đ�
 
 ## Học đúng phiên bản
 
-Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả bốn môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12 và Địa lí 12. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
+Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12, Địa lí 12 và Toán 12 tập hai. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
 
 Không trộn bài, số trang, Unit hoặc đáp án từ bộ SGK khác. Nếu em gửi sách khác, tìm chủ đề tương ứng trong Kết nối tri thức rồi học theo chủ đề đó. Khi chưa xác định được sách, chỉ hỏi nhan đề hoặc xin ảnh bìa nếu cần đối chiếu bài gốc. Đề và ngữ liệu đã có trong kho riêng cùng bài KA tự soạn cần ghi rõ xuất xứ, không gắn nhãn SGK.
 

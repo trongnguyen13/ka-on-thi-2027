@@ -1,0 +1,4 @@
+interface:
+  display_name: "KA · Toán 12 Tập hai"
+  short_description: "Ôn tích phân, hình học Oxyz và xác suất có điều kiện"
+  default_prompt: "$ka-toan Em muốn ôn theo từng câu, đợi em trả lời rồi mới chữa."

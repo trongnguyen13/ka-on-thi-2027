@@ -1,6 +1,8 @@
-**KA 2.0 · Kho kiến thức bốn môn**
+**KA 2.1 · Ôn Toán 12 Tập hai**
 
-Tra 77 bài và phần ôn theo tên, mã hoặc từ khóa không dấu. Mỗi mục có kiến thức nền, mục tiêu, trọng tâm, lỗi thường gặp và câu tự kiểm. Đã đối chiếu mục lục và đầu bài theo năm cuốn Kết nối tri thức tái bản lần thứ hai. Phần nghe Tiếng Anh chờ kiểm chứng. Mở lại hai đoạn đọc Ngữ văn đã thay ở tập một tr. 19 và tập hai tr. 69. Lịch sử thi giữ nguyên. Máy tính cập nhật học liệu qua KA On thi 2027. Gói ChatGPT nhập riêng cần tải lại.
+Gõ `$ka-assistant Cho em ôn Toán Bài 18` hoặc chọn **9** trong menu. Gia sư hỗ trợ Bài 11–19 theo Kết nối tri thức, gồm 27 câu KA tự soạn, luyện từng bước, chữa lỗi và thực hành GeoGebra. Hai trang HTML và phòng thi tính giờ tiếp tục phục vụ Văn, Anh, Sử, Địa.
+
+Máy đang dùng KA nhận học liệu Toán qua trợ lý khi cập nhật. Muốn dùng lệnh riêng `$ka-toan` trong Codex, [tải skill Toán](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip) và giải nén thư mục ka-toan vào .agents/skills của dự án. Bản riêng cập nhật thủ công. Với ChatGPT, nhập lại gói gia sư mới.
 
 **[Tải Cai-KA.exe cho Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)**
 
