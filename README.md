@@ -61,6 +61,8 @@ Em cũng có thể nhắn **KA, cập nhật** nếu ChatGPT được phép mở
 
 ## Hướng dẫn
 
+[Học với ChatGPT](#học-với-chatgpt) · [Làm bài thi thử](#làm-bài-thi-thử) · [Xem điểm](#xem-điểm-và-chọn-bài-ôn-tiếp)
+
 ### Học với ChatGPT
 
 Sao chép cả khung dưới đây, dán vào ChatGPT rồi bấm **Gửi**.
@@ -115,8 +117,25 @@ Em vẫn có thể nhắn tên môn và bài muốn ôn. Ví dụ, “Em đang h
 
 ### Làm bài thi thử
 
-1. Mở **KA On thi 2027 → Làm đề kiểm tra**. Chọn kỳ thi và môn, rồi nhập một biệt danh làm mã học sinh. Dùng lại mã này mỗi lần thi.
-2. Xem thời gian làm bài rồi bấm **Bắt đầu làm bài**. Nếu còn bài dở của cùng môn và kỳ thi, KA sẽ mở lại bài đó.
+**Mở phòng thi từ ChatGPT Desktop**
+
+Nếu chưa cài KA trên máy, em hãy [cài KA trước](#cài-đặt-mới). Sau đó, mở ChatGPT trên Windows hoặc MacBook, dán tin nhắn dưới đây vào cuộc trò chuyện với KA rồi bấm **Gửi**.
+
+```text
+KA, mở phòng thi thử tốt nghiệp THPT môn Toán trên máy em.
+Để em tự bấm bắt đầu khi sẵn sàng.
+```
+
+Em có thể thay **Toán** bằng **Ngữ văn, Tiếng Anh, Lịch sử** hoặc **Địa lí**. Nếu luyện thi Bộ Công an, em có thể nhắn **“KA, mở phần thi thử Tiếng Anh của Bộ Công an cho em.”**
+
+Khi ChatGPT có quyền thao tác trên máy, phòng thi sẽ mở trong **trình duyệt**. Em làm bài và nộp bài tại đó.
+
+**Nếu phòng thi chưa mở**, nhấp đúp vào **KA On thi 2027** trên màn hình nền, chọn **Làm đề kiểm tra**, rồi chọn kỳ thi và môn.
+
+**Bắt đầu và nộp bài**
+
+1. Kiểm tra tên kỳ thi và môn. Nhập một biệt danh làm mã học sinh. Dùng lại mã này mỗi lần thi để xem tiến bộ.
+2. Bấm **Bắt đầu làm bài** khi sẵn sàng. Với đề mới, đồng hồ bắt đầu chạy từ lúc em bấm nút. Nếu có bài dở, chọn **Tiếp tục làm bài** để làm tiếp theo hạn nộp cũ.
 3. Làm bài trực tiếp rồi chọn **Nộp bài**. Với Toán, Anh, Sử, Địa, em xem điểm và lời giải ngay. Với Văn, chọn **Tải bài gửi KA**, gửi tệp cho gia sư chấm rồi nhập phiếu nhận xét.
 
 KA ưu tiên câu chưa gặp và phần em hay sai. Khi luyện nhiều, em có thể gặp lại câu cũ.
