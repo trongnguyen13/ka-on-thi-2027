@@ -61,7 +61,7 @@ Em cũng có thể nhắn **KA, cập nhật** nếu ChatGPT được phép mở
 
 ## Hướng dẫn
 
-[Học với ChatGPT](#học-với-chatgpt) · [Làm bài thi thử](#làm-bài-thi-thử) · [Xem điểm](#xem-điểm-và-chọn-bài-ôn-tiếp)
+[Học với ChatGPT](#học-với-chatgpt) · [Làm bài thi thử](#làm-bài-thi-thử) · [Xem kết quả và theo dõi tiến bộ](#xem-kết-quả-thi-và-theo-dõi-tiến-bộ-trong-chatgpt)
 
 ### Học với ChatGPT
 
@@ -150,13 +150,39 @@ KA ưu tiên câu chưa gặp và phần em hay sai. Khi luyện nhiều, em có
 
 </details>
 
-### Xem điểm và chọn bài ôn tiếp
+### Xem kết quả thi và theo dõi tiến bộ trong ChatGPT
 
-1. Trong phòng thi, nhập mã của em rồi chọn **Xem lịch sử**.
-2. Chọn **Tóm tắt cho ChatGPT**, đọc lại rồi bấm **Sao chép tóm tắt**.
-3. Dán vào cuộc trò chuyện riêng và hỏi **KA, hôm nay em nên học gì?**
+**Bước 1. Hỏi KA về điểm thi.** Mở lại cuộc trò chuyện riêng với KA trong ChatGPT trên máy tính. Dán tin nhắn sau rồi bấm **Gửi**.
 
-Chỉ gửi phần em muốn chia sẻ. Giữ tệp sao lưu bài thi cho riêng em.
+```text
+KA, cho em xem kết quả thi thử Toán tốt nghiệp THPT.
+Lập bảng điểm tối đa 5 lần thi gần nhất, từ cũ đến mới.
+Lần này em tăng hay giảm bao nhiêu điểm so với lần trước?
+Em có 20 phút hôm nay. Em nên ôn phần nào trước?
+```
+
+Em có thể thay **Toán** bằng môn em đã thi. Nếu luyện thi Bộ Công an, hãy nói rõ phần thi, chẳng hạn **“KA, xem giúp em kết quả phần Tiếng Anh của Bộ Công an.”**
+
+**Bước 2. Cho KA xem kết quả.** ChatGPT không tự nhận điểm sau mỗi lần thi. Nếu KA có quyền đọc kết quả trên máy, hãy xác nhận đúng mã học sinh của em khi được hỏi. Nếu đã thấy bảng điểm, chuyển sang bước 3.
+
+Nếu KA chưa thấy điểm, em gửi bản tóm tắt theo cách sau.
+
+1. Mở **KA On thi 2027 → Làm đề kiểm tra**. Nhập đúng mã đã dùng khi thi rồi chọn **Xem lịch sử**.
+2. Bên cạnh **Lịch sử**, chọn đúng kỳ thi và môn, ví dụ **THPT · Toán**.
+3. Bấm **Tóm tắt cho ChatGPT**. Đọc lại, chọn **Sao chép tóm tắt** rồi dán vào cuộc trò chuyện trên và bấm **Gửi**. Giữ tệp sao lưu bài thi cho riêng em.
+
+**Bước 3. Theo dõi tiến bộ.** Sau mỗi lần thi, mở lại cuộc trò chuyện đó và nhắn **“KA, em vừa thi lại. Cập nhật bảng điểm và so sánh với lần trước giúp em.”** Nếu cần, gửi bản tóm tắt mới như bước 2.
+
+Ví dụ, nếu điểm Toán THPT của em là **6,0 → 6,5 → 7,5**, em đã tăng **1,0 điểm** so với lần trước và **1,5 điểm** so với lần đầu trong bảng.
+
+<details>
+<summary>Vì sao em chưa thấy điểm hoặc chưa so sánh được?</summary>
+
+- Dùng lại đúng máy, trình duyệt, cách mở phòng thi và mã học sinh lúc làm bài.
+- Bản tóm tắt chỉ tính bài đã có điểm. Nếu bài Văn còn **Chờ chấm**, hãy nhập phiếu nhận xét sau khi được chấm.
+- Cần ít nhất hai bài có điểm **cùng môn và cùng kỳ thi** để so sánh. Nếu mới thi một lần, em có thể nhắn “KA, giúp em chọn một phần cần ôn cho lần thi sau.”
+
+</details>
 
 <details>
 <summary>Cách giữ lịch sử khi đổi máy hoặc đổi trình duyệt</summary>
