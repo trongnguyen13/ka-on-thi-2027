@@ -1,12 +1,20 @@
 # KA · Ôn Văn, Anh, Sử, Địa và Toán lớp 12 năm 2027
 
-**Trong Codex, em chỉ cần nhớ `$ka-assistant`.** Gõ lệnh này để chọn bài, hoặc nói luôn điều em muốn học. Trong ChatGPT, dán [hướng dẫn KA](ChatGPT/Gia-su-2027.txt) vào chat mới để có cùng danh sách lựa chọn.
-
 ## Học cùng ChatGPT Desktop
 
-Mở **Học cùng ChatGPT Desktop** ở đầu trang ôn hoặc phòng thi rồi bấm **Sao chép lời nhắn**. Dán vào một cuộc trò chuyện riêng hoặc hướng dẫn dự án KA của em. [Lời nhắn khởi động](ChatGPT/Bat-dau-KA.txt) · [Cách dùng KA trên máy](ChatGPT/KA-Desktop.txt).
+1. Trong góc tự học hoặc phòng thi, bấm **Học cùng ChatGPT Desktop → Sao chép lời nhắn**.
+2. Mở ChatGPT, dán vào ô nhắn tin rồi bấm **Gửi**.
+3. Khi KA hỏi, nhắn tên môn em muốn ôn. Ví dụ, “Em muốn ôn Toán. Em có 15 phút để luyện đạo hàm.”
 
-Thử nhắn “Mở KA”, “KA, em muốn học”, “Ôn Văn”, “Thi thử Toán”, “Xem kết quả học tập”, “Hôm nay em nên học gì?” hoặc “KA, cập nhật”. Để xem kết quả, dùng **Xem lịch sử → Tóm tắt cho ChatGPT**. Em kiểm tra rồi tự dán tóm tắt, không gửi tệp sao lưu. Với bản lưu Python và quyền dùng máy, trợ lý có thể đọc điểm theo mã em cung cấp.
+Lần sau, mở lại cuộc trò chuyện này và nhắn **KA, học tiếp**.
+
+Nếu em đang đọc hướng dẫn này trên GitHub, em có thể sao chép cả khung dưới đây.
+
+```text
+Em muốn ôn lớp 12 với KA theo sách Kết nối tri thức.
+Hãy hỏi em muốn ôn môn nào, rồi cho em làm từng câu.
+https://github.com/trongnguyen13/ka-on-thi-2027
+```
 
 ## Toán 12 cả hai tập trong chat
 

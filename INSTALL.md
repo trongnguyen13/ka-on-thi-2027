@@ -1,12 +1,17 @@
-# Cài KA từ liên kết GitHub trên Windows và MacBook
+# Cài KA trên Windows hoặc MacBook
 
-**Gửi cho ChatGPT Desktop hoặc Codex đang làm việc trên máy của em**
+Mở ChatGPT Desktop hoặc Codex trên máy em. Sao chép cả khung dưới đây, dán vào ô nhắn tin rồi bấm **Gửi**.
 
-> Cài KA từ https://github.com/trongnguyen13/ka-on-thi-2027 giúp em, kiểm tra lối tắt và các skill sau khi cài rồi làm gia sư KA ngay trong cuộc trò chuyện này.
+```text
+Cài KA trên máy này giúp em để em thi thử.
+https://github.com/trongnguyen13/ka-on-thi-2027
+```
 
-Nếu đang nói về việc cài KA, chỉ cần dán [liên kết kho](https://github.com/trongnguyen13/ka-on-thi-2027). Nếu chỉ gửi link trong cuộc trò chuyện mới, trợ lý có thể hỏi em muốn cài hay tìm hiểu. Em không cần tự tải ZIP hoặc gõ lệnh. Khi ứng dụng hỏi quyền, xem kỹ nguồn và chỉ đồng ý nếu em muốn cài.
+Nếu ứng dụng hỏi quyền, đọc kỹ rồi chỉ đồng ý khi em muốn cài. Khi cài xong, mở **KA On thi 2027** trên màn hình nền để học hoặc thi thử. Những lần sau, mở lại biểu tượng này để kiểm tra bản mới.
 
-Mở **KA On thi 2027** trên màn hình nền mỗi lần học. Chọn **Ôn theo bài** hoặc **Làm đề kiểm tra**. Mỗi lần mở biểu tượng, KA tìm bản ổn định mới và cập nhật học liệu, phòng thi cùng 7 skill Codex. Khi mất mạng, em vẫn học được bằng bản đã cài. Mở trực tiếp HTML hoặc Codex không chạy cập nhật.
+Nếu em muốn học ngay trong chat, [bắt đầu tại đây](README.md).
+
+---
 
 ## Hướng dẫn cho trợ lý cài đặt
 

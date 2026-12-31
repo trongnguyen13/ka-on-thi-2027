@@ -19,23 +19,27 @@
 #desktopKA{margin:0 0 16px;border:1px solid #bed6d1;background:#fff;border-radius:14px;padding:12px 16px;color:#194740;font-size:15px;line-height:1.55}
 #desktopKA summary{font-weight:650;cursor:pointer}#desktopKA a{color:#085c54;text-decoration:underline}
 #desktopKA button,#kaCopyScore{background:#124841;color:#fff;border:none;cursor:pointer;padding:10px 14px;border-radius:10px;font-weight:600}
+#desktopKA #kaIntro{white-space:pre-wrap}#kaConnectStatus:not(:empty){display:block;margin-top:8px;color:#085c54}#desktopKA p{margin:12px 0}
 #desktopKA #kaIntro,#kaText{overflow-wrap:anywhere;display:block;width:100%;box-sizing:border-box;font:inherit;font-size:14px;border:1px solid #b4cfc8;border-radius:9px;padding:10px;margin:10px 0;background:#f6faf9;color:#123c37;resize:vertical}
 #desktopKA[hidden]{display:none}@media print{#desktopKA,#kaShare{display:none}}
 </style></head>
 <body><header><div><strong><i class="logo">KA</i> Góc tự học 12</strong><span>Ôn thi 2027　/　THPT &amp; Bộ Công an</span></div></header>
 <main>
-<details id="fresh"><summary><strong>KA v2.5.0</strong> · Kết nối tri thức với cuộc sống · <span id="ageKA">SGK 2026–2027 · Rà soát chương trình 31/12/2026</span></summary>
+<details id="fresh"><summary><strong>KA v2.5.1</strong> · Kết nối tri thức với cuộc sống · <span id="ageKA">SGK 2026–2027 · Rà soát chương trình 31/12/2026</span></summary>
 <p>KA dùng cùng bộ SGK cho Ngữ văn 12 (hai tập), Tiếng Anh 12 – Global Success, Lịch sử 12 và Địa lí 12. Kho gồm 77 bài và phần ôn. Đối chiếu mục lục và trang mở đầu theo bản NXB. Bản ghi âm Tiếng Anh đang chờ kiểm chứng. Đề luyện theo định dạng THPT từ 2025 và mẫu Bộ Công an 2026. Đối chiếu thông báo năm thi trước khi dùng thời lượng và thang điểm.</p>
 <p><a href="https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-3588-qd-bgddt-ve-bo-sach-giao-khoa-giao-duc-pho-thong-su-dung-thong-nhat-toan-quoc-119251227145448874.htm" target="_blank" rel="noopener noreferrer">Bộ sách áp dụng</a> · <a href="https://xaydungchinhsach.chinhphu.vn/thong-bao-ve-su-dung-sach-giao-khoa-trong-nam-hoc-20262027-119260501091719617.htm" target="_blank" rel="noopener noreferrer">Thông báo về SGK</a> · <a href="https://congbao.chinhphu.vn/tai-ve-van-ban-so-17-2025-tt-bgddt-46255-59050?format=pdf" target="_blank" rel="noopener noreferrer">Chương trình điều chỉnh</a> · <a href="https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest" target="_blank" rel="noopener noreferrer">Tải bản KA mới</a></p>
 <button type="button" id="checkKA">Kiểm tra phiên bản KA</button> <span id="statusKA" role="status"></span>
 <p>Mở <b>KA On thi 2027</b> trên Windows hoặc MacBook để nhận cập nhật. Với skill nhập riêng vào ChatGPT, hãy nhập lại gói mới. Khi chưa kiểm chứng được số liệu hoặc quy định mới, em vẫn có thể luyện kĩ năng.</p></details>
 <details id="desktopKA">
 <summary>Học cùng ChatGPT Desktop</summary>
-<p>Dán lời nhắn dưới đây vào ChatGPT Desktop. Nếu thấy hai thẻ Chat và Work, chọn Work để thao tác trên máy. Muốn dùng lại trong chat mới, lưu lời nhắn vào hướng dẫn của một dự án KA riêng.</p>
-<div id="kaIntro" tabindex="0" role="textbox" aria-readonly="true" aria-label="Lời nhắn cho ChatGPT">Hãy làm gia sư KA 12 cho em. Khi em gọi KA, hãy dùng thư mục KA đã cài trên máy. Trên Windows tìm %LOCALAPPDATA%\KA-On-Thi-2027\KA, trên macOS tìm ~/Library/Application Support/KA-On-Thi-2027/current/KA. Đọc ChatGPT/KA-Desktop.txt và ChatGPT/Gia-su-2027.txt trong đó. Chỉ xem kết quả khi em yêu cầu và xác định đúng mã của em. Nếu không có quyền đọc máy, hãy dùng tệp em gửi. KA, em muốn học.</div>
+<p>Bấm <b>Sao chép lời nhắn</b>. Mở ChatGPT, dán vào ô nhắn tin rồi bấm <b>Gửi</b>.</p>
+<div id="kaIntro" tabindex="0" role="textbox" aria-readonly="true" aria-label="Lời nhắn cho ChatGPT">Em muốn ôn lớp 12 với KA theo sách Kết nối tri thức.
+Hãy hỏi em muốn ôn môn nào, rồi cho em làm từng câu.
+https://github.com/trongnguyen13/ka-on-thi-2027</div>
 <button type="button" id="kaConnect">Sao chép lời nhắn</button> <span id="kaConnectStatus" role="status"></span>
-<p>Thử nhắn “KA, ôn Văn”, “KA, thi thử Toán” hoặc “KA, hôm nay em nên học gì?”. Nếu không có quyền thao tác trên máy, em có thể gửi tệp <b>ChatGPT/Gia-su-2027.txt</b> và học liệu môn cần ôn.</p>
-<a href="Kiem-tra.html#LOG">Xem lịch sử và tạo tóm tắt điểm cho ChatGPT →</a>
+<p>Khi KA hỏi, em chỉ cần nhắn tên môn, chẳng hạn <b>Toán</b>. Em cũng có thể nhắn “Em có 15 phút để luyện đạo hàm.”</p>
+<p>Lần sau, mở lại cuộc trò chuyện này và nhắn <b>KA, học tiếp</b>.</p>
+<a href="Kiem-tra.html#LOG">Tóm tắt điểm cho ChatGPT →</a>
 </details>
 <script>
 async function kaCopy(source,status){

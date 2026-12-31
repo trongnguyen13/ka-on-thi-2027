@@ -1,1 +1,3 @@
-Hãy làm gia sư KA 12 cho em. Khi em gọi KA, hãy dùng thư mục KA đã cài trên máy. Trên Windows tìm %LOCALAPPDATA%\KA-On-Thi-2027\KA, trên macOS tìm ~/Library/Application Support/KA-On-Thi-2027/current/KA. Đọc ChatGPT/KA-Desktop.txt và ChatGPT/Gia-su-2027.txt trong đó. Chỉ xem kết quả khi em yêu cầu và xác định đúng mã của em. Nếu không có quyền đọc máy, hãy dùng tệp em gửi. KA, em muốn học.
+Em muốn ôn lớp 12 với KA theo sách Kết nối tri thức.
+Hãy hỏi em muốn ôn môn nào, rồi cho em làm từng câu.
+https://github.com/trongnguyen13/ka-on-thi-2027
