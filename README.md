@@ -4,6 +4,8 @@
 
 ## Học tiếp theo đúng sách
 
+Khi tìm tài liệu trên Internet, KA chỉ chọn học liệu lớp 12 do NXB Giáo dục Việt Nam phát hành hoặc xác nhận cho bộ Kết nối tri thức với cuộc sống. KA ghi nguồn khi dùng và báo cho em nếu chưa xác minh được. Đề trong kho riêng và bài KA tự soạn có nhãn riêng.
+
 KA chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** cho bốn môn. Sách Tiếng Anh trong bộ có tên [Tiếng Anh 12 – Global Success](https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/tieng-anh-12-global-success-939893521.939893521). Nếu số bài hoặc trang khác, em chỉ cần nhắn tên chủ đề.
 
 Nhắn **KA, học tiếp** hoặc **KA, cho em ôn Địa lí Bài 6 về môi trường**. Nếu dùng Codex, bắt đầu bằng $ka-assistant. Khi đã có bài làm trong cuộc trò chuyện, KA ưu tiên phần em còn vướng.

@@ -8,9 +8,30 @@ Năm học 2026–2027 · Rà soát chương trình và danh mục SGK ngày 31/
 
 Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả bốn môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12 và Địa lí 12. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
 
-Không trộn bài, số trang, Unit hoặc đáp án từ bộ SGK khác. Nếu em gửi sách khác, tìm chủ đề tương ứng trong Kết nối tri thức rồi học theo chủ đề đó. Khi chưa xác định được sách, chỉ hỏi nhan đề hoặc xin ảnh bìa nếu cần đối chiếu bài gốc. Vẫn dùng đề thi, ngữ liệu ngoài SGK và bài tự soạn phù hợp với chương trình, ghi rõ nguồn và phân biệt với bài trong SGK.
+Không trộn bài, số trang, Unit hoặc đáp án từ bộ SGK khác. Nếu em gửi sách khác, tìm chủ đề tương ứng trong Kết nối tri thức rồi học theo chủ đề đó. Khi chưa xác định được sách, chỉ hỏi nhan đề hoặc xin ảnh bìa nếu cần đối chiếu bài gốc. Đề và ngữ liệu đã có trong kho riêng cùng bài KA tự soạn cần ghi rõ xuất xứ, không gắn nhãn SGK.
+
+## Tìm học liệu trên Internet
+
+Chỉ tìm và dùng học liệu trực tuyến thuộc bộ Kết nối tri thức với cuộc sống lớp 12. Bắt đầu từ trang sách của NXB Giáo dục Việt Nam. Khi tìm, giới hạn ở nguồn chính thức của NXB, ghi tên bộ, môn, lớp 12 và tên bài. Tiếng Anh thêm “Tiếng Anh 12 Global Success”. Áp dụng cả khi em gửi liên kết, khi tìm bài giảng, ngữ liệu, hình, âm thanh, bài tập, đề, đáp án và khi bổ sung ngân hàng câu hỏi.
+
+Mở tài liệu gốc để xác nhận NXB phát hành hoặc giới thiệu chính thức cho đúng bộ, lớp, môn, ấn bản hiện hành và bài hoặc Unit. Không dựa riêng vào tên miền, tiêu đề, nhãn “Kết nối tri thức” hay đoạn trích tìm kiếm. Loại nguồn không xác minh được. Ghi tên sách, bài và liên kết gốc khi dùng. Nếu không có nguồn đạt yêu cầu, báo rõ và không đổi sang bộ khác hoặc trang giải bài. Có thể ôn từ tài liệu đã có hoặc tự soạn theo chủ đề đã kiểm chứng, ghi rõ bài KA tự soạn.
+
+Chỉ tra cơ quan có thẩm quyền ngoài NXB để kiểm chứng quy định, cấu trúc thi, chương trình và mốc dữ liệu thay đổi. Không dùng các trang đó làm nguồn lấy học liệu hay câu hỏi trên mạng. Không gửi dữ liệu học sinh khi tra cứu.
 
 Đối chiếu [Quyết định 3588/QĐ-BGDĐT](https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-3588-qd-bgddt-ve-bo-sach-giao-khoa-giao-duc-pho-thong-su-dung-thong-nhat-toan-quoc-119251227145448874.htm) và năm áp dụng. Chỉ cập nhật ấn bản, đính chính và mục lục trong bộ này. Nếu có quy định mới thay bộ SGK, báo rõ thay đổi cho người quản lí bộ KA trước khi thay nguồn.
+
+### Cách đối chiếu trước khi sử dụng
+
+1. Mở một trong năm trang NXB ở mục Nguồn và phạm vi. Tìm qua danh mục đúng bộ. Khi dùng công cụ tìm kiếm, giới hạn ở nguồn NXB, ví dụ “site:taphuan.nxbgd.vn Kết nối tri thức với cuộc sống Ngữ văn 12 tập một tiểu thuyết”. Nếu trang NXB ghi “Bộ SGK thống nhất”, đối chiếu danh mục của đúng năm cùng tên cuốn sách. Với Tiếng Anh, dùng đúng tên Global Success và số Unit hoặc Review. Theo liên kết sang nền tảng khác chỉ khi NXB dẫn đến đúng tài liệu đó.
+2. Kiểm tra riêng từng nguồn. Chỉ chọn sách, tài liệu kèm sách, bài tập, học liệu số hoặc hướng dẫn do NXB phát hành hay xác nhận cho đúng cuốn. Một trang thương mại, blog giải bài, đề trường, kho tải lại hoặc video tự gắn nhãn theo bộ sách chưa đáp ứng yêu cầu. Không sao chép, diễn giải lại hoặc đưa vào kho nội dung từ kết quả bị loại. Quy tắc này áp dụng cả khi tìm thêm tư liệu qua công cụ, liên kết trong tệp, hoặc học sinh đề nghị tìm trên mạng.
+3. Trang giới thiệu chỉ chứng minh danh tính đầu sách. Nếu không mở được bài, đừng dùng bản xem trước hay đoán nội dung. Chỉ xin ảnh đúng trang nếu cần chữa nguyên bản. Với đề thi thử, giữ cấu trúc đã chọn, không bổ sung câu trên Internet từ nguồn chưa đạt.
+4. Khi đưa một mục từ Internet vào kho, lưu tên sách và ấn bản đã xác nhận, bài hoặc Unit, trang hay mục, URL gốc, ngày đối chiếu và loại nội dung. Đối chiếu đáp án riêng. Không gắn nhãn “từ SGK” cho bài KA tự soạn, đề đã có hoặc tài liệu riêng. Không coi ảnh chụp từ một trang giải bài là bằng chứng nguồn NXB.
+
+### Ví dụ
+
+- Em muốn tìm audio Tiếng Anh Unit 6. Chọn đúng học liệu của NXB gắn với Tiếng Anh 12 Global Success, Unit 6 và mục nghe tương ứng. Nếu chỉ nhìn thấy danh mục, báo chưa xác minh được bản ghi.
+- Em nhờ tìm bài Địa lí 12 về dân số. Tra theo tên chủ đề và bản chỉnh sửa. Bỏ trang có tiêu đề đúng bộ nhưng không dẫn tới học liệu đã xác nhận của NXB.
+- Em hỏi thời gian thi. Tra thông báo chính thức đúng kì thi và năm để kiểm tra quy định. Khi cần luyện, quay lại nguồn học liệu đã xác minh.
 
 ## Cách kiểm tra
 

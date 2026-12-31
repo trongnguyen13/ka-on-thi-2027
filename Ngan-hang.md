@@ -24,6 +24,10 @@ Cột số lượng chỉ đếm câu lấy trực tiếp hoặc biên tập t�
 
 Đã kiểm tra cấu trúc, phạm vi lựa chọn và khóa bằng chương trình. Sử dùng khóa kèm theo đề. Địa đối chiếu bảng với lời giải. Một số lời khuyên là phương pháp theo chủ đề. Môn Anh có khóa luyện do KA biên soạn. Chưa có giáo viên duyệt độc lập từng câu. Khi có tranh luận, đối chiếu đề nguồn và phiếu chấm trước khi kết luận. Ngân hàng tích hợp dùng để học tập. Tệp Word và PDF gốc không nằm trong bản tải. Bảng tra mô tả nguồn trên máy biên soạn.
 
+## Bổ sung từ Internet
+
+Khi tìm tài liệu trên Internet, KA chỉ chọn học liệu lớp 12 do NXB Giáo dục Việt Nam phát hành hoặc xác nhận cho bộ Kết nối tri thức với cuộc sống. KA ghi nguồn khi dùng và báo cho em nếu chưa xác minh được. Đề trong kho riêng và bài KA tự soạn có nhãn riêng. Khi nhập thêm câu hỏi hay lời giải, áp dụng [quy trình kiểm tra nguồn](ChatGPT/Cap-nhat.txt). Bản ghi thiếu nguồn cần để ngoài nhóm câu ra đề cho đến khi xác minh. Các mã Web bên dưới ghi lại đối chiếu dữ kiện và cách KA từng soạn bài. Đây là ghi chú lịch sử, không dùng các trang đó để lấy thêm học liệu.
+
 ## Đối chiếu chương trình và nguồn công khai
 
 - [Bộ GD&ĐT công bố định dạng tham khảo từ 2025](https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html) và [Học viện Cảnh sát nhân dân giới thiệu các phần thi năm 2026](https://hvcsnd.bocongan.gov.vn/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cong-an-nhan-dan-nam-2026-13996) là căn cứ giữ cấu trúc luyện. Thời gian 180 phút áp dụng cho toàn bài Bộ Công an. Các đề KA chỉ luyện từng phần của bốn môn.

@@ -48,8 +48,10 @@ public class Tests {
             var tutors=payload.Keys.Where(p=>p.EndsWith("/SKILL.md")).ToArray();
             Check(tutors.Length==7 && tutors.Concat(new[]{"ChatGPT/Gia-su-2027.txt","ChatGPT/Cap-nhat.txt"}).All(p=>{
                 var text=Encoding.UTF8.GetString(payload[p]);
-                return text.Contains("Chỉ dùng SGK lớp 12 thuộc bộ **"+series+"**") && text.Contains("Tiếng Anh 12 – Global Success");
-            }),"one textbook series across all KA tutors");
+                return text.Contains("Chỉ tìm và dùng học liệu trực tuyến thuộc bộ "+series+" lớp 12.") &&
+                    text.Contains("Loại nguồn không xác minh được.") && text.Contains("Ghi tên sách, bài và liên kết gốc khi dùng.") &&
+                    text.Contains("Chỉ dùng SGK lớp 12 thuộc bộ **"+series+"**") && text.Contains("Tiếng Anh 12 – Global Success");
+            }),"textbook series and online source rules across all KA tutors");
             foreach(var page in new[]{"Hoc-va-tu-kiem.html","Kiem-tra.html"}) {
                 var html=Encoding.UTF8.GetString(payload[page]);
                 Check(html.Contains(series) && html.Contains("Tiếng Anh 12 – Global Success"),"textbook series in "+page);
@@ -86,6 +88,12 @@ public class Tests {
             Check(app.Tag=="v0.9.0"&&File.ReadAllText(skill).EndsWith("old")&&File.ReadAllText(docs)=="previous docs","rollback after partial write");
             if(args.Contains("live")) {
                 var latest=Release.Latest();
+                Console.WriteLine("GitHub latest: "+latest.Tag+" / local: "+tag);
+                if(latest.Tag!=tag) {
+                    Console.Error.WriteLine("GitHub is serving another release. Retry after the latest release is available.");
+                    Environment.ExitCode=1;
+                    return;
+                }
                 var real=latest.Fetch();
                 Check(real.SequenceEqual(initial),"download and verify GitHub latest");
                 app.Install(latest.Tag,real);

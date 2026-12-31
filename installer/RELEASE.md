@@ -1,4 +1,4 @@
-**SGK Kết nối tri thức với cuộc sống** · KA dùng cùng bộ SGK cho Ngữ văn, Tiếng Anh, Lịch sử và Địa lí 12. Tiếng Anh 12 giữ tên Global Success. Khi em gửi bài từ bộ khác, KA đối chiếu theo chủ đề để tránh nhầm bài hoặc trang.
+**Tìm tài liệu theo bộ Kết nối tri thức với cuộc sống** · Khi tìm tài liệu trên Internet, KA chỉ chọn học liệu lớp 12 do NXB Giáo dục Việt Nam phát hành hoặc xác nhận cho bộ Kết nối tri thức với cuộc sống. KA ghi nguồn khi dùng và báo cho em nếu chưa xác minh được. Đề trong kho riêng và bài KA tự soạn có nhãn riêng. Quy định và định dạng thi được kiểm tra riêng qua thông báo chính thức.
 
 **[Tải Cai-KA.exe cho Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe)**
 
