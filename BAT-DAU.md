@@ -2,9 +2,9 @@
 
 **Trong Codex, em chỉ cần nhớ `$ka-assistant`.** Gõ lệnh này để chọn bài, hoặc nói luôn điều em muốn học. Trong ChatGPT, dán [hướng dẫn KA](ChatGPT/Gia-su-2027.txt) vào chat mới để có cùng danh sách lựa chọn.
 
-## Toán 12 Tập hai trong chat
+## Toán 12 cả hai tập trong chat
 
-Chọn **9** sau khi mở menu hoặc gửi `$ka-assistant Em muốn ôn T19, đợi em trả lời rồi chữa.` [Hướng dẫn Toán](ChatGPT/Toan-12.txt) · [9 bài và 27 câu luyện](ChatGPT/Kho-Toan.txt) · [Chữa sau khi làm](ChatGPT/Chua/Chua-Toan.txt). Toán chưa có trong hai tệp HTML.
+Chọn **9** sau khi mở menu hoặc gửi `$ka-assistant Em muốn ôn T09 về tứ phân vị, đợi em trả lời rồi chữa.` [Hướng dẫn Toán](ChatGPT/Toan-12.txt) · [19 bài và 57 câu luyện](ChatGPT/Kho-Toan.txt) · [Chữa sau khi làm](ChatGPT/Chua/Chua-Toan.txt). Toán chưa có trong hai tệp HTML.
 
 ## Kho kiến thức KA 2.0 · Văn, Anh, Sử, Địa
 
@@ -32,7 +32,7 @@ Mở **KA On thi 2027** trên Windows để nhận bản phát hành mới. Tron
 6. Lập lịch ôn tập
 7. Lịch sử THPT hoặc Bộ Công an
 8. Địa lí THPT hoặc CA4
-9. Toán 12 Tập hai · Nguyên hàm, tích phân, Oxyz, xác suất
+9. Toán 12 · Cả hai tập, Bài 1–19
 
 Khi thấy danh sách, em có thể nhắn “3, em có 15 phút, ôn Unit 6”. Trong lúc học, nhắn “Gợi ý”, “Nộp bài”, “Chốt buổi” hoặc “Menu” khi cần.
 

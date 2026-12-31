@@ -56,8 +56,8 @@ public class Tests {
                     using(var stream=archive.GetEntry("ka-toan/references/"+part+".md").Open())
                         Check(Package.Read(stream,1000000).SequenceEqual(payload[mathRoot+key]),"standalone math sync "+part);
                     var body=Encoding.UTF8.GetString(payload[mathRoot+key]);
-                    Check(Enumerable.Range(11,9).All(n=>Enumerable.Range(1,3).All(i=>
-                        body.Split(new[]{"**T"+n+"."+i+"**"},StringSplitOptions.None).Length==2)),"27 math items "+part);
+                    Check(Enumerable.Range(1,19).All(n=>Enumerable.Range(1,3).All(i=>
+                        body.Split(new[]{"**T"+n.ToString("D2",System.Globalization.CultureInfo.InvariantCulture)+"."+i+"**"},StringSplitOptions.None).Length==2)),"57 math items "+part);
                 }
             }
             var topics=new[]{"van","anh","su","dia"};

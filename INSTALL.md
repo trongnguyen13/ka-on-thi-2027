@@ -19,7 +19,7 @@ Sau khi cài, mở lại Codex, gõ `$ka-assistant`. Nếu máy đã có thư m�
 
 Trên macOS, tải [KA-2027.zip](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip), giải nén cả thư mục ẩn `.agents` và mở thư mục chứa README.md trong Codex. Bản ZIP cập nhật thủ công.
 
-## Toán Tập hai
+## Toán 12
 
 Trên Windows và trong KA-2027.zip, học Toán qua mục 9 của `$ka-assistant`. Bản gộp ChatGPT cũng có mục này. Nếu cần lệnh Codex độc lập `$ka-toan`, dùng [gói Toán](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip) và giải nén thư mục ka-toan vào .agents/skills của dự án nếu chưa có. Khi mở kho Git đầy đủ trong Codex, cả 8 skill đã nằm trong dự án. Tránh cài trùng.
 

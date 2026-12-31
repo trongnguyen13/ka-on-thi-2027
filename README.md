@@ -1,6 +1,6 @@
 # KA · Ôn thi lớp 12 năm 2027
 
-Ôn **Ngữ văn, Tiếng Anh, Lịch sử, Địa lí và Toán 12 Tập hai** theo bộ *Kết nối tri thức với cuộc sống*. Em có thể ôn từng bài, hỏi gia sư, thi thử tốt nghiệp THPT hoặc luyện từng phần thi đánh giá của Bộ Công an.
+Ôn **Ngữ văn, Tiếng Anh, Lịch sử, Địa lí và Toán 12** theo bộ *Kết nối tri thức với cuộc sống*. Em có thể ôn từng bài, hỏi gia sư, thi thử tốt nghiệp THPT hoặc luyện từng phần thi đánh giá của Bộ Công an.
 
 ## Em muốn bắt đầu thế nào?
 
@@ -13,11 +13,16 @@
 
 Sau khi tải bộ cài hoặc bản ZIP, em có thể học ngoại tuyến. Em không cần tài khoản GitHub, ChatGPT hay Codex để tự học và thi thử trên máy.
 
-## Ôn Toán 12 Tập hai
+## Ôn Toán 12 cả hai tập
 
 Trong Codex, nhắn `$ka-assistant Em muốn ôn công thức Bayes, hỏi em từng câu.` Hoặc chọn **9** khi KA hiện danh sách. Trong ChatGPT, dùng [gói gia sư](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) hoặc gửi [hướng dẫn Toán](ChatGPT/Toan-12.txt) cùng [kho Toán](ChatGPT/Kho-Toan.txt). [Xem phần chữa](ChatGPT/Chua/Chua-Toan.txt) sau khi tự làm.
 
-Em có thể ôn Bài 11–19 với 27 câu luyện trong chat. Hai trang HTML vẫn dành cho Văn, Anh, Sử, Địa.
+Kho Toán có **19 bài và 57 câu luyện** trong chat.
+
+- **Tập một (T01–T10)** · Đạo hàm và đồ thị, vectơ trong không gian, thống kê số liệu ghép nhóm. Thử nhắn “KA, cho em ôn T03. Vì sao mẫu bằng 0 chưa chắc có tiệm cận đứng?” [Đọc Tập một tại NXB](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-mot.4701677790).
+- **Tập hai (T11–T19)** · Nguyên hàm và tích phân, phương pháp tọa độ trong không gian, xác suất có điều kiện. Thử nhắn “KA, cho em luyện T19 bằng sơ đồ cây.” [Đọc Tập hai tại NXB](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-hai.4701686488).
+
+Hai trang HTML vẫn dành cho Văn, Anh, Sử, Địa.
 
 <details>
 <summary>Em muốn dùng riêng lệnh $ka-toan trong Codex?</summary>

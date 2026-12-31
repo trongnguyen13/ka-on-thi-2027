@@ -1,8 +1,8 @@
-**KA 2.1.1 · Thống nhất tên hiển thị môn Toán**
+**KA 2.2 · Ôn Toán 12 cả hai tập**
 
-Tên hiển thị trong Codex là **KA · Toán 12**. Lệnh `$ka-toan` vẫn giữ nguyên. Phần mô tả ghi phạm vi Tập hai, Bài 11–19. Nếu đã cài skill riêng và muốn cập nhật tên, tải lại gói Toán.
+Chọn **9** hoặc gõ `$ka-assistant Em muốn ôn Toán Bài 3, cho em thử từng câu.` Mã T01–T10 mở 10 bài Tập một. Học sinh đang ôn Tập hai dùng lại mã T11–T19. Tên skill vẫn là **KA · Toán 12**.
 
-Gõ `$ka-assistant Cho em ôn Toán Bài 18` hoặc chọn **9** trong menu. Gia sư hỗ trợ Bài 11–19 theo Kết nối tri thức, gồm 27 câu KA tự soạn, luyện từng bước, chữa lỗi và thực hành GeoGebra. Hai trang HTML và phòng thi tính giờ tiếp tục phục vụ Văn, Anh, Sử, Địa.
+Kho Toán có 57 câu do KA soạn, gồm 30 câu mới về ứng dụng đạo hàm, vectơ, tọa độ và thống kê. Có phần tự luyện, hướng dẫn chữa theo mã và thực hành GeoGebra. Toán học trong chat. Góc tự học HTML và phòng kiểm tra tính giờ vẫn phục vụ Văn, Anh, Sử, Địa.
 
 Máy đang dùng KA nhận học liệu Toán qua trợ lý khi cập nhật. Muốn dùng lệnh riêng `$ka-toan` trong Codex, [tải skill Toán](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip) và giải nén thư mục ka-toan vào .agents/skills của dự án. Bản riêng cập nhật thủ công. Với ChatGPT, nhập lại gói gia sư mới.
 
