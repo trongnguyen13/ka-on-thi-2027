@@ -1,5 +1,29 @@
 # Ngân hàng đề lớp 12 · Bản mở rộng
 
+## Rà soát năm môn · KA 3.0.0
+
+**Khi em thấy “Chờ duyệt”**, em vẫn xem được câu hỏi và phần đã trả lời. Hãy chọn đề mới để lấy điểm. KA tạm ngừng chấm cả lượt cũ nếu nhận diện được câu chờ duyệt. Điểm đã lưu của lượt đó không dùng để so sánh tiến bộ. Đề gốc Toán vẫn có quy tắc riêng ở phần dưới.
+
+| Môn | Đã kiểm tra | Quyết định cho phòng thi |
+|---|---|---|
+| Toán | 101 bài trong skill. Kiểm tra công thức, đáp án và các mẫu sinh 3.348 câu hoặc biến thể. Đối chiếu 256 bộ đề gốc với hồ sơ kiểm chứng đã có. | Giữ 5.153 lượt chấm tự động, 21 lượt tự luận đối chiếu và 453 lượt chờ duyệt. Có 38 đề THPT chấm đủ 10 điểm. |
+| Ngữ văn | Đối chiếu yêu cầu, ngữ liệu và gợi ý chấm của 46 đề, mỗi đề 7 nhiệm vụ. | Dùng 21 đề trong nhóm này. Tạm tách 25 đề vì có câu thiếu dữ kiện, khác yêu cầu chấm hoặc cần xác minh. Các bài và tình huống KA tự soạn là nhóm riêng. |
+| Tiếng Anh | 959 vị trí câu hỏi, gồm câu theo mẫu và câu trong bài đọc. | Giữ 848, tạm tách 111, có trường hợp phải bỏ cả cụm. Ngoài phòng thi, bài AN09 chỉ tính câu tự kiểm 2 và 3. Phần nghe chờ tệp chính thức. |
+| Lịch sử | Giải đối chiếu 1.712 mục cố định, mỗi cụm đúng sai là một mục. Kiểm tra 46 mốc niên biểu. | Giữ 1.517 mục cố định, tạm tách 195. Hai nhóm S034 và S042 có nhiều lựa chọn lệch đáp án nguồn. |
+| Địa lí | 712 mục cố định, 384 phép tính theo mẫu, 180 nhận định trên 30 bảng và 66 câu sinh theo mẫu. | Tạm tách 142 mục cố định. Trong 570 mục còn lại, bộ lọc phạm vi SGK loại tiếp 152, còn 418 mục trước khi ghép đề. |
+
+Các số trên có đơn vị khác nhau. Một cụm đúng sai có bốn ý. Một đề Văn bị tách không có nghĩa cả bảy câu đều sai. Số lượt câu khác số câu duy nhất. Không cộng bài tự kiểm, câu theo mẫu và đề gốc để ước tính số câu không trùng.
+
+### Cách kiểm tra và giới hạn
+
+- Đối chiếu học liệu ChatGPT, Codex và trang tự kiểm với dữ liệu 77 bài của Văn, Anh, Sử và Địa. Toán có 19 bài riêng. Kiểm tra lại các mốc và nội dung thay thế theo nguồn [Kết nối tri thức của NXB](ChatGPT/Cap-nhat.txt), bao gồm [đính chính Sử](https://drive.google.com/file/d/1CO_BwuPcwD3QS2fik5zG6sIpIXzizdu6/view?usp=sharing). Ngày rà soát SGK được ghi riêng trong kho.
+- Các nhóm dùng cách giải độc lập, đối chiếu văn bản, kiểm tra mẫu sinh và thử chấm trên trình duyệt. Mức kiểm tra khác nhau giữa các nhóm. Câu hỏi mở chấp nhận cách hiểu có lập luận và bằng chứng. Một số gợi ý là phương pháp chung theo chủ đề.
+- Với 5.627 lượt Toán gốc, dùng lại hồ sơ giải của hai đợt 222 và 5.405 lượt. Đợt này kiểm tra lại mã, nội dung, ảnh công thức, đáp án và phần giải thích đang dùng so với bản đã đối chiếu. Chưa giải lại từ đầu toàn bộ trong đợt này.
+- Phạm vi là học liệu tích hợp. Chưa kiểm chứng lại từng dòng của mọi tài liệu riêng, từng bản trích và mọi tổ hợp ngẫu nhiên. Đây là kết quả rà soát có trợ giúp của AI. Câu đang chờ chỉ được dùng lại để chấm sau khi giáo viên xác nhận bản sửa.
+- Định dạng luyện dựa trên [THPT từ 2025](https://vqa.moet.gov.vn/vi/news/thong-bao/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-74.html) và [mẫu Bộ Công an 2026](https://hvcsnd.bocongan.gov.vn/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cong-an-nhan-dan-nam-2026-13996). Cần đối chiếu lại khi có mẫu chính thức năm 2027.
+
+## Dữ liệu và các lần thử trước
+
 **Phạm vi năm học 2026–2027.** Số lượng phía dưới mô tả dữ liệu nguồn và các lần thử trước. Phòng kiểm tra lọc tiếp các câu Địa lí theo mã, từ khóa về chủ đề đã bỏ và thông tin dễ thay đổi, sau đó dùng cả bốn câu tự soạn cho hai bài thực hành. Bộ lọc không thay thế việc thẩm định từng câu. Lịch sử giữ đề gốc. Không suy ra mọi câu trong kho đều có thể được chọn hay cam kết số lượt không lặp.
 
 

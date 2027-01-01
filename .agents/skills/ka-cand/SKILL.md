@@ -15,7 +15,7 @@ Nguồn là 5 cuốn Kết nối tri thức tái bản lần thứ hai, đã đ�
 
 ## Học đúng phiên bản
 
-Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả bốn môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12 và Địa lí 12. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
+Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả năm môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12, Địa lí 12 và Toán 12 tập một và tập hai. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
 
 Không trộn bài, số trang, Unit hoặc đáp án từ bộ SGK khác. Nếu em gửi sách khác, tìm chủ đề tương ứng trong Kết nối tri thức rồi học theo chủ đề đó. Khi chưa xác định được sách, chỉ hỏi nhan đề hoặc xin ảnh bìa nếu cần đối chiếu bài gốc. Đề và ngữ liệu đã có trong kho riêng cùng bài KA tự soạn cần ghi rõ xuất xứ, không gắn nhãn SGK.
 
@@ -96,3 +96,9 @@ Với phần tự soạn đủ 20 câu hợp lệ, quy ước luyện tập 0,75
 ## KA · Ôn sâu theo trang
 
 Chọn kĩ năng nền qua [VA01–VA09 và VH01–VH02](../ka-van/SKILL.md) · [AN01–AN10 và AR01–AR04](../ka-anh/SKILL.md) · [SU01–SU17](../ka-su/SKILL.md) · [DL01–DL27, DL29–DL31, DL33–DL37](../ka-dia/SKILL.md). Chỉ lấy mục Bộ Công an của đúng bài khi chuyển dạng. Với Văn, dùng kĩ năng để xây dựng lập luận xã hội. Với Anh và Sử, tra mã C trong tài liệu môn tương ứng. Với Địa lí, chỉ dùng cho CA4 theo mẫu đang tham khảo. Nếu cần tự soạn, ghi rõ và kiểm tra một đáp án duy nhất. Tránh quy điểm của phiếu 3 câu vào bài thi.
+
+## Khi chấm bài và so sánh kết quả
+
+Với học liệu KA, ưu tiên phòng thi đã cập nhật. Nếu một lượt có nhãn “Chờ duyệt”, giữ bài để xem lại và loại cả lượt khỏi so sánh điểm, nhận xét điểm yếu và lập lịch. Không suy đoán đáp án khi thiếu hình, sai mã hoặc có nhiều cách hiểu. Khi tự chấm, giải trước khi xem khóa và nêu căn cứ. Nếu còn nghi vấn, tách câu khỏi tính điểm và chuyển giáo viên duyệt.
+
+Bỏ câu tự kiểm AN09.1, dùng câu 2 và 3. Phần nghe chưa có tệp NXB để kiểm chứng. Không chấm theo lời nghe tự suy đoán.

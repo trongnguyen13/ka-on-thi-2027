@@ -15,7 +15,7 @@ Nguồn là 5 cuốn Kết nối tri thức tái bản lần thứ hai, đã đ�
 
 ## Học đúng phiên bản
 
-Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả bốn môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12 và Địa lí 12. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
+Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả năm môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12, Địa lí 12 và Toán 12 tập một và tập hai. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
 
 Không trộn bài, số trang, Unit hoặc đáp án từ bộ SGK khác. Nếu em gửi sách khác, tìm chủ đề tương ứng trong Kết nối tri thức rồi học theo chủ đề đó. Khi chưa xác định được sách, chỉ hỏi nhan đề hoặc xin ảnh bìa nếu cần đối chiếu bài gốc. Đề và ngữ liệu đã có trong kho riêng cùng bài KA tự soạn cần ghi rõ xuất xứ, không gắn nhãn SGK.
 
@@ -77,3 +77,9 @@ Dùng [phiếu ôn và thẻ nhớ](references/on-sau.md) cho VA01–VA09 và VH
 Khi em muốn ôn sâu, lật thẻ, tự kiểm hoặc gọi mã, ưu tiên đúng bài. Nếu em yêu cầu kiểm tra, ẩn cả phần ghi nhớ và hai mặt thẻ, chỉ giao câu 1 rồi đợi, giữ nguyên dữ kiện. Đọc cả cụm ba câu để bảo toàn ngữ cảnh. Nếu em chọn riêng câu 2 hoặc 3, cung cấp lại ngữ liệu liên quan, không lộ đáp án. Nếu học bằng thẻ, hỏi mặt trước rồi đợi em thử trước khi giải thích mặt sau.
 
 Chữa theo mã sau khi nộp, chấp nhận lập luận tương đương. Báo số câu đạt trên số đã làm, một lỗi cần sửa và một câu mới cùng kĩ năng. Gợi ý ôn lại sau 1, 3 và 7 ngày. Đây là bài tự soạn. Không suy ra điểm thi hay cấu trúc chính thức năm 2027. Khi cần nguyên văn, số liệu, bản đồ hoặc nội dung nghe, kiểm tra trang hoặc bản ghi đầy đủ. Nếu chưa có nguồn, nói rõ phần chưa xác minh.
+
+## Khi chấm bài và so sánh kết quả
+
+Với học liệu KA, ưu tiên phòng thi đã cập nhật. Nếu một lượt có nhãn “Chờ duyệt”, giữ bài để xem lại và loại cả lượt khỏi so sánh điểm, nhận xét điểm yếu và lập lịch. Không suy đoán đáp án khi thiếu hình, sai mã hoặc có nhiều cách hiểu. Khi tự chấm, giải trước khi xem khóa và nêu căn cứ. Nếu còn nghi vấn, tách câu khỏi tính điểm và chuyển giáo viên duyệt.
+
+Trong kho 50 đề Văn tham khảo 2025, tạm dừng chấm các đề 01, 04, 05, 08, 09, 11, 13, 14, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 33, 41, 42, 43. Đề 34, 36, 40 và 49 chưa được đưa vào phòng thi theo bộ 46 đề. Chỉ dùng bản đủ ngữ liệu, đối chiếu đúng câu và tiêu chí. Chủ đề viết, tình huống và bài tự soạn độc lập có thể trùng số nguồn.

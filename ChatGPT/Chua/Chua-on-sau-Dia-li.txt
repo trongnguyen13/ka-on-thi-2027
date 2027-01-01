@@ -116,7 +116,7 @@ Thẻ 2 · Một bộ phận có thể tăng chậm hơn toàn bộ nên mất t
 
 ## DL11 · Bài 12 · Nông nghiệp · tr. 51
 
-Thẻ 1 · Sản lượng bằng diện tích thu hoạch nhân năng suất sau khi thống nhất đơn vị. Chăn nuôi phụ thuộc thức ăn, giống và thị trường.
+Thẻ 1 · Sản lượng bằng diện tích tương ứng nhân năng suất cùng cách tính sau khi thống nhất đơn vị. Chăn nuôi phụ thuộc thức ăn, giống và thị trường.
 
 Thẻ 2 · Canh tác nhiều vụ có thể làm diện tích gieo trồng lớn hơn diện tích đất.
 

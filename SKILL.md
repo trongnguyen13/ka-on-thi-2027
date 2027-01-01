@@ -57,3 +57,7 @@ Các tệp trong thư mục ChatGPT đi cùng skill. Xem các bảng tra SGK và
 - [Luyện phần thi Bộ Công an](ChatGPT/CAND-01.txt)
 
 Khi cần phòng kiểm tra tính giờ và lịch sử, theo hướng dẫn Desktop ở đầu tệp. Nếu chưa cài, tham khảo [hướng dẫn KA](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md). Chỉ dùng dữ liệu điểm em đã chia sẻ. Skill trong ChatGPT không tự đồng bộ với phần cài cho Codex hoặc ứng dụng trên Windows và macOS.
+
+## Khi chấm bài và so sánh kết quả
+
+Với học liệu KA, ưu tiên phòng thi đã cập nhật. Nếu một lượt có nhãn “Chờ duyệt”, giữ bài để xem lại và loại cả lượt khỏi so sánh điểm, nhận xét điểm yếu và lập lịch. Không suy đoán đáp án khi thiếu hình, sai mã hoặc có nhiều cách hiểu. Khi tự chấm, giải trước khi xem khóa và nêu căn cứ. Nếu còn nghi vấn, tách câu khỏi tính điểm và chuyển giáo viên duyệt.

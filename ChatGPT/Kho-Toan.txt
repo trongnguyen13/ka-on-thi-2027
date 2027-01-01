@@ -269,7 +269,7 @@ Muốn thử sức, em nhắn “Cho em một câu về tiệm cận, đợi em 
 
 ### T13 · Bài 13 · Ứng dụng hình học của tích phân · [tr. 19–26](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-hai.4701686488#page=19)
 
-**Cách làm** · Diện tích giữa hai đồ thị là tích phân của ∣f−g∣, tách ở nơi đổi dấu. Thể tích bằng tích phân diện tích thiết diện vuông góc với trục. Quay quanh Ox với bán kính ngoài R và trong r, dùng π(R²−r²) khi R≥r≥0.
+**Cách làm** · Diện tích giữa hai đồ thị là tích phân của ∣f−g∣, tách ở nơi đổi dấu. Thể tích bằng tích phân diện tích thiết diện vuông góc với trục. Quay quanh Ox trên [a,b] với bán kính ngoài R(x) và trong r(x), R(x)≥r(x)≥0. Diện tích thiết diện vuông góc với Ox là S(x)=π[R(x)²−r(x)²]. Thể tích V=∫ₐᵇ S(x) dx.
 
 **T13.1** · Tính diện tích giữa y=x và y=x² trên [0,1].
 

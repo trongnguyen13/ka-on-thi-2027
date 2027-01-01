@@ -1,5 +1,7 @@
 # Bản đồ Ngữ văn theo đề tham khảo 2025
 
+Trong kho 50 đề Văn tham khảo 2025, tạm dừng chấm các đề 01, 04, 05, 08, 09, 11, 13, 14, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 33, 41, 42, 43. Đề 34, 36, 40 và 49 chưa được đưa vào phòng thi theo bộ 46 đề. Chỉ dùng bản đủ ngữ liệu, đối chiếu đúng câu và tiêu chí. Chủ đề viết, tình huống và bài tự soạn độc lập có thể trùng số nguồn.
+
 60 tệp DOCX trong TaiLieu/NguVan gồm 50 số. Các số 1–10 mỗi số có hai tệp trùng nội dung theo byte. Tất cả 50 đề có hướng dẫn chấm, 1–10 còn có khung ma trận. Dùng bảng để tìm đề, luôn mở đề thật trước khi ra câu. Từ khóa mô tả nội dung luyện, không phải nhan đề tác phẩm.
 
 | Số | Dấu hiệu hoặc kĩ năng | Hướng viết dài |

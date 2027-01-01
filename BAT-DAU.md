@@ -1,5 +1,7 @@
 # KA · Ôn Văn, Anh, Sử, Địa và Toán lớp 12 năm 2027
 
+**KA 3.0.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ.
+
 ## Làm đề gốc Toán 12
 
 Em có thể nhắn trong ChatGPT Desktop hoặc Codex khi ứng dụng có quyền mở tệp trên máy.

@@ -33,7 +33,7 @@ Phân biệt ai kể với ai nhìn và cảm nhận. Tìm khoảng cách giữa
 2. Căn phòng chợt hẹp lại gợi cảm giác của ai? Căn cứ nào?
 3. Viết lại hai câu từ ngoài cửa, chỉ tả dấu hiệu người đứng đó quan sát được.
 
-**THPT** · Đề 7 I.1 và I.4 về ngôi kể, điểm nhìn. Đề 14 II.1 về đặc trưng tiểu thuyết. Đề 19 II.2 để so sánh truyện.
+**THPT** · Đề 7 I.1 và I.4. Gạch dưới dấu hiệu về ngôi kể và chi tiết cho biết người đọc đang nhìn sự việc qua ai.
 
 **Bộ Công an** · Phân biệt lời đám đông và việc thực khi bàn về danh tiếng. Luyện viết với ka-cand, Bài 01.
 
@@ -64,7 +64,7 @@ Bắt đầu từ âm thanh, nhịp, hình ảnh rồi mới lí giải biểu t
 2. Điểm nhìn thay đổi thế nào từ mái lá tới vai bà?
 3. Viết một dòng tiếp theo phá nhịp lặp và lí giải.
 
-**THPT** · Đề 1 I.3–4 về ngôn ngữ và cảm xúc, đề 10 I.3 về phép điệp, đề 36 II.2 để so sánh hai đoạn thơ.
+**THPT** · Đề 10 I.1 và I.3. Đọc thành tiếng, nhận xét số tiếng từng dòng rồi giải thích tác dụng của phép điệp trong mạch cảm xúc.
 
 **Bộ Công an** · Dùng hình ảnh gợi cảm xúc để mở đoạn rồi chuyển sang lí lẽ về sự trân trọng quá khứ. Luyện viết với ka-cand, Bài 01.
 
@@ -95,7 +95,7 @@ Tách điều người viết muốn khẳng định, lí do và bằng chứng.
 2. Còn thiếu bằng chứng gì để biết mở tối có ích?
 3. Sửa câu mơ hồ “Lan nói với Hà rằng bài của mình cần thêm dẫn chứng” theo hai ý.
 
-**THPT** · Đề 11 I.3 hoặc 27 I.4 để kiểm tra quan hệ giữa các ý. Đề 33 II.1 để bàn về trải nghiệm. Đây là câu 4 điểm trong đề 33.
+**THPT** · Đề 46 I.1 và I.3. Xác định luận điểm, chỉ ra bằng chứng và giải thích vì sao bằng chứng ấy phù hợp hoặc còn giới hạn.
 
 **Bộ Công an** · Viết một phản biện cho ý kiến có thể bỏ khâu kiểm chứng khi gấp. Luyện viết với ka-cand, Bài 01.
 
@@ -126,7 +126,7 @@ Chỉ ra chỗ trật tự đời thường bị phá vỡ, sau đó thử bỏ 
 2. Tại sao dùng chính chiếc cân để lên tiếng?
 3. Viết một kết thúc ngắn cho thấy chi tiết kì ảo làm thay đổi lựa chọn của nhân vật.
 
-**THPT** · Đề 25 I.3 rồi II.1. Khi so sánh với nguồn truyện, đọc cả phần thông tin kèm đề trước khi kết luận.
+**THPT** · Chọn một chi tiết kì ảo trong truyện ở Bài 4. Thử bỏ chi tiết ấy rồi nhận xét điều gì thay đổi trong cách hiểu nhân vật.
 
 **Bộ Công an** · Từ một tình huống giả định, tách giá trị đạo đức khỏi sự kiện có thật. Luyện viết với ka-cand, Bài 01.
 
@@ -157,7 +157,7 @@ Quan sát lời thoại, hành động, chỉ dẫn sân khấu và điều khá
 2. Mâu thuẫn gây cười nằm ở đâu?
 3. Viết một chỉ dẫn thay thế vẫn làm lộ thói háo danh và giải thích.
 
-**THPT** · Đề 15 I.3–4 để đối chiếu cách tạo tiếng cười trong văn xuôi. Đây là trích đoạn tiểu thuyết. Khi luyện đúng thể loại kịch, dùng một cảnh trong Bài 5 hoặc đoạn thoại tự soạn.
+**THPT** · Đề 15 I.3–4 dùng văn xuôi để luyện nhận diện tiếng cười. Khi chuyển sang hài kịch, phân tích thêm một chỉ dẫn sân khấu và lời thoại trong Bài 5.
 
 **Bộ Công an** · Đặt lời hứa bên cạnh hành động để bàn về bệnh hình thức. Luyện viết với ka-cand, Bài 01.
 
@@ -222,7 +222,7 @@ Tác gia Hồ Chí Minh (6), Tuyên ngôn Độc lập (13), Mộ và Nguyên ti
 2. “Không ai có thể phủ nhận quyền được học của trẻ em.” Hai từ ngữ phủ định phối hợp thế nào?
 3. Chuyển ý ấy thành đề xuất với nhà trường và nêu một bằng chứng cần thu thập.
 
-**THPT** · Đề 42 II.2 để phân tích Cảnh chiều hôm, đề 34 II.2 để so sánh thơ Hồ Chí Minh. Đối chiếu đúng văn bản và phân biệt nguyên tác với bản dịch.
+**THPT** · Chọn một đoạn chính luận trong Bài 6, xác định đối tượng và lí lẽ. Khi đọc thơ của Hồ Chí Minh, phân biệt nguyên tác với bản dịch, phân tích một hình ảnh trong ngữ cảnh.
 
 **Bộ Công an** · Nối một nguyên tắc với hành động của người trẻ trước trách nhiệm cộng đồng. Luyện viết với ka-cand, Bài 01.
 
@@ -253,7 +253,7 @@ Với phóng sự, kiểm tra chi tiết quan sát và nguồn tin. Với hồi 
 2. Vì sao “mọi người đều nôn nóng” khó kiểm chứng?
 3. Viết lại phần suy đoán thành một chi tiết quan sát trong cảnh giả định.
 
-**THPT** · Đề 24 I.1–3 dùng nhật kí để luyện phân biệt sự việc với suy ngẫm, đề 29 II.2 để so sánh bút pháp nhật kí. Phân biệt nhật kí với hai thể loại đọc chính của bài.
+**THPT** · Lập hai cột ghi sự việc và lời bình của người viết trong một đoạn phóng sự hoặc hồi kí ở Bài 7. Tìm chi tiết giúp kiểm chứng lời bình.
 
 **Bộ Công an** · Tách điều chứng kiến khỏi suy diễn khi bàn về trung thực. Luyện viết với ka-cand, Bài 01.
 
@@ -284,7 +284,7 @@ Xác định ai thu thập dữ liệu, vào lúc nào, bằng cách nào và d�
 2. Vì sao chưa thể nói đa số học sinh toàn trường đồng ý?
 3. Viết hai câu gửi Đoàn trường để đề xuất bước tiếp theo.
 
-**THPT** · Đề 29 I.3 hoặc 50 I.3 về dữ liệu. Đề 34 I.1–2 cần xem bản có hình, II.1 yêu cầu viết thư. Đề 36 I.3 cũng cần bản có hình.
+**THPT** · Đề 50 I.3. Ghi thời điểm, phạm vi và tác dụng của số liệu trong đoạn trích. Không dùng con số lịch sử làm số liệu hiện hành.
 
 **Bộ Công an** · Xử lí con số chưa được kiểm chứng trong Bài 01. Nêu cả cái giá của việc chậm hạn. Luyện viết với ka-cand, Bài 01.
 
@@ -315,7 +315,7 @@ Phân biệt vấn đề được đặt ra, cách tác giả nhìn vấn đề 
 2. Chi tiết “mua sẵn” làm nổi bật xung đột nào?
 3. Viết hai câu mở đầu phát động tuần rèn luyện, gợi lại hình ảnh trên.
 
-**THPT** · Đề 27 II.2 về bi kịch Hồn Trương Ba, kiểm tra ranh giới đoạn trích trước khi đối chiếu SGK. Đề 46 II.2 luyện phát biểu. Đề 7 II.2 bàn về trách nhiệm với tiếng Việt.
+**THPT** · Đề 46 II.2 luyện phát biểu. Đề 7 II.2 bàn về trách nhiệm với tiếng Việt. Chọn một việc cụ thể phù hợp đối tượng nghe.
 
 **Bộ Công an** · Biến lời kêu gọi sống có trách nhiệm thành cam kết cụ thể. Luyện viết với ka-cand, Bài 01.
 

@@ -27,7 +27,7 @@ b) Dân thành thị năm 2024 tăng 150% so với năm 2020.
 c) Dân nông thôn năm 2024 nhiều hơn năm 2020 là 120 nghìn người.
 d) Chỉ từ bảng trên có thể kết luận nhập cư là nguyên nhân duy nhất làm dân số tăng.
 
-**D-T4.** Một huyện thu được 64,8 nghìn tấn lúa từ 12 nghìn ha gieo trồng. Tính năng suất theo tạ/ha, làm tròn đến hàng đơn vị.
+**D-T4.** Một địa phương thu được 64,8 nghìn tấn lúa từ 12 nghìn ha gieo trồng. Tính năng suất theo tạ/ha, làm tròn đến hàng đơn vị.
 
 **D-T5.** Một địa phương có tổng trị giá xuất khẩu và nhập khẩu là 84,6 tỉ USD, xuất siêu 7,4 tỉ USD. Trị giá nhập khẩu bằng bao nhiêu tỉ USD? Giữ một chữ số thập phân.
 

@@ -156,7 +156,7 @@ Một cơ sở lắp ráp điện tử cân nhắc nơi gần mỏ than và nơi
 
 Hai khu công nghiệp có giá thuê tương đương. Khu A xa trục vận tải, khu B nối thẳng cảng và có xử lí nước thải tập trung. Nêu hai lợi thế của B với doanh nghiệp xuất khẩu.
 
-Đề liên hệ · D012 I.15 tr. 2
+Luyện tiếp · Dùng câu tự kiểm của bài. Đề liên hệ cũ đang chờ giáo viên duyệt.
 
 **G18 · Thực hành biểu đồ công nghiệp**
 
@@ -174,7 +174,7 @@ Một khu dân cư mở rộng, sau đó có thêm nhà thuốc, cửa hàng và
 
 Một tuyến vận chuyển 2 triệu tấn hàng, khối lượng luân chuyển 360 triệu tấn.km. Tính cự li vận chuyển trung bình.
 
-Đề liên hệ · D038 I.1 tr. 1
+Luyện tiếp · Dùng câu tự kiểm của bài. Đề liên hệ cũ đang chờ giáo viên duyệt.
 
 **G21 · Thương mại và du lịch**
 
@@ -219,7 +219,7 @@ Một vịnh có cảnh quan đẹp, bãi tắm và nghề nuôi biển. Nêu m�
 
 Viết hai câu giải thích vì sao dịch vụ hậu cần nghề cá có ý nghĩa với cả sinh kế và an toàn của ngư dân.
 
-Đề liên hệ · D009 II.3 tr. 4
+Luyện tiếp · Dùng câu tự kiểm của bài. Đề liên hệ cũ đang chờ giáo viên duyệt.
 
 **G28 · Nam Trung Bộ · Thế mạnh cao nguyên**
 
@@ -243,7 +243,7 @@ Một khu trồng lúa ven biển thiếu nước ngọt vào mùa khô. Nêu ha
 
 Một trạm đo ghi nhận 4, 6 và 5 đợt mặn trong ba năm liên tiếp. Có thể kết luận số đợt mặn tăng liên tục do biến đổi khí hậu không? Giải thích.
 
-Đề liên hệ · D019 II.3 tr. 4
+Luyện tiếp · Dùng câu tự kiểm của bài. Đề liên hệ cũ đang chờ giáo viên duyệt.
 
 **G33 · Kinh tế và an ninh biển, đảo**
 
@@ -255,7 +255,7 @@ Một đảo phát triển du lịch nhưng thiếu nước ngọt theo mùa. Đ
 
 Soạn thông điệp hai câu về bảo vệ biển, đảo cho học sinh. Nêu một hành động cụ thể và cách kiểm tra thông tin trước khi chia sẻ bản đồ.
 
-Đề liên hệ · D009 II.3 tr. 4
+Luyện tiếp · Dùng câu tự kiểm của bài. Đề liên hệ cũ đang chờ giáo viên duyệt.
 
 
 ### Địa phương
@@ -272,7 +272,7 @@ Em muốn so mật độ dân số địa phương trước và sau điều ch�
 
 Viết một lời kêu gọi giảm rác ở trường và chọn một chỉ số để đánh giá kết quả sau hai tuần.
 
-Đề liên hệ · D043 II.2 tr. 3
+Luyện tiếp · Dùng câu tự kiểm của bài. Đề liên hệ cũ đang chờ giáo viên duyệt.
 
 **M26 · Kinh tế biển Đồng bằng sông Hồng**
 

@@ -6,7 +6,7 @@ Tra theo tên bài. Mốc trang theo bản NXB tái bản lần thứ hai. Khi c
 
 Bài tự soạn để ôn tập, không phải đề chính thức hay dự báo năm 2027. Các mã luyện tiếp trỏ đến tài liệu KA và kho tham khảo. Số trang theo bản NXB đã tra. Nhãn từng mục dùng để gợi đọc. Khi trích dẫn, cần mở sách kiểm tra nguyên văn, hình, đơn vị và chú thích.
 
-Che phần ghi nhớ khi tự kiểm. Đọc hai mặt trước của thẻ rồi thử giải thích. Làm lần lượt ba câu, ghi mã và lí do. Chỉ mở phần chữa sau khi nộp. Nếu cần sửa, thử lại bằng ví dụ mới vào ngày hôm sau.
+Che phần ghi nhớ khi tự kiểm. Đọc hai mặt trước của thẻ rồi thử giải thích. Bỏ qua câu chờ duyệt. Làm lần lượt các câu còn lại, ghi mã và lí do. Chỉ mở phần chữa sau khi nộp. Nếu cần sửa, thử lại bằng ví dụ mới vào ngày hôm sau.
 
 ## AN01 · Unit 1 · Life stories we admire · Tiếng Anh · Global Success · tr. 8–19
 
@@ -73,7 +73,7 @@ Tra trang · 32 Getting Started · 33 Language · 35 Language / Reading · 36 Re
 ### Hai thẻ nhớ
 
 1. Which có thể thay cho cả một sự việc không?
-2. Tìm và sửa lỗi trong nhận định hoặc câu sau. Always depend of the weather.
+2. Tìm và sửa lỗi trong câu sau. Our plans depend of the weather.
 
 ### Tự kiểm
 
@@ -84,7 +84,7 @@ Tra trang · 32 Getting Started · 33 Language · 35 Language / Reading · 36 Re
 ### Ghi nhớ sau khi thử
 
 - Trọng tâm · Có. Trong mệnh đề bổ sung sau dấu phẩy, which có thể quy chiếu toàn bộ mệnh đề đứng trước.
-- Dễ nhầm · Depend on the weather. Học động từ cùng giới từ, chẳng hạn rely on và contribute to.
+- Dễ nhầm · Our plans depend on the weather. Học động từ cùng giới từ, chẳng hạn rely on và contribute to.
 - Cách làm · Khi đọc thư đề xuất, đánh dấu vấn đề, biện pháp và kết quả dự kiến. Viết báo cáo có một chỉ số kiểm tra trước và sau.
 
 Sống xanh. Học động từ cùng giới từ (34) và nhận biết khi which quy chiếu cả sự việc ở trước (35). Luyện /ɪə/, /eə/ và /ʊə/ theo cách phiên âm trong sách (33).
@@ -169,7 +169,7 @@ Tra trang · 60 Getting Started · 62 Language · 64 Reading · 66 Speaking · 6
 
 ### Ghi nhớ sau khi thử
 
-- Trọng tâm · Đếm mệnh đề độc lập và phụ thuộc. Câu ghép có ít nhất hai mệnh đề độc lập, câu phức có mệnh đề phụ thuộc.
+- Trọng tâm · Câu ghép có ít nhất hai mệnh đề độc lập. Câu phức trong bài có một mệnh đề độc lập và ít nhất một mệnh đề phụ thuộc. Xem Unit 5, tr. 63.
 - Dễ nhầm · She writes and edits có một chủ ngữ với hai động từ. She writes and he edits có hai mệnh đề độc lập.
 - Cách làm · Đọc tin tuyển dụng bằng cách tách điều kiện bắt buộc khỏi ưu tiên. Trong thư ứng tuyển, ghép mỗi yêu cầu với bằng chứng có thật về bản thân.
 
@@ -255,7 +255,7 @@ Tra trang · 88 Getting Started · 90 Language · 92 Reading · 94 Speaking · 9
 
 ### Ghi nhớ sau khi thử
 
-- Trọng tâm · So đi với tính từ hoặc trạng từ. Such đi với cụm danh từ. Mệnh đề that diễn tả kết quả.
+- Trọng tâm · Ở các mẫu cơ bản, dùng so + tính từ hoặc trạng từ và such + cụm danh từ. Chú ý so many, so much, so few, so little khi nói về số lượng. Mệnh đề that diễn tả kết quả.
 - Dễ nhầm · It was such a useful report that we shared it. Có thể viết The report was so useful that …
 - Cách làm · Khi so hai kênh truyền thông, giữ một tiêu chí như tốc độ, khả năng kiểm chứng hoặc độ phủ. Với biểu đồ tròn, kiểm tra mẫu và năm trước khi so tỉ lệ.
 
@@ -335,7 +335,7 @@ Tra trang · 116 Getting Started · 118 Language · 120 Reading · 121 Reading /
 
 ### Tự kiểm
 
-1. Nhận biết · Complete. I look up ___ my mentor.
+1. Nhận biết · Câu 1 đang chờ giáo viên duyệt. Em làm câu 2 và 3.
 2. Thông hiểu · We came up with a plan. Did we reject or devise it?
 3. Vận dụng · Write one CV line about organising a reading club. Use only the facts given.
 

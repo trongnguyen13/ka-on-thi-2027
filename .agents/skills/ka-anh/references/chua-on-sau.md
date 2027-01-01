@@ -1,6 +1,6 @@
 # KA · Chữa ôn sâu Tiếng Anh 12
 
-Mỗi câu tự kiểm đạt một dấu ✓ nếu đúng trọng tâm và đủ yêu cầu giải thích. Với câu mở, chấp nhận cách diễn đạt khác có căn cứ. Sửa một lỗi cụ thể rồi làm lại. Không đổi số câu thành điểm thi.
+Bỏ qua câu chờ duyệt. Mỗi câu tự kiểm được dùng đạt một dấu ✓ nếu đúng trọng tâm và đủ yêu cầu giải thích. Với câu mở, chấp nhận cách diễn đạt khác có căn cứ. Sửa một lỗi cụ thể rồi làm lại. Không đổi số câu thành điểm thi.
 
 ## AN01 · Unit 1 · Life stories we admire · Tiếng Anh · Global Success · tr. 8–19
 
@@ -30,7 +30,7 @@ Khi còn vướng · Khi đọc bài về giao lưu văn hóa, ghi lợi ích v�
 
 Thẻ 1 · Có. Trong mệnh đề bổ sung sau dấu phẩy, which có thể quy chiếu toàn bộ mệnh đề đứng trước.
 
-Thẻ 2 · Depend on the weather. Học động từ cùng giới từ, chẳng hạn rely on và contribute to.
+Thẻ 2 · Our plans depend on the weather. Học động từ cùng giới từ, chẳng hạn rely on và contribute to.
 
 1. Nhận biết · On.
 2. Thông hiểu · The decision to stop selling plastic cups. Không phải riêng những chiếc cốc.
@@ -64,7 +64,7 @@ Khi còn vướng · Đọc đồ thị đường theo đơn vị, hai đầu v�
 
 ## AN05 · Unit 5 · The world of work · Tiếng Anh · Global Success · tr. 60–71
 
-Thẻ 1 · Đếm mệnh đề độc lập và phụ thuộc. Câu ghép có ít nhất hai mệnh đề độc lập, câu phức có mệnh đề phụ thuộc.
+Thẻ 1 · Câu ghép có ít nhất hai mệnh đề độc lập. Câu phức trong bài có một mệnh đề độc lập và ít nhất một mệnh đề phụ thuộc. Xem Unit 5, tr. 63.
 
 Thẻ 2 · She writes and edits có một chủ ngữ với hai động từ. She writes and he edits có hai mệnh đề độc lập.
 
@@ -100,7 +100,7 @@ Khi còn vướng · Đọc ứng dụng AI theo ba câu hỏi. Ai sử dụng, 
 
 ## AN07 · Unit 7 · The world of mass media · Tiếng Anh · Global Success · tr. 88–99
 
-Thẻ 1 · So đi với tính từ hoặc trạng từ. Such đi với cụm danh từ. Mệnh đề that diễn tả kết quả.
+Thẻ 1 · Ở các mẫu cơ bản, dùng so + tính từ hoặc trạng từ và such + cụm danh từ. Chú ý so many, so much, so few, so little khi nói về số lượng. Mệnh đề that diễn tả kết quả.
 
 Thẻ 2 · It was such a useful report that we shared it. Có thể viết The report was so useful that …
 
@@ -140,7 +140,7 @@ Thẻ 1 · Ghi đủ động từ và hai thành tố đi kèm, sau đó đặt 
 
 Thẻ 2 · I look up to my coach. Không tách cụm look up to.
 
-1. Nhận biết · To.
+1. Nhận biết · Bỏ qua câu này khi tự đánh giá. Mục AN09 có hai câu được tính.
 2. Thông hiểu · Devise. Nhóm đề xuất một kế hoạch.
 3. Vận dụng · Organised a reading club. Không tự thêm số người hay giải thưởng.
 

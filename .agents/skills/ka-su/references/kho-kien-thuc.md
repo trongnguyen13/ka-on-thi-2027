@@ -164,9 +164,9 @@ Dẫn mốc, chủ thể và quan hệ giữa hai sự kiện.
 
 **Cần nhớ trước** · Chiến tranh thế giới thứ hai và phong trào giải phóng dân tộc
 
-**Trọng tâm** · Nhật đầu hàng tạo điều kiện khách quan. Tổ chức, lực lượng và khả năng phát động tổng khởi nghĩa cho thấy vai trò chuẩn bị trong nước. Nối Hà Nội, Huế, Sài Gòn với các ngày 19, 23, 25 tháng 8.
+**Trọng tâm** · Ngày 9/8/1945, quân đội Liên Xô tấn công đạo quân Quan Đông. Ngày 13/8, Ủy ban Khởi nghĩa toàn quốc ban bố Quân lệnh số 1. Ngày 15/8, Nhật Bản tuyên bố đầu hàng Đồng minh. Tổ chức, lực lượng và khả năng phát động tổng khởi nghĩa cho thấy vai trò chuẩn bị trong nước. Nối Hà Nội, Huế, Sài Gòn với các ngày 19, 23, 25 tháng 8.
 
-**Đọc sách** · 31 Vấn đề thời cơ · 32 Bối cảnh và quyết định · 33 Diễn biến khởi nghĩa · 34 Tư liệu về thắng lợi · 35 Nguyên nhân và ý nghĩa · 36 Bài học đoàn kết
+**Đọc sách** · 31 Vấn đề thời cơ · 32 Bối cảnh và quyết định ở Tân Trào · 33 Diễn biến khởi nghĩa · 34 Tư liệu về thắng lợi · 35 Nguyên nhân và ý nghĩa · 36 Bài học đoàn kết
 
 Tách thời cơ khách quan, sự chuẩn bị và kết quả.
 
@@ -224,9 +224,9 @@ Dẫn mốc, chủ thể và quan hệ giữa hai sự kiện.
 
 **Cần nhớ trước** · Tình hình hai miền sau năm 1954
 
-**Trọng tâm** · Xếp sự kiện theo giai đoạn và chiến lược. Hiệp định Pa-ri năm 1973 và thắng lợi mùa Xuân năm 1975 có kết quả trực tiếp khác nhau. Phân tích vai trò hậu phương và tiền tuyến bằng hoạt động cụ thể.
+**Trọng tâm** · Chiến dịch Tây Nguyên diễn ra từ 4 đến 24/3/1975. Ngày 10/3 là mốc tiến công Buôn Ma Thuột. Hiệp định Pa-ri năm 1973 và thắng lợi mùa Xuân năm 1975 có kết quả trực tiếp khác nhau. Phân tích vai trò hậu phương và tiền tuyến bằng hoạt động cụ thể.
 
-**Đọc sách** · 45 Bối cảnh sau 1954 · 46 Nhiệm vụ hai miền · 47 Đồng khởi và bước chuyển · 48 So sánh các chiến lược · 49 Mậu Thân và thay đổi chiến lược · 50 Quân sự và ngoại giao · 51 Từ 1973 đến mùa Xuân 1975 · 52 Nguyên nhân thắng lợi · 53 Ý nghĩa thống nhất
+**Đọc sách** · 45 Bối cảnh sau 1954 · 46 Nhiệm vụ hai miền · 47 Đồng khởi và bước chuyển · 48 So sánh các chiến lược · 49 Mậu Thân và thay đổi chiến lược · 50 Quân sự và ngoại giao · 51 Từ 1973 đến mùa Xuân 1975, chiến dịch Tây Nguyên bắt đầu ngày 4/3/1975 · 52 Nguyên nhân thắng lợi · 53 Ý nghĩa thống nhất
 
 Nhận ra bước chuyển của cách mạng miền Nam.
 
@@ -254,9 +254,9 @@ Dẫn mốc, chủ thể và quan hệ giữa hai sự kiện.
 
 **Cần nhớ trước** · Đất nước sau tháng 4/1975
 
-**Trọng tâm** · Tách biên giới Tây Nam, biên giới phía Bắc và chủ quyền biển đảo. Chọn một dẫn chứng về đoàn kết hoặc kết hợp sức mạnh dân tộc với quốc tế rồi giải thích cơ chế tác động.
+**Trọng tâm** · Tách biên giới Tây Nam, biên giới phía Bắc và chủ quyền biển đảo. Trên bản đồ hiện nay, Vị Xuyên thuộc tỉnh Tuyên Quang. Hoàng Sa và Trường Sa lần lượt là đặc khu thuộc thành phố Đà Nẵng và tỉnh Khánh Hòa. Chọn một dẫn chứng về đoàn kết hoặc kết hợp sức mạnh dân tộc với quốc tế rồi giải thích cơ chế tác động.
 
-**Đọc sách** · 54 Tình hình sau 1975 · 55 Biên giới Tây Nam · 56 Bảo vệ biên giới · 57 Biên giới phía Bắc và chủ quyền biển đảo · 58 Bảo vệ chủ quyền biển đảo · 59 Bài học về sức mạnh dân tộc · 60 Vận dụng bài học lịch sử
+**Đọc sách** · 54 Tình hình sau 1975 · 55 Biên giới Tây Nam · 56 Biên giới phía Bắc và mặt trận Vị Xuyên · 57 Chủ quyền biển đảo · 58 Bảo vệ chủ quyền biển đảo · 59 Bài học về sức mạnh dân tộc · 60 Vận dụng bài học lịch sử
 
 So sánh bối cảnh, nhiệm vụ và bài học.
 
@@ -374,9 +374,9 @@ Dẫn mốc, chủ thể và quan hệ giữa hai sự kiện.
 
 **Cần nhớ trước** · Hai cuộc kháng chiến và các mốc đàm phán
 
-**Trọng tâm** · Đặt văn kiện năm 1946, Giơ-ne-vơ 1954 và Pa-ri 1973 trên cùng trục. Ghi điều kiện trước đàm phán, nội dung đạt được và nhiệm vụ tiếp theo. Tránh suy diễn rằng một văn kiện giải quyết mọi vấn đề.
+**Trọng tâm** · Đặt văn kiện năm 1946, Giơ-ne-vơ 1954 và Pa-ri 1973 trên cùng trục. Hiệp định Sơ bộ năm 1946 ghi nhận Việt Nam là một quốc gia tự do. Phân biệt với việc ghi nhận các quyền dân tộc cơ bản trong Hiệp định Giơ-ne-vơ năm 1954. Tránh suy diễn rằng một văn kiện giải quyết mọi vấn đề.
 
-**Đọc sách** · 77 Bối cảnh sau Cách mạng tháng Tám · 78 Sách lược ngoại giao · 79 Đàm phán trong kháng chiến · 80 Vận động sự ủng hộ quốc tế · 81 Đàm phán Pa-ri
+**Đọc sách** · 77 Bối cảnh sau Cách mạng tháng Tám · 78 Sách lược ngoại giao · 79 Đàm phán trong kháng chiến · 80 Đàm phán và kí Hiệp định Pa-ri · 81 Vai trò của đối ngoại, luyện tập
 
 Đặt hai hiệp định vào bối cảnh của từng cuộc kháng chiến.
 
@@ -434,9 +434,9 @@ Dẫn mốc, chủ thể và quan hệ giữa hai sự kiện.
 
 **Cần nhớ trước** · Bối cảnh đất nước cuối thế kỉ XIX, đầu thế kỉ XX
 
-**Trọng tâm** · Phân biệt rời Tổ quốc năm 1911, bước chuyển năm 1920, hoạt động thành lập Đảng năm 1930 và trở về nước năm 1941. Gắn mỗi thời điểm với một nhiệm vụ lịch sử.
+**Trọng tâm** · Phân biệt rời Tổ quốc năm 1911, bước chuyển năm 1920, hoạt động thành lập Đảng năm 1930 và trở về nước năm 1941. Khi đọc bản đồ hiện nay, xác định quê hương của Người ở xã Kim Liên, tỉnh Nghệ An.
 
-**Đọc sách** · 88 Nhân vật và thời đại · 89 Bối cảnh đất nước · 90 Quê hương và gia đình · 91 Các chặng đường hoạt động · 92 Hoạt động ở nước ngoài · 93 Trực tiếp lãnh đạo trong nước
+**Đọc sách** · 88 Nhân vật và thời đại · 89 Bối cảnh đất nước · 90 Quê hương và gia đình, xã Kim Liên, tỉnh Nghệ An · 91 Các chặng đường hoạt động · 92 Hoạt động ở nước ngoài · 93 Trực tiếp lãnh đạo trong nước
 
 Nhận ra cùng một nhân vật qua tên gọi, thời gian và địa điểm.
 
@@ -464,7 +464,7 @@ Dẫn mốc, chủ thể và quan hệ giữa hai sự kiện.
 
 **Cần nhớ trước** · Phong trào giải phóng dân tộc và tổ chức lực lượng
 
-**Trọng tâm** · Tách chuẩn bị tư tưởng, chính trị và tổ chức với quá trình trực tiếp lãnh đạo. Chọn một hoạt động tiêu biểu rồi giải thích vì sao hoạt động ấy đáp ứng yêu cầu lúc bấy giờ.
+**Trọng tâm** · Tách chuẩn bị tư tưởng, chính trị và tổ chức với quá trình trực tiếp lãnh đạo. Khi giải thích vai trò của Nguyễn Ái Quốc năm 1941, gắn Hội nghị Trung ương 8 với Pác Bó, nay thuộc xã Trường Hà, tỉnh Cao Bằng.
 
 **Đọc sách** · 94 Câu hỏi về vai trò · 95 Tìm đường cứu nước · 96 Chuẩn bị thành lập Đảng · 97 Tổ chức và đường lối · 98 Ý nghĩa thành lập Đảng · 99 Chuẩn bị lực lượng cách mạng · 100 Lãnh đạo Tổng khởi nghĩa · 101 Bảo vệ chính quyền mới · 102 Lãnh đạo kháng chiến chống Pháp · 103 Xây dựng miền Bắc và đấu tranh thống nhất · 104 Tổng hợp bằng chứng
 

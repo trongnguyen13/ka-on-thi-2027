@@ -15,7 +15,7 @@ Nguồn là 5 cuốn Kết nối tri thức tái bản lần thứ hai, đã đ�
 
 ## Học đúng phiên bản
 
-Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả bốn môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12 và Địa lí 12. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
+Chỉ dùng SGK lớp 12 thuộc bộ **Kết nối tri thức với cuộc sống** của NXB Giáo dục Việt Nam cho cả năm môn. Dùng Ngữ văn 12 tập một và tập hai, Tiếng Anh 12 – Global Success, Lịch sử 12, Địa lí 12 và Toán 12 tập một và tập hai. Áp dụng khi dạy, lập lịch, chọn câu, ra đề và chữa bài cho cả hai kì thi.
 
 Không trộn bài, số trang, Unit hoặc đáp án từ bộ SGK khác. Nếu em gửi sách khác, tìm chủ đề tương ứng trong Kết nối tri thức rồi học theo chủ đề đó. Khi chưa xác định được sách, chỉ hỏi nhan đề hoặc xin ảnh bìa nếu cần đối chiếu bài gốc. Đề và ngữ liệu đã có trong kho riêng cùng bài KA tự soạn cần ghi rõ xuất xứ, không gắn nhãn SGK.
 
@@ -82,3 +82,11 @@ Dùng [phiếu ôn và thẻ nhớ](references/on-sau.md) cho DL01–DL27, DL29�
 Khi em muốn ôn sâu, lật thẻ, tự kiểm hoặc gọi mã, ưu tiên đúng bài. Nếu em yêu cầu kiểm tra, ẩn cả phần ghi nhớ và hai mặt thẻ, chỉ giao câu 1 rồi đợi, giữ nguyên dữ kiện. Đọc cả cụm ba câu để bảo toàn ngữ cảnh. Nếu em chọn riêng câu 2 hoặc 3, cung cấp lại ngữ liệu liên quan, không lộ đáp án. Nếu học bằng thẻ, hỏi mặt trước rồi đợi em thử trước khi giải thích mặt sau.
 
 Chữa theo mã sau khi nộp, chấp nhận lập luận tương đương. Báo số câu đạt trên số đã làm, một lỗi cần sửa và một câu mới cùng kĩ năng. Gợi ý ôn lại sau 1, 3 và 7 ngày. Đây là bài tự soạn. Không suy ra điểm thi hay cấu trúc chính thức năm 2027. Khi cần nguyên văn, số liệu, bản đồ hoặc nội dung nghe, kiểm tra trang hoặc bản ghi đầy đủ. Nếu chưa có nguồn, nói rõ phần chưa xác minh.
+
+## Khi chấm bài và so sánh kết quả
+
+Với học liệu KA, ưu tiên phòng thi đã cập nhật. Nếu một lượt có nhãn “Chờ duyệt”, giữ bài để xem lại và loại cả lượt khỏi so sánh điểm, nhận xét điểm yếu và lập lịch. Không suy đoán đáp án khi thiếu hình, sai mã hoặc có nhiều cách hiểu. Khi tự chấm, giải trước khi xem khóa và nêu căn cứ. Nếu còn nghi vấn, tách câu khỏi tính điểm và chuyển giáo viên duyệt.
+
+Trong kho riêng, không dùng các mã câu sau để chấm hoặc làm mẫu đáp án khi chưa có giáo viên duyệt.
+
+D001 I.4, D001 I.5, D001 I.6, D002 I.12, D002 II.4, D004 II.3, D005 I.12, D005 I.14, D005 I.4, D005 II.3, D006 I.13, D006 I.7, D006 II.1, D006 II.3, D007 I.15, D007 I.2, D009 I.14, D009 I.6, D009 II.3, D010 I.10, D010 I.18, D010 I.7, D011 I.12, D011 I.4, D011 I.7, D011 II.1, D012 I.13, D012 I.15, D012 I.17, D012 I.5, D012 I.9, D012 II.3, D013 I.6, D013 II.3, D013 II.4, D014 I.6, D014 II.4, D015 I.1, D015 I.17, D015 II.1, D017 I.1, D017 I.11, D017 I.14, D017 I.16, D017 I.4, D017 I.6, D017 I.8, D017 I.9, D017 II.1, D017 II.2, D018 I.7, D019 I.15, D019 I.7, D019 I.8, D019 II.1, D019 II.3, D020 I.10, D020 I.11, D020 I.12, D020 I.15, D020 I.17, D020 I.18, D020 I.6, D020 II.3, D021 I.4, D021 I.8, D021 II.1, D022 I.14, D022 I.18, D023 I.11, D023 I.17, D023 II.2, D024 I.12, D024 I.14, D024 I.16, D024 I.9, D024 II.1, D025 I.11, D025 I.5, D025 II.3, D028 I.12, D028 I.3, D028 I.4, D028 II.1, D028 II.3, D032 I.13, D033 I.11, D033 I.15, D033 I.17, D033 II.3, D033 II.4, D035 I.7, D035 II.1, D035 II.4, D038 I.1, D038 I.16, D038 II.1, D040 I.11, D040 I.12, D040 I.5, D040 I.8, D040 II.1, D040 II.4, D041 I.7, D041 II.3, D042 I.18, D043 I.16, D043 I.3, D043 I.6, D043 II.1, D043 II.2, D044 I.18, D044 I.8, D046 I.10, D046 I.7, D046 II.1, D046 II.4, D047 I.12, D047 I.16, D047 I.7, D048 I.17, D048 I.6, D048 II.2, D048 II.4, D049 I.1, D049 I.7, D049 II.4, D051 I.15, D051 II.3, D052 I.1, D052 I.15, D052 I.17, D052 I.18, D052 I.3, D052 I.5, D052 II.3, D053 I.13, D053 I.17, D053 II.1, D053 II.2, D055 I.5, D055 I.7.

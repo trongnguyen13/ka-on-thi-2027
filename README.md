@@ -117,6 +117,8 @@ Em vẫn có thể nhắn tên môn và bài muốn ôn. Ví dụ, “Em đang h
 
 ### Làm bài thi thử
 
+**KA 3.0.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ. [Xem các câu và đề đã tạm tách theo môn](Ngan-hang.md).
+
 **Mở phòng thi từ ChatGPT Desktop**
 
 Nếu chưa cài KA trên máy, em hãy [cài KA trước](#cài-đặt-mới). Sau đó, mở ChatGPT trên Windows hoặc MacBook, dán tin nhắn dưới đây vào cuộc trò chuyện với KA rồi bấm **Gửi**.

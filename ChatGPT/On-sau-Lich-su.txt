@@ -150,7 +150,7 @@ Phân biệt ngày ký, ngày thành lập chính thức và ba trụ cột.
 
 ## SU06 · Bài 6 · Cách mạng tháng Tám năm 1945 · Lịch sử · tr. 31–36
 
-Tra trang · 31 Vấn đề thời cơ · 32 Bối cảnh và quyết định · 33 Diễn biến khởi nghĩa · 34 Tư liệu về thắng lợi · 35 Nguyên nhân và ý nghĩa · 36 Bài học đoàn kết
+Tra trang · 31 Vấn đề thời cơ · 32 Bối cảnh và quyết định ở Tân Trào · 33 Diễn biến khởi nghĩa · 34 Tư liệu về thắng lợi · 35 Nguyên nhân và ý nghĩa · 36 Bài học đoàn kết
 
 ### Hai thẻ nhớ
 
@@ -206,7 +206,7 @@ Nối chiến dịch với kết quả quân sự và tác động ngoại giao.
 
 ## SU08 · Bài 8 · Kháng chiến chống Mỹ, 1954–1975 · Lịch sử · tr. 45–53
 
-Tra trang · 45 Bối cảnh sau 1954 · 46 Nhiệm vụ hai miền · 47 Đồng khởi và bước chuyển · 48 So sánh các chiến lược · 49 Mậu Thân và thay đổi chiến lược · 50 Quân sự và ngoại giao · 51 Từ 1973 đến mùa Xuân 1975 · 52 Nguyên nhân thắng lợi · 53 Ý nghĩa thống nhất
+Tra trang · 45 Bối cảnh sau 1954 · 46 Nhiệm vụ hai miền · 47 Đồng khởi và bước chuyển · 48 So sánh các chiến lược · 49 Mậu Thân và thay đổi chiến lược · 50 Quân sự và ngoại giao · 51 Từ 1973 đến mùa Xuân 1975, chiến dịch Tây Nguyên bắt đầu ngày 4/3/1975 · 52 Nguyên nhân thắng lợi · 53 Ý nghĩa thống nhất
 
 ### Hai thẻ nhớ
 
@@ -234,7 +234,7 @@ Nhận ra bước chuyển của cách mạng miền Nam.
 
 ## SU09 · Bài 9 · Bảo vệ Tổ quốc sau tháng 4/1975 và bài học từ năm 1945 · Lịch sử · tr. 54–60
 
-Tra trang · 54 Tình hình sau 1975 · 55 Biên giới Tây Nam · 56 Bảo vệ biên giới · 57 Biên giới phía Bắc và chủ quyền biển đảo · 58 Bảo vệ chủ quyền biển đảo · 59 Bài học về sức mạnh dân tộc · 60 Vận dụng bài học lịch sử
+Tra trang · 54 Tình hình sau 1975 · 55 Biên giới Tây Nam · 56 Biên giới phía Bắc và mặt trận Vị Xuyên · 57 Chủ quyền biển đảo · 58 Bảo vệ chủ quyền biển đảo · 59 Bài học về sức mạnh dân tộc · 60 Vận dụng bài học lịch sử
 
 ### Hai thẻ nhớ
 
@@ -346,7 +346,7 @@ So sánh mục đích với cách thức vận động bên ngoài.
 
 ## SU13 · Bài 13 · Đối ngoại trong hai cuộc kháng chiến, 1945–1975 · Lịch sử · tr. 77–81
 
-Tra trang · 77 Bối cảnh sau Cách mạng tháng Tám · 78 Sách lược ngoại giao · 79 Đàm phán trong kháng chiến · 80 Vận động sự ủng hộ quốc tế · 81 Đàm phán Pa-ri
+Tra trang · 77 Bối cảnh sau Cách mạng tháng Tám · 78 Sách lược ngoại giao · 79 Đàm phán trong kháng chiến · 80 Đàm phán và kí Hiệp định Pa-ri · 81 Vai trò của đối ngoại, luyện tập
 
 ### Hai thẻ nhớ
 
@@ -402,7 +402,7 @@ Tách quan hệ song phương và hợp tác đa phương.
 
 ## SU15 · Bài 15 · Các chặng đường hoạt động của Hồ Chí Minh · Lịch sử · tr. 88–93
 
-Tra trang · 88 Nhân vật và thời đại · 89 Bối cảnh đất nước · 90 Quê hương và gia đình · 91 Các chặng đường hoạt động · 92 Hoạt động ở nước ngoài · 93 Trực tiếp lãnh đạo trong nước
+Tra trang · 88 Nhân vật và thời đại · 89 Bối cảnh đất nước · 90 Quê hương và gia đình, xã Kim Liên, tỉnh Nghệ An · 91 Các chặng đường hoạt động · 92 Hoạt động ở nước ngoài · 93 Trực tiếp lãnh đạo trong nước
 
 ### Hai thẻ nhớ
 

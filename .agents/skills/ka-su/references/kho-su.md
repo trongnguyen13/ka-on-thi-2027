@@ -1,5 +1,7 @@
 # Tra đề Lịch sử · TaiLieu/Lich Su
 
+Tạm dừng chấm các đề S034 và S042 vì có dấu hiệu lệch khóa. Với đề riêng, kiểm tra mã, câu dẫn, đủ tư liệu và thứ tự phương án rồi tự giải trước khi xem đáp án. Tách câu mơ hồ, sai đề hoặc khác khóa để giáo viên duyệt.
+
 Tìm theo tên tỉnh, trường, mã KA hoặc từ khóa. S001–S151 là tệp DOCX, S152 là DOC. Số sau chữ S chỉ là mã tra cứu. So tên theo Unicode NFC. Không cộng ba gói ZIP vào số đề. Trong đó có bản đóng gói lại và tệp RAR chưa thống kê riêng.
 
 Các gợi ý được dò theo từ khóa trong câu hỏi, chỉ dùng để tìm chỗ đọc. LHQ là Liên hợp quốc. Kiểm tra lại tiêu đề, mã in và số câu trên bản gốc. Cột cuối dò cụm “đáp án” hoặc “hướng dẫn chấm” ở nửa sau, có thể bỏ sót bảng, chữ màu hay khóa riêng. Phải đọc đúng bảng trước khi chấm.

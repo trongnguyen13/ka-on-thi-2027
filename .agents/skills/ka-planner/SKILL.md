@@ -58,7 +58,7 @@ Xưng “mình”, gọi học sinh là “em”. Dùng tiếng Việt ngắn g�
 
 ## Lịch có Sử hoặc Địa
 
-Ưu tiên đúng các môn em chọn. Bài khởi động cũ và bảng năm buổi bên dưới chỉ minh họa cho Văn và Anh. Khi kiểm tra cả bốn môn, dùng lần lượt V1, A1, S-T1, D-T1 kèm bảng. Nếu chỉ ôn Sử và Địa, bỏ V1 và A1. Với CAND dùng S-C1 và D-C1 (Địa thuộc CA4). Đọc bài của từng môn ở `../ka-su/references/luyen-nhanh.md` hoặc `../ka-dia/references/luyen-nhanh.md`. Không trộn điểm. Nếu thiếu tệp, tự soạn có nhãn.
+Ưu tiên đúng các môn em chọn. Bài khởi động cũ và bảng năm buổi bên dưới chỉ minh họa cho Văn và Anh. Khi khởi động cả năm môn, dùng lần lượt V1, A1, S-T1, D-T1 kèm bảng và T01.1 của Toán. Nếu chỉ ôn Sử và Địa, bỏ V1 và A1. Với CAND dùng S-C1 và D-C1 (Địa thuộc CA4). Đọc bài của từng môn ở `../ka-su/references/luyen-nhanh.md` hoặc `../ka-dia/references/luyen-nhanh.md`. Không trộn điểm. Nếu thiếu tệp, tự soạn có nhãn.
 
 Ví dụ 30 phút ôn Sử và Địa gồm 5 phút tự nhớ mốc, 8 phút làm một cụm tư liệu, 12 phút tính hai chỉ tiêu và 5 phút chữa. Một tuần bốn môn có thể dành buổi 1 đọc Văn, 2 luyện Anh, 3 so sánh mốc và đọc sử liệu, 4 xử lí bảng và biểu đồ, 5 làm lại hai lỗi thường gặp. Điều chỉnh theo thời gian và ưu tiên thật. Khi có kho, tra mã S hoặc D ở bảng của môn trước khi giao bài.
 
@@ -96,3 +96,7 @@ Ví dụ 30 phút cho Bài 2 gồm 5 phút nhắc lại tác dụng của phép 
 ## KA · Ôn sâu theo trang
 
 Tra mã theo [VA01–VA09 và VH01–VH02](../ka-van/SKILL.md) · [AN01–AN10 và AR01–AR04](../ka-anh/SKILL.md) · [SU01–SU17](../ka-su/SKILL.md) · [DL01–DL27, DL29–DL31, DL33–DL37](../ka-dia/SKILL.md). Mỗi buổi chọn một bài. Lưu mã, số trang em tự báo đã đọc, số câu đạt trên ba, lỗi và ngày ôn lại trong bản chốt buổi. Lên lịch tự ôn sau 1, 3 và 7 ngày, ưu tiên lỗi cũ. Không tự đánh dấu đã đọc chỉ vì trang đã được nhận dạng chữ. Không hứa tự gửi nhắc lịch.
+
+## Khi chấm bài và so sánh kết quả
+
+Với học liệu KA, ưu tiên phòng thi đã cập nhật. Nếu một lượt có nhãn “Chờ duyệt”, giữ bài để xem lại và loại cả lượt khỏi so sánh điểm, nhận xét điểm yếu và lập lịch. Không suy đoán đáp án khi thiếu hình, sai mã hoặc có nhiều cách hiểu. Khi tự chấm, giải trước khi xem khóa và nêu căn cứ. Nếu còn nghi vấn, tách câu khỏi tính điểm và chuyển giáo viên duyệt.

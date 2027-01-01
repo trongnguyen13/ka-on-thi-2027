@@ -87,7 +87,7 @@ Xem một thói quen tạo rác nhựa ở trường. Nêu vấn đề, giải p
 
 **Tự giải thích** · Diễn đạt lại phần sau dấu phẩy bằng một câu bắt đầu với This action.
 
-**Chỗ dễ nhầm** · Tìm và sửa lỗi trong nhận định hoặc câu sau. Always depend of the weather. Depend on the weather. Học động từ cùng giới từ, chẳng hạn rely on và contribute to.
+**Chỗ dễ nhầm** · Tìm và sửa lỗi trong câu sau. Our plans depend of the weather. Our plans depend on the weather. Học động từ cùng giới từ, chẳng hạn rely on và contribute to.
 
 **Cách làm** · Khi đọc thư đề xuất, đánh dấu vấn đề, biện pháp và kết quả dự kiến. Viết báo cáo có một chỉ số kiểm tra trước và sau.
 
@@ -369,7 +369,7 @@ Hướng nghiệp. Ghi nhớ cụm động từ ba từ cùng tân ngữ (119). 
 
 **Thử sức theo ba mức** · Làm lần lượt, giữ ngữ cảnh cả cụm. Tra hướng dẫn chữa cùng mã trong Chua-on-sau-Tieng-Anh.txt (ChatGPT) hoặc chua-on-sau.md (Codex).
 
-1. Complete. I look up ___ my mentor.
+1. Câu 1 đang chờ giáo viên duyệt. Em làm câu 2 và 3.
 2. We came up with a plan. Did we reject or devise it?
 3. Write one CV line about organising a reading club. Use only the facts given.
 
