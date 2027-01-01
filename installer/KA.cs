@@ -32,6 +32,10 @@ public class Package {
     public static string Hash(byte[] bytes) {
         using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(bytes)).Replace("-","").ToLowerInvariant();
     }
+    public static string FileHash(string path) {
+        using(var file=File.OpenRead(path))
+        using(var h=SHA256.Create()) return BitConverter.ToString(h.ComputeHash(file)).Replace("-","").ToLowerInvariant();
+    }
     public static byte[] Read(Stream input, int max) {
         using(var output=new MemoryStream()) {
             var buf=new byte[32768]; int n;
@@ -76,19 +80,32 @@ public class Release {
     public const string Api="https://api.github.com/repos/trongnguyen13/ka-on-thi-2027/releases/latest";
     public string Tag, Digest;
     public static byte[] Download(string address,int max) {
+        using(var output=new MemoryStream()) {
+            DownloadTo(address,max,output);
+            return output.ToArray();
+        }
+    }
+    public static void DownloadTo(string address,int max,Stream output) {
         for(int i=0;i<5;i++) {
             var uri=new Uri(address);
             if(uri.Scheme!="https" || !uri.IsDefaultPort ||
-               !new[]{"api.github.com","github.com","release-assets.githubusercontent.com","objects.githubusercontent.com"}.Contains(uri.Host))
+               !new[]{"api.github.com","github.com","release-assets.githubusercontent.com","objects.githubusercontent.com","raw.githubusercontent.com"}.Contains(uri.Host))
                 throw new InvalidDataException("Địa chỉ cập nhật không hợp lệ.");
             var req=(HttpWebRequest)WebRequest.Create(uri);
-            req.UserAgent="KA-On-Thi-2027";req.Timeout=8500;req.ReadWriteTimeout=8500;
+            req.UserAgent="KA-On-Thi-2027";req.Timeout=20000;req.ReadWriteTimeout=30000;
             req.AllowAutoRedirect=false;
             using(var response=(HttpWebResponse)req.GetResponse()) {
                 int status=(int)response.StatusCode;
                 if(status>=300&&status<400) {address=new Uri(uri,response.Headers["Location"]).AbsoluteUri; continue;}
                 if(status!=200 || response.ContentLength>max)throw new InvalidDataException("Không tải được gói KA.");
-                using(var stream=response.GetResponseStream()) return Package.Read(stream,max);
+                using(var stream=response.GetResponseStream()) {
+                    var buffer=new byte[65536]; int count;
+                    while((count=stream.Read(buffer,0,buffer.Length))>0) {
+                        if((max-=count)<0)throw new InvalidDataException("Tệp tải quá lớn.");
+                        output.Write(buffer,0,count);
+                    }
+                    return;
+                }
             }
         }
         throw new InvalidDataException("Không kết nối được máy chủ phát hành.");
@@ -114,6 +131,53 @@ public class Release {
     }
 }
 
+public class PaperIndex {
+    public const string Name="ChatGPT/De-goc.txt";
+    public readonly string Revision;
+    public readonly Dictionary<string,string> Entries=new Dictionary<string,string>();
+    public PaperIndex(Package pack) {
+        byte[] data;
+        if(!pack.Files.TryGetValue(Name,out data))return; // installed before 3.3
+        var lines=Encoding.ASCII.GetString(data).TrimEnd('\n').Split('\n');
+        if(!Regex.IsMatch(lines[0],@"^[0-9a-f]{40}\z")||lines.Length>5001)
+            throw new InvalidDataException("Mã phiên bản kho đề không hợp lệ.");
+        Revision=lines[0];
+        foreach(string line in lines.Skip(1)) {
+            var m=Regex.Match(line,@"^([0-9a-f]{64})  (De-(?:Toan/M[0-9]{3}B?|(?:Van/V|Anh/A|Su/S|Dia/D)[0-9]{3})\.js)\z");
+            if(!m.Success||Entries.ContainsKey(m.Groups[2].Value))throw new InvalidDataException("Danh mục đề không hợp lệ.");
+            Entries.Add(m.Groups[2].Value,m.Groups[1].Value);
+        }
+        if(Entries.Keys.Select(x=>x.Split('/')[0]).Distinct().Count()!=5)
+            throw new InvalidDataException("Thiếu môn trong danh mục đề.");
+    }
+    public static void Fetch(string address,string dest,int limit) {
+        using(var stream=new FileStream(dest,FileMode.CreateNew,FileAccess.Write))
+            Release.DownloadTo(address,limit,stream);
+    }
+    // Extract only explicitly indexed entries. Every file is verified before any swap.
+    public void Stage(string tag,string stage,List<string> need,Action<string,string,int> fetch) {
+        if(need.Count==0)return;
+        using(var archive=need.Count==Entries.Count ? ColdStart(tag,stage,fetch) : null) {
+            foreach(var name in need) {
+                var dest=Path.Combine(stage,Path.GetFileName(name));
+                if(archive==null) {
+                    fetch("https://raw.githubusercontent.com/trongnguyen13/ka-on-thi-2027/"+Revision+"/"+name,dest,12000000);
+                } else {
+                    var entry=archive.GetEntry(name);
+                    if(entry==null||entry.Length<1||entry.Length>12000000)throw new InvalidDataException("Thiếu hoặc sai tệp "+name);
+                    using(var input=entry.Open())File.WriteAllBytes(dest,Package.Read(input,(int)entry.Length));
+                }
+                if(Package.FileHash(dest)!=Entries[name])throw new InvalidDataException("Sai SHA-256 của "+name);
+            }
+        }
+    }
+    static ZipArchive ColdStart(string tag,string stage,Action<string,string,int> fetch) {
+        string path=Path.Combine(stage,"papers.zip");
+        fetch(Release.Web+"/releases/download/"+tag+"/KA-2027-Offline.zip",path,400000000);
+        return new ZipArchive(File.OpenRead(path),ZipArchiveMode.Read);
+    }
+}
+
 public class Installer {
     public readonly string Root, Skills, Home;
     public string App {get{return Path.Combine(Root,"KA");}}
@@ -134,6 +198,15 @@ public class Installer {
             Project=Package.Names.Any(name=>Directory.Exists(Path.Combine(Skills,name)) ||
                 Directory.Exists(Path.Combine(Home,".codex","skills",name)));
         }
+    }
+    public void UpgradeLauncher(string source) {
+        Guard(Launcher);
+        if(!File.Exists(Launcher)){File.Copy(source,Launcher,false);return;}
+        if(Package.FileHash(Launcher)==Package.FileHash(source))return;
+        string swap=Launcher+"."+Guid.NewGuid().ToString("N");
+        File.Copy(source,swap,false);
+        try{File.Replace(swap,Launcher,swap+".previous");}
+        finally{if(File.Exists(swap))File.Delete(swap);}
     }
     static void Guard(string path) {
         for(string p=path; p!=null; p=Path.GetDirectoryName(p)) {
@@ -164,18 +237,42 @@ public class Installer {
         }
         return map;
     }
+    public Action<string,string,int> FetchPaper=PaperIndex.Fetch;
+    public int PaperCount {get;private set;}
+    public int Downloaded {get;private set;}
+    Package Saved() {
+        var path=Path.Combine(Root,"installed.zip");
+        Guard(path);Guard(Marker);
+        byte[] previous=File.ReadAllBytes(path);
+        if(Package.Hash(previous)!=File.ReadAllLines(Marker)[2])throw new InvalidDataException("Không xác minh được bản cài trước.");
+        return new Package(previous);
+    }
+    public void VerifyPapers() {
+        var saved=Saved();
+        var index=new PaperIndex(saved);
+        if(index.Revision==null)throw new InvalidDataException("Cần nâng cấp bộ cài KA.");
+        foreach(string key in new[]{"Kiem-tra.html",PaperIndex.Name}) {
+            string path=Under(App,key);Guard(path);
+            if(Package.FileHash(path)!=Package.Hash(saved.Files[key]))throw new InvalidDataException("Danh mục đã thay đổi.");
+        }
+        foreach(var entry in index.Entries) {
+            var path=Under(App,entry.Key);Guard(path);
+            if(Package.FileHash(path)!=entry.Value)throw new InvalidDataException("Sai SHA-256 của "+entry.Key);
+        }
+        PaperCount=index.Entries.Count;
+    }
     public void Install(string tag,byte[] zip) {
         Version next=Package.Parse(tag);
-        if(Tag!=null && next<=Package.Parse(Tag))return;
-        var files=Map(new Package(zip));
+        if(Tag!=null && next<Package.Parse(Tag))return;
+        var old=Tag==null?null:Saved();
+        bool repair=tag==Tag;
+        var pack=repair?old:new Package(zip);
+        var index=new PaperIndex(pack);
+        if(index.Revision==null)throw new InvalidDataException("Thiếu danh mục đề.");
+        var previous=old==null?new Dictionary<string,string>():new PaperIndex(old).Entries;
+        var files=Map(pack);
         string saved=Path.Combine(Root,"installed.zip");
-        var prior=new Dictionary<string,byte[]>(StringComparer.OrdinalIgnoreCase);
-        if(Tag!=null) {
-            Guard(saved);
-            var previous=File.ReadAllBytes(saved);
-            if(Package.Hash(previous)!=File.ReadAllLines(Marker)[2]) throw new InvalidDataException("Không xác minh được bản cài trước.");
-            prior=Map(new Package(previous));
-        }
+        var prior=old==null?new Dictionary<string,byte[]>(StringComparer.OrdinalIgnoreCase):Map(old);
         var changes=new List<string>();
         foreach(var path in prior.Keys.Union(files.Keys,StringComparer.OrdinalIgnoreCase)) {
             Guard(path);
@@ -189,18 +286,52 @@ public class Installer {
             changes.Add(path);
         }
         if(Tag==null && (File.Exists(saved)||File.Exists(Launcher)))throw new IOException("Đã có tệp khác trong thư mục cài KA.");
-        files[saved]=zip; changes.Add(saved);
-        files[Marker]=Encoding.UTF8.GetBytes(tag+"\n"+(Project?"project":"user")+"\n"+Package.Hash(zip));changes.Add(Marker);
+        var need=new List<string>();
+        var staged=new Dictionary<string,string>();
+        var id=Guid.NewGuid().ToString("N");
+        var stage=Path.Combine(Root,".papers-"+id);
+        foreach(var name in index.Entries.Keys.Union(previous.Keys)) {
+            var path=Under(App,name);Guard(path);
+            string before,after;
+            previous.TryGetValue(name,out before);
+            index.Entries.TryGetValue(name,out after);
+            string actual=File.Exists(path)?Package.FileHash(path):null;
+            if(actual==after)continue;
+            if(actual!=null&&actual!=before) {
+                if(before==null)throw new IOException("Trùng tệp riêng. KA giữ nguyên "+path);
+                // Preserve local edits to managed papers, including a withdrawn paper.
+                string backup=Under(Root,"Paper-backups/"+id+"/"+name);
+                Guard(backup);
+                if(new FileInfo(path).Length>12000000)throw new IOException("Hãy lưu riêng "+path);
+                files.Add(backup,File.ReadAllBytes(path)); changes.Add(backup);
+            }
+            if(after!=null) {
+                need.Add(name);
+                staged.Add(path,Path.Combine(stage,Path.GetFileName(name)));
+            }
+            changes.Add(path);
+        }
+        if(!repair) {
+            files[saved]=zip; changes.Add(saved);
+            files[Marker]=Encoding.UTF8.GetBytes(tag+"\n"+(Project?"project":"user")+"\n"+Package.Hash(zip));changes.Add(Marker);
+        }
         var undo=new Stack<Action>();
         var leftovers=new List<string>();
         string suffix=".ka-"+Guid.NewGuid().ToString("N");
         bool completed=false;
         try {
+            if(need.Count>0) {
+                Directory.CreateDirectory(stage);
+                index.Stage(tag,stage,need,FetchPaper);
+            }
             foreach(var target in changes) {
                 string file=target, temp=file+suffix, backup=temp+".bak";
                 Directory.CreateDirectory(Path.GetDirectoryName(file));
                 bool existed=File.Exists(file);
-                if(files.ContainsKey(file)) {
+                if(staged.ContainsKey(file)) {
+                    if(existed)File.Replace(staged[file],file,backup);
+                    else File.Move(staged[file],file);
+                } else if(files.ContainsKey(file)) {
                     leftovers.Add(temp);
                     using(var stream=new FileStream(temp,FileMode.CreateNew,FileAccess.Write)) {
                         byte[] b=files[file];stream.Write(b,0,b.Length);stream.Flush(true);
@@ -215,6 +346,7 @@ public class Installer {
                     else File.Move(backup,file);
                 });
             }
+            PaperCount=index.Entries.Count;Downloaded=need.Count;
             Tag=tag;completed=true;
         } catch {
             bool restored=true;
@@ -223,6 +355,7 @@ public class Installer {
             if(!restored)throw new IOException("Không thể phục hồi đủ tệp. Giữ các tệp .bak và đóng ứng dụng đang khóa tệp trước khi kiểm tra lại.");
             throw;
         } finally {
+            try{if(Directory.Exists(stage))Directory.Delete(stage,true);}catch(IOException){}catch(UnauthorizedAccessException){}
             if(completed)foreach(string path in leftovers)try{File.Delete(path);}catch(IOException){}catch(UnauthorizedAccessException){}
         }
     }
@@ -294,7 +427,7 @@ public class Window:Form {
             setup.Root;
         study.Visible=folder.Visible=python.Visible=check.Visible=done;
         start.Text=done?"Làm đề kiểm tra":"Cài đặt "+version;
-        if(!done)status.Text="Khi mở KA, ứng dụng sẽ kiểm tra bản phát hành trên GitHub. Không gửi bài làm. Không cần quyền quản trị.";
+        if(!done)status.Text="Lần đầu tải đủ năm môn từ GitHub (khoảng 138 MB). Lần sau chỉ tải đề thiếu hoặc thay đổi. KA không gửi bài làm.";
         foreach(var b in new[]{start,study,folder,python,check})b.Enabled=!busy;
     }
     void Link(string path) {
@@ -319,7 +452,8 @@ public class Window:Form {
     public static void InstallFromRequest(Installer target,string executable,string desktop) {
         var tag=Encoding.UTF8.GetString(Resource("version")).Trim();
         target.Install(tag,Resource("bank"));
-        if(!File.Exists(target.Launcher))File.Copy(executable,target.Launcher,false);
+        if(target.Tag==tag)target.UpgradeLauncher(executable);
+        target.VerifyPapers();
         Shortcut(desktop,target);
         foreach(string name in Package.Names) {
             var skillPath=target.Project?Path.Combine(target.App,".agents","skills"):target.Skills;
@@ -328,31 +462,33 @@ public class Window:Form {
         if(!File.Exists(Path.Combine(target.App,"Kiem-tra.html")))throw new IOException("Thiếu phòng kiểm tra.");
     }
     void EnsureShortcut() {
-        if(!File.Exists(setup.Launcher))File.Copy(Application.ExecutablePath,setup.Launcher,false);
+        if(Package.Parse(version)>=Package.Parse(setup.Tag))setup.UpgradeLauncher(Application.ExecutablePath);
         try {Shortcut(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory),setup);}
         catch {MessageBox.Show("Không tạo được lối tắt. Hãy mở "+setup.Launcher,Text);}
     }
-    void FirstInstall() {
+    async void FirstInstall() {
         try{
-            busy=true;DrawState();status.Text="Đang cài gói tích hợp…";Refresh();
-            setup.Install(version,Resource("bank"));EnsureShortcut();
+            busy=true;DrawState();status.Text="Đang cài KA và tải kho đề năm môn (khoảng 138 MB)…";
+            await Task.Run(()=>setup.Install(version,Resource("bank")));EnsureShortcut();
+            status.Text="Đã xác minh "+setup.PaperCount+" tệp đề. Có thể học ngoại tuyến.";
         }catch(Exception e){MessageBox.Show(e.Message,Text);}
         finally{busy=false;DrawState();}
-        if(setup.Tag!=null) UpdateKA();
+    }
+    public static void RefreshInstalled(Installer target) {
+        if(target.Tag==null)throw new InvalidDataException("Chưa cài KA.");
+        var latest=Release.Latest();
+        if(Package.Parse(latest.Tag)>Package.Parse(target.Tag))target.Install(latest.Tag,latest.Fetch());
+        else target.Install(target.Tag,null);
     }
     async void UpdateKA(){
         if(busy)return;
         busy=true;DrawState();
-        status.Text="Đang kiểm tra phiên bản trên GitHub…";
+        status.Text="Đang kiểm tra phiên bản và đồng bộ đề năm môn. Lần đầu tải khoảng 138 MB…";
         try{
             string result=await Task.Run(delegate {
                 if(Package.Parse(version)>Package.Parse(setup.Tag))setup.Install(version,Resource("bank"));
-                var latest=Release.Latest();
-                if(Package.Parse(latest.Tag)<=Package.Parse(setup.Tag))
-                    return "Đã có bản mới nhất. Mở biểu tượng KA On thi 2027 trên màn hình nền để tự kiểm tra cập nhật mỗi lần học.";
-                byte[] zip=latest.Fetch();
-                setup.Install(latest.Tag,zip);
-                return "Đã cập nhật lên "+setup.Tag+". Mở lại Codex và trang học để dùng bản mới.";
+                RefreshInstalled(setup);
+                return "KA "+setup.Tag+" · Đã xác minh "+setup.PaperCount+" tệp đề của 5 môn, tải "+setup.Downloaded+" tệp. Có thể học ngoại tuyến.";
             });
             status.Text=result;
         }catch(WebException){
@@ -364,8 +500,8 @@ public class Window:Form {
     }
     [STAThread]
     public static int Main(string[] args) {
-        bool requested=args.Length==1 && args[0]=="--install";
-        if(args.Length>0 && !requested)return 2;
+        bool requested=args.Length==1;
+        if(args.Length>0 && (!requested||!new[]{"--install","--update","--verify","--verify-papers"}.Contains(args[0])))return 2;
         ServicePointManager.SecurityProtocol=SecurityProtocolType.Tls12;
         Application.EnableVisualStyles();
         Application.SetCompatibleTextRenderingDefault(false);
@@ -376,7 +512,9 @@ public class Window:Form {
                 if(!ok){if(!requested)MessageBox.Show("KA đang mở. Hãy quay lại cửa sổ KA hiện tại.","KA Ôn thi 2027");return 3;}
                 var app=new Installer(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                                       Environment.GetFolderPath(Environment.SpecialFolder.UserProfile));
-                if(requested)InstallFromRequest(app,Application.ExecutablePath,Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory));
+                if(requested && (args[0]=="--verify"||args[0]=="--verify-papers"))app.VerifyPapers();
+                else if(requested && args[0]=="--update"){RefreshInstalled(app);app.VerifyPapers();}
+                else if(requested)InstallFromRequest(app,Application.ExecutablePath,Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory));
                 else Application.Run(new Window(app));
                 return 0;
              }catch(Exception e){if(!requested)MessageBox.Show(e.Message,"KA Ôn thi 2027",MessageBoxButtons.OK,MessageBoxIcon.Warning);return 1;}

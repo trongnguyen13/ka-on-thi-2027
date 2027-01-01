@@ -42,9 +42,11 @@ ChatGPT cần [quyền thao tác trên máy](https://help.openai.com/en/articles
 
 ## Cập nhật bộ skill
 
-Nếu máy em có biểu tượng **KA On thi 2027**, hãy kết nối mạng rồi mở biểu tượng đó trên màn hình nền. KA tự kiểm tra và cập nhật học liệu, phòng thi và 7 skill Codex khi có bản mới.
+**Nếu máy đã cài từ bản 3.2.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
 
-Em cũng có thể nhắn **KA, cập nhật** nếu ChatGPT được phép mở ứng dụng trên máy. Khi cập nhật xong, mở lại trang học và Codex nếu đang dùng.
+> KA, nâng bộ cập nhật và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
+
+Bước này nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.3.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
 
 <details>
 <summary>Em đã tải gói riêng hoặc bản ZIP thì cập nhật thế nào?</summary>
@@ -117,7 +119,7 @@ Em vẫn có thể nhắn tên môn và bài muốn ôn. Ví dụ, “Em đang h
 
 ### Làm bài thi thử
 
-**KA 3.2.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ. [Xem các câu và đề đã tạm tách theo môn](Ngan-hang.md).
+**KA 3.3.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ. [Xem các câu và đề đã tạm tách theo môn](Ngan-hang.md).
 
 **Mở phòng thi từ ChatGPT Desktop**
 
@@ -171,7 +173,7 @@ Kho đề KA tự tạo có **3.348 câu và biến thể**. Ví dụ, em chọn
 | Lịch sử | Tìm theo mã KA, trường hoặc mã đề. Kiểm tra thời lượng ở thẻ đề trước khi bắt đầu. |
 | Địa lí | Luyện theo từng phần, giữ mốc thời gian và đơn vị trong bảng. Có thể nhập số thập phân bằng dấu phẩy hoặc dấu chấm. |
 
-**Muốn thi khi mất mạng?** Bản cài thông thường cần mạng khi mở đề mới. [Tải gói ngoại tuyến](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Offline.zip), giải nén toàn bộ rồi mở `Kiem-tra.html`. Giữ cả năm thư mục `De-Toan`, `De-Van`, `De-Anh`, `De-Su` và `De-Dia` cạnh tệp này. [Xem phạm vi kiểm chứng](Ngan-hang.md).
+**Muốn thi khi mất mạng?** Bộ cài đã đồng bộ đủ đề thì em chỉ cần mở phòng thi như cũ. Nếu em dùng ZIP thủ công, [tải gói ngoại tuyến](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Offline.zip), giải nén toàn bộ rồi mở `Kiem-tra.html`. Giữ cả năm thư mục `De-Toan`, `De-Van`, `De-Anh`, `De-Su` và `De-Dia` cạnh tệp này. [Xem phạm vi kiểm chứng](Ngan-hang.md).
 
 
 ### Xem kết quả thi và theo dõi tiến bộ trong ChatGPT

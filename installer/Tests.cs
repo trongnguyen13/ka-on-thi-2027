@@ -16,6 +16,13 @@ public class Tests {
         try {run();}catch(IOException){rejected=true;}catch(InvalidDataException){rejected=true;}
         Check(rejected,title);
     }
+    static void LocalPaper(string url,string dest,int limit) {
+        if(url.EndsWith("/KA-2027-Offline.zip"))File.Copy("output/KA-2027-Offline.zip",dest);
+        else {
+            string name=String.Join("/",url.Split('/').Reverse().Take(2).Reverse());
+            File.Copy(name,dest);
+        }
+    }
     static byte[] Replace(byte[] bytes, string path, string value) {
         using(var mem=new MemoryStream()) {
             mem.Write(bytes,0,bytes.Length);mem.Position=0;
@@ -97,9 +104,39 @@ public class Tests {
             }
             var app=new Installer(local,home);
             var cli=new Installer(Path.Combine(temp,"assist"),Path.Combine(temp,"ka-user"));
+            app.FetchPaper=LocalPaper;
+            if(!args.Contains("live"))cli.FetchPaper=LocalPaper;
             var cliDesktop=Path.Combine(temp,"desk");
             Window.InstallFromRequest(cli,typeof(Tests).Assembly.Location,cliDesktop);
+            Check(cli.PaperCount==516 && cli.Downloaded==516,"cold install verifies every paper");
+            cli.FetchPaper=(u,d,m)=>{throw new IOException("No download expected");};
             Window.InstallFromRequest(cli,typeof(Tests).Assembly.Location,cliDesktop);
+            Check(cli.Downloaded==0,"no duplicate paper downloads");
+            string index=Encoding.ASCII.GetString(payload[PaperIndex.Name]);
+            Reject(()=>new PaperIndex(new Package(Replace(initial,PaperIndex.Name,index.Replace("De-Van/","../")))),"unsafe paper path");
+            string one=Path.Combine(cli.App,"De-Anh","A001.js");
+            File.WriteAllText(one,"local edit");
+            Reject(cli.VerifyPapers,"modified paper detected");
+            Reject(()=>cli.Install(tag,null),"interrupted same-version sync");
+            cli.FetchPaper=(u,d,m)=>File.WriteAllText(d,"wrong");
+            Reject(()=>cli.Install(tag,null),"wrong paper hash");
+            Check(File.ReadAllText(one)=="local edit","existing paper retained on error");
+            cli.FetchPaper=LocalPaper;
+            cli.Install(tag,null);
+            cli.VerifyPapers();
+            Check(cli.Downloaded==1 && File.ReadAllText(Directory.GetFiles(Path.Combine(cli.Root,"Paper-backups"),"A001.js",SearchOption.AllDirectories).Single())=="local edit","one repair with backup");
+            File.Delete(one);
+            cli.Install(tag,null);
+            Check(cli.Downloaded==1 && File.Exists(one),"download only missing paper");
+            string digest=Package.FileHash(one), newer=Package.Hash(Encoding.ASCII.GetBytes("new"));
+            byte[] updated=Replace(initial,PaperIndex.Name,index.Replace(digest,newer));
+            cli.FetchPaper=(u,d,m)=>File.WriteAllText(d,"wrong");
+            Reject(()=>cli.Install("v999.0.0",updated),"reject incomplete upgrade");
+            Check(new Installer(Path.Combine(temp,"assist"),Path.Combine(temp,"ka-user")).Tag==tag && Package.FileHash(one)==digest,"keep previous version on failure");
+            cli.FetchPaper=(u,d,m)=>File.WriteAllBytes(d,Encoding.ASCII.GetBytes("new"));
+            cli.Install("v999.0.0",updated);
+            cli.VerifyPapers();
+            Check(cli.Downloaded==1 && Package.FileHash(one)==newer,"one changed paper across releases");
             Check(File.Exists(cli.Launcher) && File.Exists(Path.Combine(cliDesktop,"KA On thi 2027.lnk")) && Directory.GetDirectories(cli.Skills).Length==7,"assistant install and repeat");
             Check(!app.Project && app.Tag==null,"new user");
             string student=Path.Combine(home,"KA-2027","Bai-kiem-tra","keep.json");
@@ -111,17 +148,28 @@ public class Tests {
             Reject(()=>new Package(Replace(initial,"abc.exe","fake")),"unexpected file");
             Reject(()=>new Release{Digest="invalid"}.Verify(initial),"wrong SHA256");
             Reject(()=>Package.Parse("v1.0.0-beta"),"non-stable version");
-            var old=Replace(Replace(initial,"BAT-DAU.md","previous docs"),file,"---\nname: ka-anh\n---\nold");
+            // Keep secondary rollback tests small. The assistant test above exercises all 516 files.
+            var sample=String.Join("\n",index.Trim().Split('\n').Skip(1).GroupBy(x=>x.Split('/')[0]).Select(group=>group.First()));
+            var small=Replace(initial,PaperIndex.Name,index.Substring(0,41)+sample+"\n");
+            var old=Replace(Replace(small,"BAT-DAU.md","previous docs"),file,"---\nname: ka-anh\n---\nold");
             app.Install("v0.9.0",old);
             var skill=Path.Combine(app.Skills,"ka-anh","SKILL.md");
             Check(Directory.GetDirectories(app.Skills,"ka-*").Length==7&&File.Exists(Path.Combine(app.App,"Kiem-tra.html")),"install 7 skills and app");
             Window.Shortcut(Path.Combine(temp,"shortcut"),app);
             Check(File.Exists(Path.Combine(temp,"shortcut","KA On thi 2027.lnk")),"desktop shortcut");
             var docs=Path.Combine(app.App,"BAT-DAU.md");
+            // Simulate the unmodified lightweight 3.2 layout (no paper index or folders).
+            foreach(string rel in new PaperIndex(new Package(old)).Entries.Keys)File.Delete(Path.Combine(app.App,rel));
+            File.Delete(Path.Combine(app.App,PaperIndex.Name));
+            var legacy=Replace(old,PaperIndex.Name,null);
+            File.WriteAllBytes(Path.Combine(app.Root,"installed.zip"),legacy);
+            File.WriteAllText(Path.Combine(app.Root,"installed.txt"),"v0.9.0\nuser\n"+Package.Hash(legacy));
+            Reject(app.VerifyPapers,"legacy installation requires migration");
             using(var locked=File.Open(docs,FileMode.Open,FileAccess.Read,FileShare.Read)) {
-                Reject(()=>app.Install("v1.0.0",initial),"locked target");
+                Reject(()=>app.Install("v1.0.0",small),"locked target");
             }
             app=new Installer(local,home);
+            app.FetchPaper=LocalPaper;
             Check(app.Tag=="v0.9.0"&&File.ReadAllText(skill).EndsWith("old")&&File.ReadAllText(docs)=="previous docs","rollback after partial write");
             if(args.Contains("live")) {
                 var latest=Release.Latest();
@@ -134,8 +182,10 @@ public class Tests {
                 var real=latest.Fetch();
                 Check(real.SequenceEqual(initial),"download and verify GitHub latest");
                 app.Install(latest.Tag,real);
-            } else app.Install("v1.0.0",initial);
+            } else app.Install("v1.0.0",small);
             Check(app.Tag!="v0.9.0" && !File.ReadAllText(skill).EndsWith("old") && File.ReadAllText(docs)!="previous docs","apply update");
+            app.VerifyPapers();
+            Check(app.Downloaded==app.PaperCount,"legacy installer acquired all five subjects");
             string installed=app.Tag;
             app.Install("v0.9.0",old);
             app.Install(installed,old);
@@ -144,8 +194,9 @@ public class Tests {
             Reject(()=>app.Install("v999.1.2",old),"detect user modification");
             Check(File.ReadAllText(skill)=="student edit" && File.ReadAllText(student)=="private","preserve edits and history");
             var other=new Installer(Path.Combine(temp,"different"),home);
+            other.FetchPaper=LocalPaper;
             Check(other.Project,"existing skills detected");
-            other.Install(installed,initial);
+            other.Install(installed,small);
             Check(File.Exists(Path.Combine(other.App,file)) && File.ReadAllText(skill)=="student edit","project fallback");
             if(args.Contains("screen")) {
                 using(var gui=new Window(new Installer(Path.Combine(temp,"screenshot"),Path.Combine(temp,"demo")))) {

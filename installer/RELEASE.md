@@ -1,17 +1,13 @@
-## KA 3.2.0 · Đề gốc cho cả năm môn
+## KA 3.3.0 · Đồng bộ đề gốc để học ngoại tuyến
 
-Mở **KA On thi 2027** để cập nhật. Trong phần **THPT**, chọn môn và bấm **Làm đề gốc**. Muốn làm bài không cần mạng, tải **KA-2027-Offline.zip** và giải nén toàn bộ.
+**Nếu máy đã cài từ bản 3.2.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
 
-232 trong 260 mã bổ sung có bài để làm. KA giữ riêng 1.056 lượt câu chờ duyệt, không tính vào điểm. Toán giữ nguyên 256 đề và lịch sử đã lưu.
+> KA, nâng bộ cập nhật và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
 
-| Môn | Danh mục | Có thể làm | Lượt câu | Tự chấm | Tự đối chiếu | Chờ duyệt |
-|---|---:|---:|---:|---:|---:|---:|
-| Ngữ văn | 50 | 25 | 350 | 0 | 174 | 176 |
-| Tiếng Anh | 16 | 16 | 575 | 428 | 113 | 34 |
-| Lịch sử | 152 | 149 | 4.256 | 3.775 | 0 | 481 |
-| Địa lí | 42 | 42 | 1.176 | 811 | 0 | 365 |
-| **Tổng** | 260 | 232 | 6.357 | 5.014 | 287 | 1.056 |
+Bước này nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.3.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
 
-Phần Tiếng Anh gồm hai đề kiểm tra, bốn phiếu luyện và mười bài TOEIC Part 5 bổ trợ. Câu tự luận có hướng dẫn sau khi nộp. Lịch sử có thể lọc theo môn và tải qua **KA-de-goc.json**.
+- Đồng bộ 516 tệp đề và bài luyện vào năm thư mục cạnh trang thi. Kiểm tra SHA-256 từng tệp trước khi chuyển phiên bản.
+- Nếu quá trình tải thất bại, giữ bản đang dùng. Mở lại KA khi có mạng để thử tiếp.
+- Giữ nguyên 1.056 lượt câu chờ duyệt của bốn môn và 479 lượt Toán. Phiên bản này chỉ thay đổi phần mềm và hướng dẫn.
 
-[Xem phương pháp kiểm tra bằng AI và các giới hạn](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v3.2.0/Ngan-hang.md).
+[Hướng dẫn cài đặt](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v3.3.0/INSTALL.md) · [Gói ngoại tuyến thủ công](https://github.com/trongnguyen13/ka-on-thi-2027/releases/download/v3.3.0/KA-2027-Offline.zip)

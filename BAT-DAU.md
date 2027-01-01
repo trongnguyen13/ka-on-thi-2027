@@ -1,6 +1,12 @@
 # KA · Ôn Văn, Anh, Sử, Địa và Toán lớp 12 năm 2027
 
-**KA 3.2.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ.
+**KA 3.3.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ.
+
+**Nếu máy đã cài từ bản 3.2.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
+
+> KA, nâng bộ cập nhật và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
+
+Bước này nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.3.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
 
 ## Làm đề gốc theo môn
 
@@ -19,7 +25,7 @@
 | Lịch sử | Tìm theo mã KA, trường hoặc mã đề. Kiểm tra thời lượng ở thẻ đề trước khi bắt đầu. |
 | Địa lí | Luyện theo từng phần, giữ mốc thời gian và đơn vị trong bảng. Có thể nhập số thập phân bằng dấu phẩy hoặc dấu chấm. |
 
-**Muốn thi khi mất mạng?** Bản cài thông thường cần mạng khi mở đề mới. [Tải gói ngoại tuyến](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Offline.zip), giải nén toàn bộ rồi mở `Kiem-tra.html`. Giữ cả năm thư mục `De-Toan`, `De-Van`, `De-Anh`, `De-Su` và `De-Dia` cạnh tệp này. [Xem phạm vi kiểm chứng](Ngan-hang.md).
+**Muốn thi khi mất mạng?** Bộ cài đã đồng bộ đủ đề thì em chỉ cần mở phòng thi như cũ. Nếu em dùng ZIP thủ công, [tải gói ngoại tuyến](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Offline.zip), giải nén toàn bộ rồi mở `Kiem-tra.html`. Giữ cả năm thư mục `De-Toan`, `De-Van`, `De-Anh`, `De-Su` và `De-Dia` cạnh tệp này. [Xem phạm vi kiểm chứng](Ngan-hang.md).
 
 
 ## Học cùng ChatGPT Desktop

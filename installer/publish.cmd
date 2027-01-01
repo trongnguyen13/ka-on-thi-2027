@@ -15,6 +15,7 @@ git ls-files --others --exclude-standard >nul || exit /b 1
 for /f "delims=" %%i in ('git ls-files --others --exclude-standard') do goto dirty
 python -I -B installer\test_originals.py || exit /b 1
 python -I -B installer\test_subjects.py || exit /b 1
+python -I -B installer\paper_index.py || exit /b 1
 call installer\build.cmd %TAG% || exit /b 1
 call installer\test.cmd || exit /b 1
 set "PRIOR="

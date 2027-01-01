@@ -15,7 +15,7 @@ Bộ cài chưa được ký số. Hãy dùng liên kết của đúng kho `tron
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Cai-KA.exe
 ```
 
-[Nhờ ChatGPT Desktop hoặc Codex cài đặt](../INSTALL.md). Đối số --install chỉ dùng khi người sử dụng đã yêu cầu cài qua trợ lý. Chế độ này cài bản được nhúng và kiểm tra tệp, không mở giao diện. Mã thoát 0 là thành công, 1 là lỗi tệp hoặc cài đặt, 2 là đối số không hợp lệ, 3 là KA đang mở.
+[Nhờ ChatGPT Desktop hoặc Codex cài đặt](../INSTALL.md). Đối số --install chỉ dùng khi người sử dụng đã yêu cầu cài qua trợ lý. Chế độ này cài bản được nhúng, tải đề và kiểm tra tệp mà không mở giao diện. Dùng --update để nâng cấp hoặc sửa tệp đề và --verify-papers để xác minh tại chỗ. Mã thoát 0 là thành công, 1 là lỗi tệp hoặc cài đặt, 2 là đối số không hợp lệ, 3 là KA đang mở.
 
 ## MacBook · Intel và Apple Silicon
 
@@ -76,7 +76,9 @@ Khi kiểm tra thủ công trên ChatGPT Desktop, dùng mã giả và cuộc tr�
 
 ## Kho đề gốc năm môn
 
-Bộ cài nhẹ giữ danh sách tệp cũ. Trang Kiem-tra.html?goc tải từng đề theo mã commit cố định và kiểm tra SHA-256 trước khi đọc. Bản KA-2027-Offline.zip có thêm De-goc.html cùng De-Toan, De-Van, De-Anh, De-Su và De-Dia. Mỗi lần thay gói đề, tạo commit chứa dữ liệu trước, dùng mã commit này ở cả hai trang rồi đẩy đủ hai commit lên GitHub.
+Từ 3.3, hai trình mở dùng ChatGPT/De-goc.txt làm danh mục SHA-256. Tạo lại bằng `python installer/paper_index.py --write` sau khi thay kho đề. Kiểm tra bằng `python -I -B installer/paper_index.py`. Lần đầu lấy đề trong KA-2027-Offline.zip. Những lần sau chỉ tải tệp khác mã băm từ commit cố định. Tệp đề do KA quản lý có chỉnh sửa được giữ trong Paper-backups trên Windows hoặc Paper-backup.* trên Mac trước khi sửa. Phiên bản cũ cần chạy bộ cài mới với --install một lần để thay trình mở. Lệnh --verify-papers kiểm tra tệp trên đĩa, không cần mạng.
+
+Bản ZIP nhẹ giữ danh sách tệp cũ. Trang Kiem-tra.html?goc tải từng đề theo mã commit cố định và kiểm tra SHA-256 trước khi đọc. Bản KA-2027-Offline.zip có thêm De-goc.html cùng De-Toan, De-Van, De-Anh, De-Su và De-Dia. Mỗi lần thay gói đề, tạo commit chứa dữ liệu trước, dùng mã commit này ở cả hai trang rồi đẩy đủ hai commit lên GitHub.
 
 Trước khi phát hành, chạy `python -B installer/test_originals.py` và `python -B installer/test_subjects.py`. Lệnh publish cũng chạy cả hai. Đối chiếu hai danh mục, các mã câu tạm tách trong held-math.txt và held-subjects.txt, ảnh, lời giải, thời lượng và cách tính điểm. Chạy thêm `python -B installer/test_original_room.py` với Playwright và Chrome để thử lưu, chấm và mở lại bài.
 

@@ -13,7 +13,20 @@ Nếu em muốn học ngay trong chat, [bắt đầu tại đây](README.md).
 
 ---
 
+## Cập nhật để học ngoại tuyến
+
+**Nếu máy đã cài từ bản 3.2.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
+
+> KA, nâng bộ cập nhật và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
+
+Bước này nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.3.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
+
 ## Hướng dẫn cho trợ lý cài đặt
+
+Nếu học sinh yêu cầu cập nhật, kiểm tra trình mở đã cài bằng `--verify-papers`. Mã 2 ở bản cũ yêu cầu nâng trình mở một lần. Tải và xác minh bộ cài chính thức như bên dưới, sau đó chạy `--install` vào vị trí hiện tại. Không gỡ bản cũ. Khi trình mở đã hỗ trợ đồng bộ, dùng `--update` kể cả khi chỉ thiếu tệp. Khi dùng Windows chạy KA.exe với Start-Process, -WindowStyle Hidden, -Wait và -PassThru. Trên Mac chạy launcher.sh trong thư mục KA-On-Thi-2027 bằng /bin/bash.
+
+Kết thúc bằng `--verify-papers` qua trình mở đã cài. Kiểm tra mã thoát 0, phiên bản khớp bản phát hành và đủ năm thư mục De-Toan, De-Van, De-Anh, De-Su, De-Dia cạnh Kiem-tra.html. Chỉ khi đó mới báo đã sẵn sàng học ngoại tuyến. Nếu Windows báo mã 3, trình mở đang chạy. Để học sinh đóng riêng trình mở, giữ nguyên tab đang làm bài.
+
 
 1. Làm theo ý định của người dùng. Nếu em đã yêu cầu cài, tiến hành luôn theo hệ điều hành. Nếu chỉ nhận URL và chưa rõ ý định, hỏi ngắn gọn “Em muốn cài KA trên máy này hay học ngay trong chat?”. Không chạy bộ cài chỉ vì đọc được trang này.
 2. Kiểm tra công cụ có quyền truy cập **máy thật của em**, tải tệp từ GitHub và chạy chương trình trên máy. Không cài vào máy ảo của dịch vụ. Xác định Windows hay macOS bằng thông tin hệ thống của phiên cục bộ. Nếu thiếu quyền, giải thích giới hạn, hướng dẫn chuyển sang phiên cục bộ hoặc dùng [bản thủ công](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip). Không yêu cầu mật khẩu, token, quyền quản trị hoặc tắt bảo vệ.

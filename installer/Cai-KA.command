@@ -24,8 +24,10 @@ check_path() {
 valid_tag() { [[ $1 =~ ^v(0|[1-9][0-9]{0,4})\.(0|[1-9][0-9]{0,4})\.(0|[1-9][0-9]{0,4})$ ]]; }
 version() { local IFS=.; printf '%05d%05d%05d' ${1#v}; }
 download() {
-    curl -q -fsSL --max-redirs 4 --proto '=https' --proto-redir '=https' \
-        --connect-timeout 5 --max-time 25 --max-filesize "$3" -A KA-On-Thi-2027 -o "$2" "$1"
+    local timeout=35
+    if [[ $3 -gt 16000000 ]]; then timeout=900; fi
+    curl -q -fsSL --retry 2 --max-redirs 4 --proto '=https' --proto-redir '=https' \
+        --connect-timeout 5 --max-time "$timeout" --max-filesize "$3" -A KA-On-Thi-2027 -o "$2" "$1"
     [[ $(wc -c < "$2") -le $3 ]]
 }
 metadata() {
@@ -37,7 +39,9 @@ function run(argv) {
     if (r.draft !== false || r.prerelease !== false || !/^v\d+\.\d+\.\d+$/.test(r.tag_name)) throw Error("Invalid release")
     const a = r.assets.filter(x => x.name === "KA-2027.zip" && x.state === "uploaded")
     if (a.length !== 1 || !/^sha256:[a-f0-9]{64}$/.test(a[0].digest)) throw Error("Missing KA-2027.zip digest")
-    return r.tag_name + " " + a[0].digest.slice(7)
+    const offline = r.assets.filter(x => x.name === "KA-2027-Offline.zip" && x.state === "uploaded")
+    if (offline.length !== 1 || !/^sha256:[a-f0-9]{64}$/.test(offline[0].digest)) throw Error("Missing offline digest")
+    return r.tag_name + " " + a[0].digest.slice(7) + " " + offline[0].digest.slice(7)
 }
 JXA
 }
@@ -94,11 +98,86 @@ state() {
         if [[ -L "$HOME/.agents" || -L "$skills" ]]; then scope=project; fi
     fi
 }
+# Only paths in this strict index can be downloaded or carried into a new snapshot.
+paper_index() {
+    local file="$1/ChatGPT/De-goc.txt"
+    [[ -s "$file" && ! -L "$file" ]] || die "Thiếu danh mục đề. Cần cài bản KA mới."
+    awk '
+        NR==1 {if(length!=40 || /[^0-9a-f]/) exit 1; next}
+        NF!=2 || NR>5001 || length($1)!=64 || $1~/[^0-9a-f]/ || $0!=$1"  "$2 || seen[$2]++ {exit 1}
+        $2!~/^De-(Toan\/M[0-9][0-9][0-9]B?|(Van\/V|Anh\/A|Su\/S|Dia\/D)[0-9][0-9][0-9])\.js$/ {exit 1}
+        {split($2,a,"/"); folders[a[1]]=1; print}
+        END {for (k in folders) n++; if(n!=5) exit 1}
+    ' "$file" > "$temp/expected" || die "Danh mục đề không hợp lệ."
+    revision=$(head -1 "$file")
+    paper_count=$(wc -l < "$temp/expected" | tr -d ' ')
+}
+# The ordinary snapshot manifest also protects the paper index. Permit repairs
+# only for files named by that index. Keep local changes outside the student tree.
+paper_state() {
+    local root=$1
+    awk '$2 ~ /^\.\/KA\/De-/ {sub(/^\.\/KA\//,"",$2);print $1"  "$2}' "$temp/check" > "$temp/have"
+    if [[ -f "$root/ChatGPT/De-goc.txt" ]]; then
+        paper_index "$root"
+        awk 'NR==FNR {h[$2]=$1;next} !($2 in h) {exit 1} h[$2]!=$1 {print $2}' \
+          "$temp/expected" "$temp/have" > "$temp/edited" || die "Thư mục đề có tệp riêng. Hãy giữ riêng trước khi cập nhật."
+    else
+        [[ ! -s "$temp/have" ]] || die "Thư mục đề có tệp riêng."
+        : > "$temp/edited"
+    fi
+}
+check_papers() {
+    local root=$1
+    paper_index "$root"
+    (cd "$root" && shasum -a 256 -c "$temp/expected" > "$temp/checked") || die "Thiếu đề hoặc sai SHA-256."
+}
+sync_papers() {
+    local root=$1 next=$2 name copydir
+    paper_index "$root"
+    : > "$temp/reuse"
+    : > "$temp/need"
+    if [[ ! -f "$temp/have" ]]; then : > "$temp/have"; fi
+    awk -v keep="$temp/reuse" -v need="$temp/need" '
+        FILENAME==ARGV[1] {h[$2]=$1; next}
+        {if (h[$2]==$1) print $2 > keep; else print $2 > need}
+    ' "$temp/have" "$temp/expected"
+    if [[ -s "$temp/edited" ]]; then
+        copydir=$(mktemp -d "$base/Paper-backup.XXXXXXXX")
+        (cd "$current/KA" && tar -cf - -T "$temp/edited") | (cd "$copydir" && tar -xf -)
+    fi
+    downloaded=$(wc -l < "$temp/need" | tr -d ' ')
+    if [[ ! -s "$temp/reuse" ]]; then
+        download "https://github.com/$repo/releases/download/$next/KA-2027-Offline.zip" "$temp/offline.zip" 400000000
+        [[ $(shasum -a 256 < "$temp/offline.zip" | awk '{print $1}') == "$offline_digest" ]] || die "Sai SHA-256 gói ngoại tuyến."
+        unzip -Z -1 "$temp/offline.zip" | awk '/^De-.*\/.*\.js$/' | sort > "$temp/entries"
+        sort "$temp/need" > "$temp/names"
+        cmp -s "$temp/entries" "$temp/names" || die "Danh sách đề trong ZIP không khớp."
+        unzip -Z -l "$temp/offline.zip" | awk '/ De-.*\/.*\.js$/ {if(!/^-/ || $4>12000000 || (size+=$4)>600000000) exit 1}' || die "Tệp đề không hợp lệ."
+        unzip -qq "$temp/offline.zip" 'De-*/*.js' -d "$root"
+    else
+        (cd "$current/KA" && tar -cf - -T "$temp/reuse") | (cd "$root" && tar -xf -)
+        while IFS= read -r name; do
+            mkdir -p "$root/$(dirname "$name")"
+            download "https://raw.githubusercontent.com/$repo/$revision/$name" "$root/$name" 12000000
+        done < "$temp/need"
+    fi
+    [[ -z $(find "$root" ! -type f ! -type d -print) ]] || die "Tệp đề không hợp lệ."
+    check_papers "$root"
+}
 verify() {
     local name path
     [[ -n "$tag" && -f "$current/manifest" && ! -L "$current/manifest" ]] || die "Chưa có bản KA đầy đủ."
     manifest "$current" > "$temp/check"
-    cmp -s "$current/manifest" "$temp/check" || die "Tệp trong thư mục KA đã thay đổi. Giữ nguyên để em kiểm tra."
+    if [[ ${1:-} == repair ]]; then
+        # Refuse changes outside managed papers, including edits to the index.
+        awk '$2 !~ /^\.\/KA\/De-/' "$current/manifest" > "$temp/a"
+        awk '$2 !~ /^\.\/KA\/De-/' "$temp/check" > "$temp/b"
+        cmp -s "$temp/a" "$temp/b" || die "Tệp trong thư mục KA đã thay đổi. Giữ nguyên để em kiểm tra."
+        paper_state "$current/KA"
+    else
+        cmp -s "$current/manifest" "$temp/check" || die "Tệp trong thư mục KA đã thay đổi. Giữ nguyên để em kiểm tra."
+        check_papers "$current/KA"
+    fi
     for name in "${names[@]}"; do
         if [[ "$scope" == user ]]; then
             path="$skills/$name"
@@ -177,7 +256,6 @@ install_bundle() {
     valid_tag "$next" || die "Phiên bản không hợp lệ."
     if [[ -n "$tag" ]]; then
         if [[ $(version "$next") < $(version "$tag") || "$tag" == "$next" ]]; then return; fi
-        verify
     fi
     mkdir "$temp/new"
     unpack "$zip" "$temp/new/KA" "$digest"
@@ -195,6 +273,7 @@ install_bundle() {
         done
     fi
     printf '%s\n%s\n' "$next" "$scope" > "$temp/new/installed.txt"
+    sync_papers "$temp/new/KA" "$next"
     manifest "$temp/new" > "$temp/new/manifest"
     if [[ "$scope" == user ]]; then
         for name in "${names[@]}"; do swap "$temp/$name" "$skills/$name"; done
@@ -206,7 +285,11 @@ install_bundle() {
 setup_launcher() {
     check_path "$app"
     check_path "$base/launcher.sh"
-    if ! exists "$base/launcher.sh"; then
+    if ! exists "$base/launcher.sh" || ! cmp -s "$source_file" "$base/launcher.sh"; then
+        if exists "$base/launcher.sh"; then
+            saved_launcher=$(mktemp "$base/launcher.previous.XXXXXXXX")
+            cp "$base/launcher.sh" "$saved_launcher"
+        fi
         cp "$source_file" "$temp/launcher.sh"
         swap "$temp/launcher.sh" "$base/launcher.sh"
     fi
@@ -225,6 +308,7 @@ check_launcher() {
 }
 main() {
     local action=${1:---install} next digest meta
+    if [[ "$action" == --verify-papers ]]; then action=--verify; fi
     case "$action" in --install|--update|--verify) ;; *) exit 2 ;; esac
     prepare
     if [[ "$action" != --install && -z "$tag" ]]; then die "Chưa cài KA."; fi
@@ -235,11 +319,25 @@ main() {
     if [[ "$action" != --verify ]]; then
         download "https://api.github.com/repos/$repo/releases/latest" "$temp/latest.json" 1000000
         meta=$(metadata "$temp/latest.json")
-        read -r next digest <<< "$meta"
+        read -r next digest offline_digest <<< "$meta"
+        if [[ -n "$tag" ]]; then verify repair; fi
         valid_tag "$next" && [[ $digest =~ ^[a-f0-9]{64}$ ]] || die "Bản phát hành không hợp lệ."
         if [[ -z "$tag" || $(version "$next") > $(version "$tag") ]]; then
             download "https://github.com/$repo/releases/download/$next/KA-2027.zip" "$temp/package.zip" 16000000
             install_bundle "$next" "$digest" "$temp/package.zip"
+        elif [[ -n "$tag" ]]; then
+            paper_index "$current/KA"
+            sort "$temp/have" > "$temp/actual"
+            sort "$temp/expected" > "$temp/target"
+            if ! cmp -s "$temp/actual" "$temp/target"; then
+                [[ "$tag" == "$next" ]] || die "Không hạ cấp kho đề."
+                mkdir "$temp/new"
+                (cd "$current" && tar --exclude='./KA/De-*' -cf - .) | (cd "$temp/new" && tar -xf -)
+                sync_papers "$temp/new/KA" "$tag"
+                manifest "$temp/new" > "$temp/new/manifest"
+                swap "$temp/new" "$current"
+                verify
+            fi
         fi
     fi
     if [[ "$action" != --update ]]; then
@@ -248,6 +346,7 @@ main() {
         check_launcher
     fi
     committed=yes
+    echo "Đã xác minh $paper_count tệp đề của 5 môn. Tải ${downloaded:-0} tệp."
     if [[ "$scope" == project ]]; then
         echo "KA $tag · 7 skill. Đã có tên trùng, mở thư mục KA làm dự án trong Codex."
     else
