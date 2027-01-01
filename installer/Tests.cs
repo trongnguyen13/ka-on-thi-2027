@@ -149,7 +149,7 @@ public class Tests {
             Reject(()=>new Release{Digest="invalid"}.Verify(initial),"wrong SHA256");
             Reject(()=>Package.Parse("v1.0.0-beta"),"non-stable version");
             // Keep secondary rollback tests small. The assistant test above exercises all 516 files.
-            var sample=String.Join("\n",index.Trim().Split('\n').Skip(1).GroupBy(x=>x.Split('/')[0]).Select(group=>group.First()));
+            var sample=String.Join("\n",index.Trim().Split('\n').Skip(1).GroupBy(x=>x.Substring(66).Split('/')[0]).Select(group=>group.First()));
             var small=Replace(initial,PaperIndex.Name,index.Substring(0,41)+sample+"\n");
             var old=Replace(Replace(small,"BAT-DAU.md","previous docs"),file,"---\nname: ka-anh\n---\nold");
             app.Install("v0.9.0",old);
