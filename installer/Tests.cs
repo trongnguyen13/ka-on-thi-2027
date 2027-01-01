@@ -121,7 +121,8 @@ public class Tests {
             if(!args.Contains("live"))cli.FetchPaper=LocalPaper;
             var cliDesktop=Path.Combine(temp,"desk");
             Window.InstallFromRequest(cli,typeof(Tests).Assembly.Location,cliDesktop);
-            Check(cli.PaperCount==516 && cli.Downloaded==516,"cold install verifies every paper");
+            int expectedPapers=new PaperIndex(new Package(initial)).Entries.Count;
+            Check(expectedPapers>0 && cli.PaperCount==expectedPapers && cli.Downloaded==expectedPapers,"cold install verifies every paper");
             cli.FetchPaper=(u,d,m)=>{throw new IOException("No download expected");};
             Window.InstallFromRequest(cli,typeof(Tests).Assembly.Location,cliDesktop);
             Check(cli.Downloaded==0,"no duplicate paper downloads");
@@ -176,7 +177,7 @@ public class Tests {
             Reject(()=>new Package(Replace(initial,"abc.exe","fake")),"unexpected file");
             Reject(()=>new Release{Digest="invalid"}.Verify(initial),"wrong SHA256");
             Reject(()=>Package.Parse("v1.0.0-beta"),"non-stable version");
-            // Keep secondary rollback tests small. The assistant test above exercises all 516 files.
+            // Keep secondary rollback tests small. The assistant test above exercises every paper.
             var sample=String.Join("\n",index.Trim().Split('\n').Skip(1).GroupBy(x=>x.Substring(66).Split('/')[0]).Select(group=>group.First()));
             var small=Replace(initial,PaperIndex.Name,index.Substring(0,41)+sample+"\n");
             var old=Replace(Replace(small,"BAT-DAU.md","previous docs"),file,"---\nname: ka-anh\n---\nold");

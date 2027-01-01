@@ -24,14 +24,32 @@ Mục **Ngoại tuyến** hiển thị 10 ký tự đầu của mã commit đang
 Mỗi lần đẩy lên `main`, [KA iPad](https://github.com/trongnguyen13/ka-on-thi-2027/actions/workflows/ka-ipad.yml) kiểm tra học liệu, dựng trang và kiểm thử ngoại tuyến trên Chromium và WebKit. Nếu bước dựng hoặc kiểm thử lỗi, GitHub giữ nguyên trang đang hoạt động. Chọn lượt chạy để xem lỗi, sửa trên `main` hoặc dùng **Run workflow** để chạy lại khi cần. GitHub Pages dùng nguồn **GitHub Actions**. Nhánh `gh-pages` lưu bản cũ và không còn là nguồn phát hành.
 
 - Khi sửa gia sư, cập nhật `.agents/skills/ka-*/SKILL.md` và tài liệu Markdown trong `references/`. Hộp **Học cùng ChatGPT** lấy từng bài từ tiêu đề dạng `### T01 · …` trong `kho-kien-thuc.md`. Tệp **Kho ChatGPT** tổng hợp các tệp văn bản trong `ChatGPT/`. Nội dung trang **Góc tự học** và đề tự tạo vẫn lấy từ hai tệp HTML tương ứng.
-- Khi thêm hoặc sửa đề gốc, đưa tệp `De-*/<mã>.js` và danh mục khớp trong cả `De-goc.html` và `Kiem-tra.html` lên cùng đợt. Giữ đúng mã đề, phiên bản, số câu và SHA-256. Tệp thiếu, thừa hoặc lệch mã kiểm tra sẽ chặn bản phát hành. Cập nhật chỉ mục máy tính theo [hướng dẫn bộ cài](../installer/README.md).
+- Khi thêm hoặc sửa đề gốc, chỉ cần cập nhật tệp đề theo hướng dẫn bên dưới.
 - Chỉ thư mục `output/ka-web` được đưa lên Pages. Không cần đẩy thư mục `output`, cài token cá nhân hoặc tạo bản phát hành GitHub Release.
+
+## Thêm hoặc sửa đề
+
+Trên GitHub, mở thư mục môn và sửa tệp hiện có hoặc dùng **Add file → Upload files**. Lưu thay đổi vào `main` hoặc hợp nhất pull request vào `main`. Mỗi tệp dùng cấu trúc KA như các tệp cùng môn, bắt đầu bằng `window.KA_PAPER=`, theo sau là một đối tượng JSON và dấu chấm phẩy. Không đưa mã chạy khác vào tệp.
+
+| Môn | Thư mục | Ví dụ tên tệp | Giá trị id |
+|---|---|---|---|
+| Toán | De-Toan | M301.js | M301 |
+| Ngữ văn | De-Van | V101.js | V101 |
+| Tiếng Anh | De-Anh | A201.js | A201 |
+| Lịch sử | De-Su | S201.js | S201 |
+| Địa lí | De-Dia | D101.js | D101 |
+
+Mã gồm chữ cái của môn và ba chữ số. Toán còn nhận hậu tố B. Dùng mã chưa có cho đề mới. Để sửa đáp án hoặc lời giải, giữ nguyên mã đề và mã câu. Đặt `title` và `minutes` trong tệp để đổi tên và thời lượng. Với đề thiếu tên, KA giữ tên cũ hoặc đặt tên theo môn và mã. Tệp Word, PDF và ảnh rời cần chuyển thành đề KA trước. Quy trình không tự xóa đề cũ hoặc tự kiểm chứng độ chính xác chuyên môn của đáp án.
+
+Sau khi kiểm thử thành công, GitHub Actions tự ghi [danh mục tra cứu](../Danh-muc-de.md), hai danh mục trong HTML, chỉ mục `ChatGPT/De-goc.txt` và danh sách câu chờ duyệt vào `main` nếu có thay đổi. Mã bản web là mã commit chứa đề trước bước ghi tự động. Nếu dùng Git trên máy, lấy commit của bot bằng `git pull --ff-only` khi nhánh cục bộ còn sạch trước lần sửa tiếp theo. Bộ cài máy tính đã phát hành vẫn giữ phiên bản cũ cho đến lần đóng gói tiếp theo.
 
 ## Kiểm tra ở máy phát triển
 
 Từ thư mục gốc của kho, dùng Python 3.10 trở lên để dựng trang. Bộ kiểm thử dùng Playwright cho Python với Chromium và WebKit.
 
 ```powershell
+python -X utf8 pwa/test_catalog.py
+python -X utf8 pwa/catalog.py
 python -X utf8 pwa/build.py --zip
 python -X utf8 pwa/test_web.py
 python -X utf8 pwa/test_update.py

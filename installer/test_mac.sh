@@ -66,7 +66,7 @@ osadecompile "$base/KA On thi 2027.app" | grep -q -- '--update'
 echo 'PASS native app, shortcut, repeat installation and eight skills'
 study="$base/current/KA"
 test "$(cat "$sandbox/traffic")" = full
-test "$(find "$study" -name '*.js' | wc -l)" -eq 516
+test "$(find "$study" -name '*.js' | wc -l)" -eq "$(awk 'END {print NR-1}' ChatGPT/De-goc.txt)"
 echo custom > "$study/De-Anh/A001.js"
 touch "$sandbox/bad"
 reject --update

@@ -12,6 +12,7 @@ ROOT = HERE.parent
 OUT = ROOT / "output/ka-web"
 sys.path.insert(0, str(ROOT / "installer"))
 from paper_index import index, FOLDERS
+from catalog import packet as read_packet
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
@@ -149,9 +150,9 @@ def build():
     packs = {key: [] for key in FOLDERS}
     for name, digest in sorted(papers.items()):
         data = (ROOT / name).read_bytes()
-        if sha(data) != digest or not data.startswith(b'window.KA_PAPER=') or not data.endswith(b';\n'):
+        if sha(data) != digest:
             raise ValueError(name)
-        packet = json.loads(data[len(b'window.KA_PAPER='):-2])
+        packet = read_packet(data)
         meta = metadata[Path(name).stem]
         if (packet['id'] != meta['id'] or len(packet['qs']) != meta['count']
                 or packet['edition'] != meta.get('edition',29)):

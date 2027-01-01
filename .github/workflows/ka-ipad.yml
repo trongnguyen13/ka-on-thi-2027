@@ -12,15 +12,31 @@ concurrency:
   group: ka-ipad-pages
   cancel-in-progress: false
 
+env:
+  CATALOG_PATHS: De-goc.html Kiem-tra.html ChatGPT/De-goc.txt installer/held-math.txt installer/held-subjects.txt Danh-muc-de.md
+
 jobs:
   build:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    outputs:
+      tree: ${{ steps.catalog.outputs.tree }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Rebuild and verify paper catalogs
+        id: catalog
+        run: |
+          python3 pwa/test_catalog.py
+          python3 pwa/catalog.py --write
+          python3 installer/paper_index.py
+          git add -- $CATALOG_PATHS
+          if ! git diff --cached --quiet; then
+            echo "tree=$(git write-tree)" >> "$GITHUB_OUTPUT"
+            git diff --cached --stat
+          fi
       - name: Validate catalogs, papers and tutor materials
         run: python3 pwa/build.py
       - name: Install test browsers
@@ -39,8 +55,40 @@ jobs:
         with:
           path: output/ka-web
 
-  deploy:
+  catalog:
     needs: build
+    if: needs.build.outputs.tree != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      head: ${{ steps.sync.outputs.head }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Commit only the tested catalog files
+        id: sync
+        env:
+          EXPECTED_TREE: ${{ needs.build.outputs.tree }}
+        run: |
+          if [ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]; then
+            echo "A newer push will rebuild the catalogs."
+            exit 0
+          fi
+          python3 pwa/catalog.py --write
+          git add -- $CATALOG_PATHS
+          test "$(git write-tree)" = "$EXPECTED_TREE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "KA · Đồng bộ danh mục đề từ ${GITHUB_SHA:0:10}"
+          git push origin HEAD:refs/heads/main
+          echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: [build, catalog]
+    if: >-
+      !cancelled() && needs.build.result == 'success' &&
+      (needs.catalog.result == 'skipped' || needs.catalog.result == 'success')
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
@@ -55,9 +103,10 @@ jobs:
         id: head
         env:
           GH_TOKEN: ${{ github.token }}
+          EXPECTED_HEAD: ${{ needs.catalog.outputs.head || github.sha }}
         run: |
           head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
-          if [ "$head" = "$GITHUB_SHA" ]; then echo "publish=true" >> "$GITHUB_OUTPUT"; fi
+          if [ "$head" = "$EXPECTED_HEAD" ]; then echo "publish=true" >> "$GITHUB_OUTPUT"; fi
       - name: Publish KA
         id: deployment
         if: steps.head.outputs.publish == 'true'

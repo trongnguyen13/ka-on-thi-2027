@@ -102,11 +102,19 @@ def check(engine):
         print(engine.name,'offline study + timed exam saved',flush=True)
         visit('De-goc.html#A')
         expect(page.locator('#person')).to_have_value('KA-IPAD')
-        page.tap('[data-code=A001]')
+        code = page.evaluate("""async () => {
+          for (const p of catalog.filter(p => p.id.startsWith('A') && p.graded)) {
+            if ((await loadPaper(p.id)).qs.some(q => q.type === 'mc')) return p.id;
+          }
+        }""")
+        assert code, 'No English multiple choice paper available'
+        page.fill('#search',code)
+        page.tap(f'[data-code="{code}"]')
         page.locator('[data-val]').first.tap()
         page.tap('#back')
         page.reload()
-        page.tap('[data-code=A001]')
+        page.fill('#search',code)
+        page.tap(f'[data-code="{code}"]')
         expect(page.locator('[data-val][aria-pressed=true]').first).to_be_visible()
         shot('original')
         page.tap('#finish')
