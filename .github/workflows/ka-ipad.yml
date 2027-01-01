@@ -1,0 +1,64 @@
+name: KA iPad
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ka-ipad-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate catalogs, papers and tutor materials
+        run: python3 pwa/build.py
+      - name: Install test browsers
+        run: |
+          python3 -m venv "$RUNNER_TEMP/ka-tests"
+          source "$RUNNER_TEMP/ka-tests/bin/activate"
+          python -m pip install playwright==1.58.0
+          python -m playwright install --with-deps chromium webkit
+          echo "$VIRTUAL_ENV/bin" >> "$GITHUB_PATH"
+      - name: Test offline downloads, exams and upgrades
+        run: |
+          KA_FULL_TEST=yes python pwa/test_web.py local chromium
+          python pwa/test_web.py local webkit
+          python pwa/test_update.py
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: output/ka-web
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check that this commit is still current
+        id: head
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          if [ "$head" = "$GITHUB_SHA" ]; then echo "publish=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Publish KA
+        id: deployment
+        if: steps.head.outputs.publish == 'true'
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

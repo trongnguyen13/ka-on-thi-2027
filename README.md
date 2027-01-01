@@ -6,6 +6,8 @@
 
 ## Cài đặt mới
 
+**iPad** · Mở [KA Ôn thi 2027](https://trongnguyen13.github.io/ka-on-thi-2027/) trong Safari, chọn **Chia sẻ → Thêm vào Màn hình chính**. Mở biểu tượng KA khi có mạng rồi chọn **Ngoại tuyến** để tải đề. [Hướng dẫn iPad và cập nhật tự động](pwa/README.md).
+
 Muốn **thi thử có tính giờ và lưu điểm** trên Windows hoặc MacBook? Em làm theo các bước dưới đây. Nếu chỉ muốn ôn bài trong ChatGPT, [bắt đầu học ngay](#hướng-dẫn).
 
 Bộ cài từ 3.4.0 cài đủ **8 skill cho Codex**, gồm cả `$ka-toan`. ChatGPT cần quyền thực hiện thao tác trên máy của em.
