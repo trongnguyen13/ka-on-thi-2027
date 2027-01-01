@@ -10,3 +10,7 @@
 *.command text eol=lf
 *.yml text eol=lf
 De-Toan/*.js -text -diff
+De-Van/*.js -text -diff
+De-Anh/*.js -text -diff
+De-Su/*.js -text -diff
+De-Dia/*.js -text -diff
