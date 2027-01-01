@@ -18,7 +18,7 @@ https://github.com/trongnguyen13/ka-on-thi-2027
 
 ## Toán 12 cả hai tập trong chat
 
-Chọn **9** sau khi mở menu hoặc gửi `$ka-assistant Em muốn ôn T09 về tứ phân vị, đợi em trả lời rồi chữa.` [Hướng dẫn Toán](ChatGPT/Toan-12.txt) · [19 bài và 57 câu luyện](ChatGPT/Kho-Toan.txt) · [Chữa sau khi làm](ChatGPT/Chua/Chua-Toan.txt). Muốn thi thử, mở **Làm đề kiểm tra → Tốt nghiệp THPT → Toán**, nhập mã học sinh rồi bấm **Bắt đầu làm bài**. Đề kiểm tra cả hai tập. Dùng cùng mã khi học tiếp.
+Chọn **9** sau khi mở menu hoặc gửi `$ka-assistant Em muốn ôn T09 về tứ phân vị, đợi em trả lời rồi chữa.` [Hướng dẫn Toán](ChatGPT/Toan-12.txt) · [19 bài, 101 câu và cụm câu luyện](ChatGPT/Kho-Toan.txt) · [Chữa sau khi làm](ChatGPT/Chua/Chua-Toan.txt). Muốn thi thử, mở **Làm đề kiểm tra → Tốt nghiệp THPT → Toán**, nhập mã học sinh rồi bấm **Bắt đầu làm bài**. Đề kiểm tra cả hai tập. Dùng cùng mã khi học tiếp.
 
 ## Kho kiến thức KA 2.0 · Văn, Anh, Sử, Địa
 

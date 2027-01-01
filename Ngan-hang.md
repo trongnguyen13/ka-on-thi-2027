@@ -9,7 +9,7 @@
 
 | Môn | Đơn vị bổ sung | Cách dùng |
 |---|---|---|
-| Toán THPT | 19 dạng chọn một đáp án, 9 dạng đúng/sai, 16 dạng trả lời ngắn, mỗi dạng có 24 bộ dữ kiện | KA tự soạn theo [Tập một](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-mot.4701677790) và [Tập hai](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-hai.4701686488). Đảo phương án hoặc đổi phát biểu cùng dữ kiện vẫn tính là một câu đã gặp. |
+| Toán THPT | 1.496 câu chọn một đáp án, 563 cụm đúng/sai và 1.289 câu trả lời ngắn (tính cả biến thể) | KA tự soạn theo [Tập một](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-mot.4701677790) và [Tập hai](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-hai.4701686488). Đảo phương án hoặc đổi phát biểu cùng dữ kiện vẫn tính là một câu đã gặp. |
 | Ngữ văn | 46 bộ đề × 7 câu, 25 chủ đề nghị luận bổ sung | Giữ bài đọc, nhiệm vụ viết và căn cứ chấm cùng đề. Bài viết được xếp đoạn 2 điểm trước, bài 4 điểm sau. Đề 33 có thứ tự gốc ngược lại. Câu viết thiếu dung lượng được bổ sung chỉ dẫn. Phần Văn Bộ Công an dùng tình huống tự soạn. |
 | Tiếng Anh | 80 câu hoàn thành câu, 19 bài đọc với 206 câu để chọn, 22 bài điền từ, 11 bài điền câu, 60 bài sắp xếp, 19 câu âm và trọng âm | 7 bài đọc phỏng theo buổi 23–24. 12 bài đọc khác do KA soạn. Các nhóm bài cùng dạng có thể dùng chung cấu trúc. |
 | Lịch sử | 1.487 câu chọn một và 130 cụm đúng sai | Có câu từ 118 tệp DOCX. Bổ sung 2 câu hoặc cụm theo diễn biến mở rộng ASEAN. |
@@ -32,6 +32,10 @@ Khi tìm tài liệu trên Internet, KA chỉ chọn học liệu lớp 12 do NX
 ## Đối chiếu chương trình và nguồn công khai
 
 - [Bộ GD&ĐT công bố định dạng tham khảo từ 2025](https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html) và [Học viện Cảnh sát nhân dân giới thiệu các phần thi năm 2026](https://hvcsnd.bocongan.gov.vn/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cong-an-nhan-dan-nam-2026-13996) là căn cứ giữ cấu trúc luyện. Thời gian 180 phút áp dụng cho toàn bài Bộ Công an. Với Bộ Công an, KA chỉ luyện từng phần của bốn môn.
+
+**Kho Toán v2.6.0** · 3.348 câu và biến thể gồm 1.056 biến thể đã có, 44 bài từ kho luyện và 2.248 câu được KA biên soạn theo dữ kiện hoặc dạng toán trong bộ đề tham khảo. Các mã như M002 I.3 chỉ tệp, phần và câu dùng để tham khảo. Dữ kiện hoặc yêu cầu có thể thay đổi nên hãy xem lời giải của chính đề đang làm. Mã TL05 trong phòng thi dùng đơn vị triệu đồng và TL09 yêu cầu làm tròn đến hàng phần mười để vừa ô trả lời.
+
+Ở mục **Em muốn ôn kỹ bài nào?**, em chọn một bài hoặc để KA ưu tiên phần còn yếu. Mỗi đề dùng nhiều dạng, hạn chế dùng lại cùng dữ kiện và tránh lặp nguyên câu đã làm. Khi hết câu mới ở một dạng, hãy xem nhãn ôn lại sau khi nộp.
 
 **Toán THPT** · Đề có 90 phút, 22 câu, 10 điểm. Phần I có 12 câu chọn một đáp án, mỗi câu 0,25 điểm. Phần II có 4 cụm đúng/sai, mỗi cụm đúng 0, 1, 2, 3, 4 ý tương ứng được 0, 0,1, 0,25, 0,5, 1 điểm. Phần III có 6 câu trả lời ngắn, mỗi câu 0,5 điểm. Nhập số bằng dấu phẩy hoặc chấm thập phân. Đề được chấm khi nộp hoặc hết giờ, lưu theo mã học sinh. Dùng lại mã và cách mở để xem tiến bộ. Đề ôn lớp 12 dựa vào [đề minh họa của Bộ GDĐT](https://xaydungchinhsach.chinhphu.vn/de-thi-minh-hoa-mon-toan-tot-nghiep-thpt-tu-nam-2025-119231229180528163.htm) và [cách chấm](https://xaydungchinhsach.chinhphu.vn/cau-truc-de-thi-tot-nghiep-thpt-tu-nam-2025-119240308200554932.htm). KA chủ động trải đều các chương và ưu tiên chủ đề còn yếu. Phân bổ chủ đề này do KA chọn. Cần đối chiếu lại khi có hướng dẫn năm 2027.
 - **Web-D** · [Thông tư 17/2025/TT-BGDĐT, phụ lục môn Địa lí THPT](https://congbao.chinhphu.vn/tai-ve-van-ban-so-17-2025-tt-bgddt-46255-59050?format=pdf). Xét Nam Trung Bộ trên cả địa bàn ven biển và cao nguyên, cập nhật Bắc Trung Bộ và Đồng bằng sông Hồng. Bỏ chủ đề phát triển các vùng kinh tế trọng điểm khỏi đề mới. Mã SGK cũ vẫn dùng để tìm trang theo sách đã cung cấp.

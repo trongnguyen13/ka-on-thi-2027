@@ -143,8 +143,10 @@ KA ưu tiên câu chưa gặp và phần em hay sai. Khi luyện nhiều, em có
 <details>
 <summary>Xem cách thi thử Toán THPT trong 90 phút</summary>
 
+Phòng thi có **3.348 câu và biến thể**. Ví dụ, em chọn **T09** để ôn tứ phân vị. KA vẫn ra đề đủ các chương. Em có thể nhắn trong ChatGPT “KA, mở đề thi thử Toán ưu tiên T09 cho em”. [Xem cách KA chọn câu](Ngan-hang.md).
+
 1. Mở **KA On thi 2027 → Làm đề kiểm tra** hoặc mở tệp `Kiem-tra.html` đã giải nén. Chọn **Tốt nghiệp THPT → Toán**.
-2. Nhập mã học sinh, bấm **Bắt đầu làm bài**. Em có **90 phút** kể cả khi đóng trang. Dùng cùng mã, trình duyệt và cách mở để tiếp tục bài đang làm.
+2. Nhập mã học sinh. Ở **Em muốn ôn kỹ bài nào?**, chọn một bài hoặc để KA tự chọn theo kết quả gần đây. Bấm **Bắt đầu làm bài**. Em có **90 phút** kể cả khi đóng trang. Dùng cùng mã, trình duyệt và cách mở để tiếp tục bài đang làm.
 3. Chọn A–D cho 12 câu phần I, đánh dấu từng ý trong 4 câu đúng/sai phần II và nhập số cho 6 câu phần III. Có thể nhập `12,5` hoặc `12.5`.
 4. Khi nộp hoặc hết giờ, KA chấm theo thang 10 (3 + 4 + 3 điểm). Kéo xuống xem lời giải. Trong **Lịch sử**, lọc **THPT · Toán** để xem điểm từng lượt hoặc làm lại dạng còn yếu.
 
@@ -205,7 +207,7 @@ Khi em mở trực tiếp tệp HTML, lịch sử được lưu trong trình duy
 
 Trong Codex, nhắn `$ka-assistant Em muốn ôn công thức Bayes, hỏi em từng câu.` Hoặc chọn **9** khi KA hiện danh sách. Trong ChatGPT, dùng [gói gia sư](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) hoặc gửi [hướng dẫn Toán](ChatGPT/Toan-12.txt) cùng [kho Toán](ChatGPT/Kho-Toan.txt). [Xem phần chữa](ChatGPT/Chua/Chua-Toan.txt) sau khi tự làm.
 
-Kho Toán có **19 bài và 57 câu luyện** trong chat.
+Kho Toán có **19 bài, 101 câu và cụm câu luyện** trong chat. Em có thể nhắn “KA, cho em làm TN09 về tứ phân vị, đợi em trả lời rồi chữa” hoặc “KA, em muốn làm đúng/sai DS13 về chuyển động”.
 
 - **Tập một (T01–T10)** · Đạo hàm và đồ thị, vectơ trong không gian, thống kê số liệu ghép nhóm. Thử nhắn “KA, cho em ôn T03. Vì sao mẫu bằng 0 chưa chắc có tiệm cận đứng?” [Đọc Tập một tại NXB](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-mot.4701677790).
 - **Tập hai (T11–T19)** · Nguyên hàm và tích phân, phương pháp tọa độ trong không gian, xác suất có điều kiện. Thử nhắn “KA, cho em luyện T19 bằng sơ đồ cây.” [Đọc Tập hai tại NXB](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-hai.4701686488).

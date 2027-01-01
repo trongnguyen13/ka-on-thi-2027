@@ -12,14 +12,20 @@ def exercise(page, url):
     page.goto(url + '#T09')
     page.wait_for_selector('#start')
     assert page.locator('.chosen').inner_text().startswith('Toán')
+    assert page.input_value('#mathFocus')=='T09'
+    page.select_option('#mathFocus','T17')
+    assert page.evaluate("code==='T17'")
     page.fill('#name', 'TestMath')
     page.click('#ca')
     assert not page.locator('[data-sub=M]').count()
     page.click('#th')
     page.click('[data-sub=M]')
+    page.select_option('#mathFocus','T17')
     page.click('#start')
     page.wait_for_selector('#q21')
     assert page.locator('article').count() == 22
+    assert page.evaluate("active.questions.some(q=>q.source)")
+    assert page.evaluate("active.questions.some(q=>q.tag==='T17')")
     assert not page.is_visible('#desktopKA')
     assert page.locator('#time').inner_text().startswith('01:2') or page.inner_text('#time') == '01:30:00'
     assert not page.locator('.explain').count()
@@ -161,11 +167,14 @@ def check_generator(page):
             if(q.type==='num'&&(!Number.isFinite(numeric(q.a))||q.a.length>4))throw Error(q.q);
             if(q.type==='tf'&&(!/^[ĐS]{4}$/.test(q.a)||q.why.split('\\n').length!==4))throw Error(q.q)
         }
-        for(let [type,n] of [['mc',19],['tf',9],['num',16]]){
-            if(bank.filter(q=>q.type===type).length!==n*24)throw Error(type+' capacity');
+        if(mathAdded.length!==2292||new Set(mathAdded.map(q=>q.tag)).size!==19)throw Error('new math bank');
+        for(let [type,n] of [['mc',1496],['tf',563],['num',1289]]){
+            if(bank.filter(q=>q.type===type).length!==n)throw Error(type+' capacity');
         }
         for(let i=0;i<19;i++){
             let focus='T'+pad(i+1),qs=make('TM',focus,0,h);
+            const families=qs.map(q=>q.family).filter(Boolean);
+            if(new Set(families).size!==families.length)throw Error('shared data');
             if(qs.some(q=>q.reused)||!qs.some(q=>q.skill===focus))throw Error('coverage '+focus);
             let r={k:'TM',questions:qs,answers:qs.map(q=>q.a),start:i,end:i+1,deadline:i+5400000};
             if(!validMath(r)||sum(grade(r))!==10)throw Error('paper');
