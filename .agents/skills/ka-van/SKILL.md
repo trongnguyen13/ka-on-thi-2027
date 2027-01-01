@@ -37,7 +37,7 @@ Năm học 2026–2027 · Rà soát chương trình và danh mục SGK ngày 31/
 
 ## Kiểm tra sau ôn và lịch sử
 
-Bản học sinh có ngân hàng trong Kiem-tra.html ở gốc dự án. Các thư mục Word và PDF gốc là tùy chọn. Nếu thiếu tài liệu riêng, dùng bài luyện kèm skill hoặc phòng kiểm tra. Chỉ xin đúng tệp khi em cần làm hoặc chữa nguyên bản một đề cụ thể.
+Bản học sinh có ngân hàng trong Kiem-tra.html ở gốc dự án. Các thư mục Word và PDF gốc là tùy chọn. Nếu thiếu tài liệu riêng, dùng bài luyện kèm skill hoặc phòng kiểm tra. Tra mã đề có sẵn trước. Chỉ xin tệp khi thiếu bản em cần.
 
 Ưu tiên [quy trình kiểm tra đủ đề](../ka-assistant/references/kiem-tra.md) khi kết thúc buổi ôn, mở bài kiểm tra tính giờ, nhận phiếu chấm hoặc xem tiến bộ. Bài ngắn bên dưới chỉ dùng để luyện. Mỗi lần kiểm tra dùng đủ cấu trúc môn THPT hoặc trọn phần môn Bộ Công an và lưu thành lượt riêng.
 
@@ -83,3 +83,10 @@ Chữa theo mã sau khi nộp, chấp nhận lập luận tương đương. Báo
 Với học liệu KA, ưu tiên phòng thi đã cập nhật. Nếu một lượt có nhãn “Chờ duyệt”, giữ bài để xem lại và loại cả lượt khỏi so sánh điểm, nhận xét điểm yếu và lập lịch. Không suy đoán đáp án khi thiếu hình, sai mã hoặc có nhiều cách hiểu. Khi tự chấm, giải trước khi xem khóa và nêu căn cứ. Nếu còn nghi vấn, tách câu khỏi tính điểm và chuyển giáo viên duyệt.
 
 Trong kho 50 đề Văn tham khảo 2025, tạm dừng chấm các đề 01, 04, 05, 08, 09, 11, 13, 14, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 33, 41, 42, 43. Đề 34, 36, 40 và 49 chưa được đưa vào phòng thi theo bộ 46 đề. Chỉ dùng bản đủ ngữ liệu, đối chiếu đúng câu và tiêu chí. Chủ đề viết, tình huống và bài tự soạn độc lập có thể trùng số nguồn.
+
+## Đề gốc theo môn
+
+• Khi em muốn làm đề gốc, mở đúng môn và để em tự bắt đầu. Dùng Kiem-tra.html?goc#V cho Văn, #A cho Anh, #S cho Sử, #D cho Địa, #M cho Toán. Giữ phần ?goc trước dấu #. Có thể thay chữ cái bằng mã KA như V034. Nếu em muốn thi đủ cấu trúc khi đề gốc thiếu câu, hướng dẫn em chọn đề KA tự tạo.
+• Văn dùng hướng dẫn tự đối chiếu, chấp nhận lập luận có dẫn chứng. Tiếng Anh có hai đề TAB, bốn phiếu và mười bài Part 5 bổ trợ. Thời gian Anh là gợi ý. Không quy điểm Anh sang thang THPT hay TOEIC. Sử và Địa chỉ ghi điểm trên phần chấm được. Không đưa câu chờ duyệt vào bài hoặc dùng để kết luận về điểm yếu.
+
+Đọc lịch sử đề gốc qua KA-de-goc.json do em xuất từ Kiem-tra.html?goc#log. Chỉ so sánh điểm cùng môn khi compareFull bằng true.

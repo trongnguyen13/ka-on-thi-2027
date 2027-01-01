@@ -155,7 +155,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.headers.get('Host')!=self.origin():
             return self.send({},403)
         path=self.path.split('?',1)[0]
-        if re.fullmatch(r'/De-Toan/M[0-9]{3}B?\.js',path):
+        if re.fullmatch(r'/De-(?:Toan/M|Van/V|Anh/A|Su/S|Dia/D)[0-9]{2,4}[A-Z0-9_-]*\.js',path):
             packet=ROOT / path[1:]
             if not packet.is_file():
                 return self.send({},404)

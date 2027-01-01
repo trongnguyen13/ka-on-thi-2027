@@ -1,5 +1,33 @@
 # Ngân hàng đề lớp 12 · Bản mở rộng
 
+## Đề gốc bốn môn · KA 3.2.0
+
+Trong phòng thi, chọn một môn ở phần THPT rồi bấm **Làm đề gốc**. Phiên bản này bổ sung 232 mã có thể làm bài. Bộ lọc **Toàn đề chờ duyệt** liệt kê riêng 28 mã đang khóa. Kho Toán giữ nguyên 256 mã.
+
+| Môn | Mã đề và bài luyện | Có thể làm | Lượt câu | Tự chấm | Tự đối chiếu | Chờ duyệt |
+|---|---:|---:|---:|---:|---:|---:|
+| Ngữ văn | 50 | 25 | 350 | 0 | 174 | 176 |
+| Tiếng Anh | 16 | 16 | 575 | 428 | 113 | 34 |
+| Lịch sử | 152 | 149 | 4.256 | 3.775 | 0 | 481 |
+| Địa lí | 42 | 42 | 1.176 | 811 | 0 | 365 |
+| **Tổng** | 260 | 232 | 6.357 | 5.014 | 287 | 1.056 |
+
+Mỗi cụm đúng/sai gồm bốn ý và tính là một lượt câu. Một câu có thể xuất hiện trong nhiều đề. Mã đề theo hồ sơ nguồn nên dãy số có thể không liên tục. [Danh sách mã câu đang chờ](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v3.2.0/installer/held-subjects.txt) chỉ công khai số câu. Bản dành cho học sinh ẩn nội dung và lời giải của các câu này.
+
+### Chọn bài và đọc kết quả
+
+- **Ngữ văn** có 24 đề đủ bảy câu và một đề luyện từng phần. Câu V040 I.4 trích khác văn bản. 25 đề đang chờ từ đợt trước vẫn khóa. Hãy dùng gợi ý sau khi nộp để tự đối chiếu và giải thích cách hiểu bằng dẫn chứng.
+- **Tiếng Anh** có hai đề kiểm tra TAB và bốn phiếu luyện. Nguồn không có bảng đáp án riêng nên KA tự giải và viết hướng dẫn. Mười bài TOEIC Part 5 là phần bổ trợ ngoài chương trình, mỗi bài 30 câu. Bốn đề xuất sửa đáp án khác tài liệu và ba câu nhiều cách hiểu của phần bổ trợ đang chờ duyệt. Thời lượng 50 phút cho nhóm TAB và phiếu luyện, 15 phút cho Part 5 là gợi ý. KA đếm câu đúng và tách phần tự luận, không quy đổi điểm chứng chỉ.
+- **Lịch sử** có 11 đề đủ 28 câu để chấm trên thang 10. S024 có 45 phút, S143 có 60 phút, các mã khác có 50 phút. S049 và S122 là hai bản cùng nội dung. S034, S042 và S096 chờ duyệt toàn đề. Khi đối chiếu đúng mã 0801 của S042, đáp án đã khớp nhưng vẫn cần giáo viên xác nhận.
+- **Địa lí** hiện chỉ luyện từng phần. Dùng số liệu theo thời điểm của đề. Bấm vào hình để xem rõ trục, chú giải và đơn vị. Bảng đáp án và phần giải chi tiết có thể khác nhau, chẳng hạn D018 III.6 và D042 II.4.
+- Mỗi câu chọn đáp án môn Sử, Địa được 0,25 điểm. Một cụm đúng/sai được 0 / 0,1 / 0,25 / 0,5 / 1 điểm tương ứng với 0–4 ý đúng. Câu trả lời ngắn Địa lí được 0,25 điểm. Đề thiếu câu giữ điểm tối đa của phần đang chấm, không nâng lên 10. Chỉ so sánh bài cùng môn được chấm đủ thang 10.
+
+### Phạm vi đối chiếu
+
+Kiểm kê 301 tệp ngoài Toán. Đối chiếu 49 thành viên trong gói đính kèm và 115 bản đề Sử trong gói nén với tệp rời bằng SHA-256. Gộp 60 tệp Văn thành 50 đề và 56 PDF Địa lí thành 42 đề qua so sánh chữ và hình. Bản DOC và PDF trùng của Anh dùng chung mã. Tài liệu lý thuyết, bài tập xen trong bài giảng và các trang ngữ pháp của sách tham khảo được phân loại riêng, không coi là đề độc lập.
+
+KA dùng các lượt giải độc lập bằng AI, sau đó so với đáp án hoặc hướng dẫn có trong nguồn. Với câu đã kiểm tra, KA so khớp lại nội dung và dùng lại hồ sơ 3.0 cho 46 đề Văn, 1.514 lượt Sử và 643 lượt Địa lí. Lời giải có thể được rút gọn, chuẩn hóa ký hiệu hoặc viết lại. Với phần thiếu khóa hoặc có nhiều cách trả lời, cần đọc cả lời giải và căn cứ. Đây là kết quả kiểm tra bằng AI, chưa có xác nhận của giáo viên. Lịch sử đề gốc lưu riêng trên thiết bị và xuất qua KA-de-goc.json.
+
 ## Rà soát năm môn · KA 3.0.0 và bản cập nhật Toán 3.1.0
 
 **Khi em thấy “Chờ duyệt”**, em vẫn xem được câu hỏi và phần đã trả lời. Hãy chọn đề mới để lấy điểm. KA tạm ngừng chấm cả lượt cũ nếu nhận diện được câu chờ duyệt. Điểm đã lưu của lượt đó không dùng để so sánh tiến bộ. Đề gốc Toán vẫn có quy tắc riêng ở phần dưới.
@@ -18,7 +46,7 @@ Các số trên có đơn vị khác nhau. Một cụm đúng sai có bốn ý. 
 
 - Đối chiếu học liệu ChatGPT, Codex và trang tự kiểm với dữ liệu 77 bài của Văn, Anh, Sử và Địa. Toán có 19 bài riêng. Kiểm tra lại các mốc và nội dung thay thế theo nguồn [Kết nối tri thức của NXB](ChatGPT/Cap-nhat.txt), bao gồm [đính chính Sử](https://drive.google.com/file/d/1CO_BwuPcwD3QS2fik5zG6sIpIXzizdu6/view?usp=sharing). Ngày rà soát SGK được ghi riêng trong kho.
 - Các nhóm dùng cách giải độc lập, đối chiếu văn bản, kiểm tra mẫu sinh và thử chấm trên trình duyệt. Mức kiểm tra khác nhau giữa các nhóm. Câu hỏi mở chấp nhận cách hiểu có lập luận và bằng chứng. Một số gợi ý là phương pháp chung theo chủ đề.
-- Với 5.627 lượt Toán gốc, dùng lại hồ sơ giải của hai đợt 222 và 5.405 lượt. Đợt này kiểm tra lại mã, nội dung, ảnh công thức, đáp án và phần giải thích đang dùng so với bản đã đối chiếu. Chưa giải lại từ đầu toàn bộ trong đợt này.
+- Riêng ở đợt 3.0, với 5.627 lượt Toán gốc, dùng lại hồ sơ giải của hai đợt 222 và 5.405 lượt. Đợt này kiểm tra lại mã, nội dung, ảnh công thức, đáp án và phần giải thích đang dùng so với bản đã đối chiếu. Chưa giải lại từ đầu toàn bộ trong đợt này.
 - Phạm vi là học liệu tích hợp. Chưa kiểm chứng lại từng dòng của mọi tài liệu riêng, từng bản trích và mọi tổ hợp ngẫu nhiên. Đây là kết quả rà soát có trợ giúp của AI. Câu đang chờ chỉ được dùng lại để chấm sau khi giáo viên xác nhận bản sửa.
 - Định dạng luyện dựa trên [THPT từ 2025](https://vqa.moet.gov.vn/vi/news/thong-bao/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-74.html) và [mẫu Bộ Công an 2026](https://hvcsnd.bocongan.gov.vn/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cong-an-nhan-dan-nam-2026-13996). Cần đối chiếu lại khi có mẫu chính thức năm 2027.
 
@@ -31,7 +59,7 @@ Các số trên có đơn vị khác nhau. Một cụm đúng sai có bốn ý. 
 
 ## Đề gốc Toán 12
 
-[Phòng đề gốc](Kiem-tra.html?goc) có 256 đề trong 254 tệp. Danh mục 5.583 vị trí trước đây đếm một đề mỗi tệp. M048B và M246B bổ sung hai mã thứ hai, mỗi mã 22 câu. Tổng cộng có 5.627 lượt câu, kể cả câu lặp giữa các đề. Có 250 đề thi thử hoặc khảo sát, 5 đề cuối kỳ I và 1 đề thi độc lập.
+[Phần Toán trong phòng đề gốc](Kiem-tra.html?goc#M) có 256 đề trong 254 tệp. Danh mục 5.583 vị trí trước đây đếm một đề mỗi tệp. M048B và M246B bổ sung hai mã thứ hai, mỗi mã 22 câu. Tổng cộng có 5.627 lượt câu, kể cả câu lặp giữa các đề. Có 250 đề thi thử hoặc khảo sát, 5 đề cuối kỳ I và 1 đề thi độc lập.
 
 Trong 5.627 lượt có 3.072 câu chọn đáp án, 1.014 cụm đúng/sai, 1.520 câu trả lời ngắn và 21 câu cần trình bày. KA trích xuất văn bản, công thức, bảng và hình từ tệp gốc rồi dàn trang cho HTML. Hình bổ sung từ phần giải cùng câu được ghi chú. Cách dàn trang có thể khác bản Word.
 

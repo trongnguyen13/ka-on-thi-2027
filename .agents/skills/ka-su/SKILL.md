@@ -37,7 +37,7 @@ Năm học 2026–2027 · Rà soát chương trình và danh mục SGK ngày 31/
 
 ## Kiểm tra sau ôn và lịch sử
 
-Bản học sinh có ngân hàng trong Kiem-tra.html ở gốc dự án. Các thư mục Word và PDF gốc là tùy chọn. Nếu thiếu tài liệu riêng, dùng bài luyện kèm skill hoặc phòng kiểm tra. Chỉ xin đúng tệp khi em cần làm hoặc chữa nguyên bản một đề cụ thể.
+Bản học sinh có ngân hàng trong Kiem-tra.html ở gốc dự án. Các thư mục Word và PDF gốc là tùy chọn. Nếu thiếu tài liệu riêng, dùng bài luyện kèm skill hoặc phòng kiểm tra. Tra mã đề có sẵn trước. Chỉ xin tệp khi thiếu bản em cần.
 
 Ưu tiên [quy trình kiểm tra đủ đề](../ka-assistant/references/kiem-tra.md) khi kết thúc buổi ôn, mở bài kiểm tra tính giờ, nhận phiếu chấm hoặc xem tiến bộ. Bài ngắn bên dưới chỉ dùng để luyện. Mỗi lần kiểm tra dùng đủ cấu trúc môn THPT hoặc trọn phần môn Bộ Công an và lưu thành lượt riêng.
 
@@ -91,3 +91,10 @@ Với học liệu KA, ưu tiên phòng thi đã cập nhật. Nếu một lư�
 Trong kho riêng, không dùng các mã câu sau để chấm hoặc làm mẫu đáp án khi chưa có giáo viên duyệt.
 
 S002 I.22, S002 II.2, S003 I.24, S003 I.6, S004 I.6, S005 I.15, S005 I.18, S005 II.3, S006 I.13, S007 II.1, S009 II.3, S010 I.12, S013 II.1, S013 II.4, S014 I.22, S014 II.1, S014 II.2, S015 II.4, S017 II.1, S017 II.2, S017 II.3, S017 II.4, S019 II.1, S020 I.3, S021 I.10, S021 I.12, S021 I.16, S021 I.24, S021 I.7, S022 I.2, S023 I.11, S024 I.16, S024 II.3, S025 II.1, S025 II.3, S027 I.15, S028 I.3, S028 I.6, S030 I.14, S031 I.16, S031 I.2, S032 I.7, S032 I.8, S034 I.1, S034 I.10, S034 I.12, S034 I.13, S034 I.15, S034 I.16, S034 I.17, S034 I.18, S034 I.19, S034 I.2, S034 I.3, S034 I.4, S034 I.5, S034 I.8, S035 I.19, S035 I.6, S039 I.4, S039 I.6, S041 II.3, S042 I.1, S042 I.10, S042 I.13, S042 I.16, S042 I.19, S042 I.22, S042 I.23, S042 I.24, S042 I.5, S042 I.6, S042 I.8, S042 I.9, S042 II.3, S044 I.24, S046 I.17, S046 I.22, S046 I.4, S047 I.3, S047 I.9, S047 II.1, S047 II.4, S049 I.7, S052 II.2, S052 II.4, S053 II.2, S058 I.18, S059 II.3, S063 II.2, S064 I.9, S066 I.15, S066 I.23, S066 I.24, S066 II.3, S067 I.12, S067 I.7, S067 I.8, S069 I.3, S069 II.3, S070 I.11, S070 I.5, S071 I.23, S073 I.2, S074 I.23, S075 I.1, S076 I.16, S076 I.19, S077 I.14, S079 I.12, S079 I.19, S079 I.20, S079 I.22, S079 II.2, S079 II.3, S080 II.2, S085 I.17, S085 I.2, S085 II.1, S086 I.23, S087 I.13, S087 I.22, S088 I.17, S088 II.1, S088 II.2, S088 II.3, S090 I.15, S091 I.13, S093 I.19, S094 I.22, S095 I.1, S095 I.18, S095 I.21, S096 II.4, S100 I.9, S101 I.13, S101 I.4, S101 I.7, S102 I.23, S102 II.3, S103 I.15, S105 I.11, S105 I.21, S105 I.23, S107 I.24, S107 I.6, S108 I.10, S108 I.14, S108 II.2, S108 II.3, S112 II.3, S112 II.4, S113 I.7, S113 I.8, S113 II.3, S116 II.2, S116 II.4, S117 II.3, S119 II.1, S119 II.3, S121 I.18, S121 II.1, S124 I.1, S125 II.2, S126 I.11, S126 I.5, S127 I.20, S127 II.2, S129 I.14, S129 I.19, S131 I.1, S131 I.21, S131 II.1, S131 II.2, S133 I.18, S133 I.22, S133 I.8, S133 II.1, S134 I.2, S134 II.3, S135 I.22, S135 II.1, S137 I.23, S137 I.7, S138 I.19, S138 I.5, S141 I.6, S141 I.8, S145 I.1, S145 I.14, S148 I.9, S148 II.2, S150 I.17, S150 I.7, S151 I.7.
+
+## Đề gốc theo môn
+
+• Khi em muốn làm đề gốc, mở đúng môn và để em tự bắt đầu. Dùng Kiem-tra.html?goc#V cho Văn, #A cho Anh, #S cho Sử, #D cho Địa, #M cho Toán. Giữ phần ?goc trước dấu #. Có thể thay chữ cái bằng mã KA như V034. Nếu em muốn thi đủ cấu trúc khi đề gốc thiếu câu, hướng dẫn em chọn đề KA tự tạo.
+• Văn dùng hướng dẫn tự đối chiếu, chấp nhận lập luận có dẫn chứng. Tiếng Anh có hai đề TAB, bốn phiếu và mười bài Part 5 bổ trợ. Thời gian Anh là gợi ý. Không quy điểm Anh sang thang THPT hay TOEIC. Sử và Địa chỉ ghi điểm trên phần chấm được. Không đưa câu chờ duyệt vào bài hoặc dùng để kết luận về điểm yếu.
+
+Đọc lịch sử đề gốc qua KA-de-goc.json do em xuất từ Kiem-tra.html?goc#log. Chỉ so sánh điểm cùng môn khi compareFull bằng true.

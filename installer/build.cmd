@@ -12,7 +12,7 @@ git show HEAD:installer/Cai-KA.command >output\Cai-KA.command
 if errorlevel 1 exit /b 1
 git archive --format=zip --output=output/KA-2027.zip HEAD -- .agents/skills/ka-anh .agents/skills/ka-assistant .agents/skills/ka-cand .agents/skills/ka-dia .agents/skills/ka-planner .agents/skills/ka-su .agents/skills/ka-van ChatGPT BAT-DAU.md Doi-chieu-nguon.csv Hoc-va-tu-kiem.html KA.py Kiem-tra.html Mo-KA.cmd Ngan-hang.md README.md Theo-doi-trang.csv
 if errorlevel 1 exit /b 1
-git archive --format=zip --output=output/KA-2027-Offline.zip HEAD -- .agents/skills/ka-anh .agents/skills/ka-assistant .agents/skills/ka-cand .agents/skills/ka-dia .agents/skills/ka-planner .agents/skills/ka-su .agents/skills/ka-van ChatGPT BAT-DAU.md Doi-chieu-nguon.csv Hoc-va-tu-kiem.html KA.py Kiem-tra.html Mo-KA.cmd Ngan-hang.md README.md Theo-doi-trang.csv De-goc.html De-Toan
+git archive --format=zip --output=output/KA-2027-Offline.zip HEAD -- .agents/skills/ka-anh .agents/skills/ka-assistant .agents/skills/ka-cand .agents/skills/ka-dia .agents/skills/ka-planner .agents/skills/ka-su .agents/skills/ka-van ChatGPT BAT-DAU.md Doi-chieu-nguon.csv Hoc-va-tu-kiem.html KA.py Kiem-tra.html Mo-KA.cmd Ngan-hang.md README.md Theo-doi-trang.csv De-goc.html De-Toan De-Van De-Anh De-Su De-Dia
 if errorlevel 1 exit /b 1
 rem Preserve the legacy updater allowlist. Math is also bundled under ka-assistant.
 git -c core.autocrlf=false archive --format=zip --prefix=ka-toan/ --output=output/ka-toan.zip HEAD:.agents/skills/ka-toan

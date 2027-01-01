@@ -1,21 +1,26 @@
 # KA · Ôn Văn, Anh, Sử, Địa và Toán lớp 12 năm 2027
 
-**KA 3.1.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ.
+**KA 3.2.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ.
 
-## Làm đề gốc Toán 12
+## Làm đề gốc theo môn
 
-Em có thể nhắn trong ChatGPT Desktop hoặc Codex khi ứng dụng có quyền mở tệp trên máy.
+> KA, mở đề Văn V034 cho em.
 
-> KA, mở kho đề gốc Toán 12 cho em.
+1. Vào **Làm đề kiểm tra**, chọn môn ở phần **THPT** rồi bấm **Làm đề gốc**. Nhập mã học sinh. Chọn **Làm đề** để bắt đầu tính giờ. **Lưu và quay lại** giữ bài viết và câu đã chọn. Đồng hồ vẫn chạy khi em rời trang.
+2. Chọn **THPT chấm đủ 10 điểm** nếu muốn so sánh điểm thi thử. Đề có nhãn **Luyện từng phần** giữ nguyên số câu. KA bỏ qua câu chờ giáo viên duyệt và ghi rõ điểm tối đa còn lại. Muốn làm đủ cấu trúc của một môn chưa có đề gốc trọn vẹn, hãy dùng đề KA tự tạo.
+3. Sau khi **Nộp bài**, bấm **Xem lời giải**. Với câu tự luận, mở hướng dẫn để tự đối chiếu. Em có thể bấm vào hình hoặc bảng để phóng to.
+4. Chọn một môn rồi mở **Lịch sử đề gốc → Tải lịch sử**. Em có thể gửi tệp `KA-de-goc.json` cho KA để phân tích. Lịch sử này lưu riêng theo trình duyệt, cách mở và mã học sinh. Hãy tải về trước khi đổi máy hoặc xóa dữ liệu.
 
-1. Trong phòng thi, chọn **Toán → Làm đề gốc**. Nhập mã học sinh em thường dùng.
-2. Chọn **THPT chấm đủ 10 điểm** để luyện một trong 31 đề đủ cấu trúc. Tìm theo tên trường, mã đề hoặc chủ đề rồi bấm **Làm đề**. Mỗi đề có 22 câu trong 90 phút. Đồng hồ vẫn chạy khi em rời trang.
-3. Nếu đề có nhãn **Luyện từng phần**, bỏ qua số câu đang chờ giáo viên duyệt. Ví dụ, đề M242 tạm bỏ câu II.3 nên điểm tối đa là 9. Sau khi **Nộp bài**, chọn **Xem lời giải** dưới từng câu. Với câu đúng/sai, KA chỉ rõ ý em cần xem lại. Với 5 đề cuối học kỳ I và 1 đề thi độc lập, em tự so bài làm với đáp án mẫu ở phần tự luận.
-4. Mở **Lịch sử đề gốc → Tải lịch sử**. Đính kèm tệp `KA-Toan-de-goc.json` vào ChatGPT và nhắn “So sánh ba bài gần nhất của em và chọn hai chủ đề em cần ôn lại”. Lịch sử này lưu riêng. Hãy mở lại bằng cùng trình duyệt, cùng cách mở và cùng mã học sinh.
+| Môn | Cách chọn bài |
+|---|---|
+| Toán | 31 đề THPT chấm đủ 10 điểm, mỗi đề 22 câu trong 90 phút. Có thể lọc theo chủ đề. |
+| Ngữ văn | Tìm V034 để thử bài có hình. Đọc ngữ liệu, viết bài trong 120 phút rồi so với hướng dẫn. |
+| Tiếng Anh | A001–A002 là đề kiểm tra, A003–A006 là phiếu luyện. A101–A110 là TOEIC Part 5 bổ trợ. Thời gian Anh do KA gợi ý. |
+| Lịch sử | Tìm theo mã KA, trường hoặc mã đề. Kiểm tra thời lượng ở thẻ đề trước khi bắt đầu. |
+| Địa lí | Luyện theo từng phần, giữ mốc thời gian và đơn vị trong bảng. Có thể nhập số thập phân bằng dấu phẩy hoặc dấu chấm. |
 
-**Xem lại bài cũ** · KA giữ nguyên điểm đã lưu. Bài cũ có câu đang chờ duyệt chỉ dùng để xem lại. Khi so sánh tiến bộ, KA chỉ dùng những đề THPT vẫn chấm đủ 10 điểm. Nếu gửi lịch sử cho ChatGPT, hãy dùng tệp vừa tải từ bản mới.
+**Muốn thi khi mất mạng?** Bản cài thông thường cần mạng khi mở đề mới. [Tải gói ngoại tuyến](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Offline.zip), giải nén toàn bộ rồi mở `Kiem-tra.html`. Giữ cả năm thư mục `De-Toan`, `De-Van`, `De-Anh`, `De-Su` và `De-Dia` cạnh tệp này. [Xem phạm vi kiểm chứng](Ngan-hang.md).
 
-**Muốn thi khi mất mạng?** Bản cài thông thường cần mạng khi mở một đề mới và lưu đề trong trình duyệt nếu còn dung lượng. Em có thể [tải cả 256 đề](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Offline.zip), giải nén toàn bộ rồi mở `Kiem-tra.html`. Giữ thư mục `De-Toan` cạnh tệp này.
 
 ## Học cùng ChatGPT Desktop
 

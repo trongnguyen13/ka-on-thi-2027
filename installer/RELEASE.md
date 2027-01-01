@@ -1,9 +1,17 @@
-## KA 3.1.0 · Giải lại 5.627 lượt câu Toán
+## KA 3.2.0 · Đề gốc cho cả năm môn
 
-Mở **KA On thi 2027** để cập nhật. Chọn **Toán → Làm đề gốc → THPT chấm đủ 10 điểm** để thi thử với một trong 31 đề đầy đủ.
+Mở **KA On thi 2027** để cập nhật. Trong phần **THPT**, chọn môn và bấm **Làm đề gốc**. Muốn làm bài không cần mạng, tải **KA-2027-Offline.zip** và giải nén toàn bộ.
 
-- Tạm ngừng chấm thêm 26 lượt câu cần giáo viên duyệt. Kho còn 5.127 lượt chấm tự động và 21 câu tự luận có hướng dẫn.
-- Sửa lời giải hình học M146 III.21, đơn vị công, cách trình bày kết quả và các ký hiệu tập số thực bị lỗi.
-- Giữ nguyên điểm đã lưu. KA không dùng bài có câu mới tách để so sánh tiến bộ.
+232 trong 260 mã bổ sung có bài để làm. KA giữ riêng 1.056 lượt câu chờ duyệt, không tính vào điểm. Toán giữ nguyên 256 đề và lịch sử đã lưu.
 
-[Xem cách kiểm tra và giới hạn của kết quả](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v3.1.0/Ngan-hang.md#đề-gốc-toán-12).
+| Môn | Danh mục | Có thể làm | Lượt câu | Tự chấm | Tự đối chiếu | Chờ duyệt |
+|---|---:|---:|---:|---:|---:|---:|
+| Ngữ văn | 50 | 25 | 350 | 0 | 174 | 176 |
+| Tiếng Anh | 16 | 16 | 575 | 428 | 113 | 34 |
+| Lịch sử | 152 | 149 | 4.256 | 3.775 | 0 | 481 |
+| Địa lí | 42 | 42 | 1.176 | 811 | 0 | 365 |
+| **Tổng** | 260 | 232 | 6.357 | 5.014 | 287 | 1.056 |
+
+Phần Tiếng Anh gồm hai đề kiểm tra, bốn phiếu luyện và mười bài TOEIC Part 5 bổ trợ. Câu tự luận có hướng dẫn sau khi nộp. Lịch sử có thể lọc theo môn và tải qua **KA-de-goc.json**.
+
+[Xem phương pháp kiểm tra bằng AI và các giới hạn](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v3.2.0/Ngan-hang.md).
