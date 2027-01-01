@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103e42">
+<title>KA · Ôn thi 2027</title>
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="ka-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="register.js"></script><script defer src="packs.js"></script>
+<script defer src="storage.js"></script><script defer src="home.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="time" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 7M3 5v5h5m4-3v6l3 2"/></symbol>
+<symbol id="talk" viewBox="0 0 24 24"><path d="M5 17q-2-2-2-6a9 8 0 1 1 7 8l-6 2zM8 10h8m-8 4h5"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M12 15V2m-4 4 4-4 4 4M7 10H4v11h16V10h-3"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+</svg>
+<header><div class="wrap">
+  <a class="brand" href="./"><img src="apple-touch-icon.png" width="42" height="42" alt="KA">Ôn thi 2027</a>
+  <nav>
+    <button data-open="history"><svg><use href="#time"/></svg>Lịch sử</button>
+    <button data-open="offline"><svg><use href="#down"/></svg>Ngoại tuyến</button>
+    <button data-open="install" id="add"><svg><use href="#share"/></svg>Cài trên iPad</button>
+  </nav>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="copy"><p class="year">Lớp 12 <span>•</span> Kết nối tri thức</p>
+    <h1>Hôm nay em<br>muốn ôn gì?</h1>
+    <div class="actions"><a class="primary" href="Hoc-va-tu-kiem.html"><svg><use href="#book"/></svg>Góc tự học</a>
+    <a class="light" href="Kiem-tra.html#TM">Thi thử<svg><use href="#arrow"/></svg></a></div></div>
+    <img class="desk" alt="" src="desk.svg">
+  </section>
+  <div class="heading"><h2>Ôn theo môn</h2><a href="De-goc.html">Tất cả đề gốc <svg><use href="#arrow"/></svg></a></div>
+  <div id="subjects">
+    <button data-subject="M"><svg viewBox="0 0 52 52"><path d="M6 40h40L13 10z" fill="#96d8ce"/><path d="M16 32h10l-8-8z" fill="white"/><path d="M15 40v-4m7 4v-4m7 4v-4M32 9l11 12m0-12L32 21"/></svg>Toán</button>
+    <button data-subject="V"><svg viewBox="0 0 52 52"><path d="M7 12h24v32H7z" fill="#ffd596"/><path d="M13 12v32m7-10 4-10L41 6l6 6-17 18z" fill="#fff3d8"/><path d="m24 24 6 6m7-20 6 6"/></svg>Ngữ văn</button>
+    <button data-subject="A"><svg viewBox="0 0 52 52"><path d="M24 21h18q5 0 5 5v10q0 4-5 4v6l-9-6h-9z" fill="#cabafa"/><path d="M10 7h20q5 0 5 5v13q0 5-5 5h-9l-9 7v-7q-7 0-7-5V12q0-5 5-5z" fill="#f8f6ff"/><path d="m14 24 6-12 6 12m-9-5h6"/></svg>Tiếng Anh</button>
+    <button data-subject="S"><svg viewBox="0 0 52 52"><path d="M4 18 26 6l22 12v3H4zM6 39h40v5H6z" fill="#ffbaaa"/><path d="M10 21v18m6-18v18m7-18v18m6-18v18m7-18v18m6-18v18M25 14h2"/></svg>Lịch sử</button>
+    <button data-subject="D"><svg viewBox="0 0 52 52"><circle cx="26" cy="23" r="17" fill="#a7dafe"/><path d="M10 20h32M11 30h30M26 6q-16 17 0 34Q42 23 26 6M26 40v6m-9 0h18"/></svg>Địa lí</button>
+  </div>
+  <section class="tools">
+    <button data-open="tutor"><svg><use href="#talk"/></svg><span>Học cùng ChatGPT<small>Hỏi từng câu và nhận gợi ý</small></span><svg><use href="#arrow"/></svg></button>
+    <button data-open="offline"><svg><use href="#down"/></svg><span>Kho đề ngoại tuyến<small id="summary">Tải đề để học khi mất mạng</small></span><svg><use href="#arrow"/></svg></button>
+  </section>
+  <footer><span id="connection"></span><span>Tiến độ và bài làm lưu trên thiết bị này.</span></footer>
+</main>
+<dialog id="subject"><h2 id="name"></h2><div class="list" id="options"></div></dialog>
+<dialog id="history"><h2>Lịch sử làm bài</h2><p>Dùng lại mã học sinh đã nhập khi làm bài. Sao lưu trước khi đổi thiết bị hoặc xóa dữ liệu.</p>
+<div class="list"><a href="Kiem-tra.html#LOG">Đề KA tự tạo</a><a href="De-goc.html#log">Đề gốc</a></div></dialog>
+<dialog id="install"><h2>Cài KA trên iPad</h2>
+<ol><li>Mở trang này trong <b>Safari</b>.</li>
+<li>Chạm <b>Chia sẻ</b> <svg><use href="#share"/></svg> rồi chọn <b>Thêm vào Màn hình chính</b>.</li>
+<li>Bật <b>Mở dưới dạng ứng dụng web</b> nếu có, rồi chọn <b>Thêm</b>.</li>
+<li>Mở biểu tượng <b>KA 2027</b> khi có mạng và vào <b>Ngoại tuyến</b> để tải đề.</li></ol>
+<p>Hãy dùng cùng một biểu tượng để học. Dữ liệu của Safari và ứng dụng trên màn hình chính có thể lưu riêng.</p></dialog>
+<dialog id="tutor"><h2>Học cùng ChatGPT</h2>
+<p>Chọn môn, sao chép lời nhắn rồi dán vào ChatGPT khi có mạng. KA không tự gửi bài làm.</p>
+<select id="course" aria-label="Môn muốn ôn"></select>
+<textarea id="prompt" aria-label="Lời nhắn cho ChatGPT" rows="6"></textarea>
+<div class="actions"><button class="primary" id="copy">Sao chép</button><a class="light" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">Mở ChatGPT ↗</a></div>
+<p role="status" id="copied"></p></dialog>
+<dialog id="offline"><h2>Kho đề ngoại tuyến</h2>
+<p id="shell" role="status">Đang lưu góc tự học và phòng thi…</p>
+<p>Giữ KA ở màn hình này trong lúc tải. Nếu bị gián đoạn, chọn tải tiếp. KA tự tải đề mới cho các môn đã tải trọn bộ khi em mở trang chủ có mạng.</p>
+<div id="packs"></div>
+<div class="actions"><button class="primary" id="all">Tải tất cả</button><button class="light" id="pause" hidden>Tạm dừng</button></div>
+<p id="status" role="status"></p>
+<small>Xóa đề đã tải vẫn giữ bài làm. iPad có thể dọn dữ liệu khi thiếu chỗ trống. ChatGPT và sách của nhà xuất bản cần mạng.</small></dialog>
+<noscript>Hãy bật JavaScript trong Safari để dùng KA.</noscript>
+</body></html>

@@ -1,0 +1,14 @@
+/* Keep the exam timer visible and leave room for iPad controls. */
+body{padding-bottom:env(safe-area-inset-bottom);font-family:system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body header{background:#103e42}
+body header a{display:inline-flex;align-items:center;min-height:44px;color:white;font-weight:650;text-decoration:none;font-size:16px}
+body header>div{padding-block:10px}
+body header strong{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+button,select,summary,.choice,.jump a, .btn{min-height:44px;touch-action:manipulation}
+#nav button,body .jump a{min-width:44px}
+body input,body select,body textarea{font-size:16px}
+body select{max-width:100%;text-overflow:ellipsis}
+#desktopKA summary,#fresh summary{line-height:1.6;min-height:32px;padding:5px 0}
+#kaConnect{margin-right:8px}
+body:has(#submit) header,body:has(#finish) header,body:has(#submit) #fresh,body:has(#submit) #desktopKA{display:none}
+@media(max-width:750px){body header span{display:none}body header div{gap:6px}body header a{font-size:14px}body .row>*{min-width:0;max-width:100%}body main{padding-inline:12px}}
