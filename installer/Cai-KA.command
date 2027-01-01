@@ -4,7 +4,7 @@ set -euo pipefail
 export PATH=/usr/bin:/bin:/usr/sbin:/sbin LC_ALL=C
 unset UNZIP UNZIPOPT ZIPINFO ZIPINFOOPT
 umask 077
-names=(ka-assistant ka-van ka-anh ka-su ka-dia ka-cand ka-planner)
+names=(ka-assistant ka-van ka-anh ka-su ka-dia ka-cand ka-planner ka-toan)
 repo=trongnguyen13/ka-on-thi-2027
 base="$HOME/Library/Application Support/KA-On-Thi-2027"
 current="$base/current"
@@ -37,8 +37,8 @@ function run(argv) {
     const data = $.NSData.dataWithContentsOfFile(argv[0])
     const r = JSON.parse(ObjC.unwrap($.NSString.alloc.initWithDataEncoding(data, $.NSUTF8StringEncoding)))
     if (r.draft !== false || r.prerelease !== false || !/^v\d+\.\d+\.\d+$/.test(r.tag_name)) throw Error("Invalid release")
-    const a = r.assets.filter(x => x.name === "KA-2027.zip" && x.state === "uploaded")
-    if (a.length !== 1 || !/^sha256:[a-f0-9]{64}$/.test(a[0].digest)) throw Error("Missing KA-2027.zip digest")
+    const a = r.assets.filter(x => x.name === "KA-2027-Codex.zip" && x.state === "uploaded")
+    if (a.length !== 1 || !/^sha256:[a-f0-9]{64}$/.test(a[0].digest)) throw Error("Missing KA-2027-Codex.zip digest")
     const offline = r.assets.filter(x => x.name === "KA-2027-Offline.zip" && x.state === "uploaded")
     if (offline.length !== 1 || !/^sha256:[a-f0-9]{64}$/.test(offline[0].digest)) throw Error("Missing offline digest")
     return r.tag_name + " " + a[0].digest.slice(7) + " " + offline[0].digest.slice(7)
@@ -55,7 +55,7 @@ unpack() {
         /^(README.md|BAT-DAU.md|Kiem-tra.html|Hoc-va-tu-kiem.html|KA.py|Mo-KA.cmd|Doi-chieu-nguon.csv|Ngan-hang.md|Theo-doi-trang.csv)$/ && /^[a-zA-Z0-9-]+\.[a-z]+$/ {next}
         /^ChatGPT\/(Chua\/)?([a-zA-Z0-9_-]+\.txt)?$/ {next}
         /^\.agents\/(skills\/)?$/ {next}
-        /^\.agents\/skills\/ka-(assistant|van|anh|su|dia|cand|planner)\/(SKILL\.md|agents\/(openai\.yaml)?|references\/([a-zA-Z0-9_-]+\.md)?|scripts\/(doc_(van|su|dia)\.py)?)?$/ {next}
+        /^\.agents\/skills\/ka-(assistant|van|anh|su|dia|cand|planner|toan)\/(SKILL\.md|agents\/(openai\.yaml)?|references\/([a-zA-Z0-9_-]+\.md)?|scripts\/(doc_(van|su|dia)\.py)?)?$/ {next}
         {exit 1}
     ' "$temp/paths" || die "Đường dẫn lạ trong gói KA."
     unzip -Z -l "$zip" | awk '
@@ -71,9 +71,16 @@ unpack() {
     for name in README.md BAT-DAU.md Kiem-tra.html Hoc-va-tu-kiem.html KA.py Mo-KA.cmd Doi-chieu-nguon.csv Ngan-hang.md Theo-doi-trang.csv ChatGPT/Gia-su-2027.txt; do
         [[ -s "$dest/$name" ]] || die "Thiếu $name"
     done
+    for name in agents/openai.yaml references/chua.md references/kho-kien-thuc.md; do
+        [[ -s "$dest/.agents/skills/ka-toan/$name" ]] || die "Thiếu ka-toan/$name"
+    done
     for name in "${names[@]}"; do
         grep -Eq "^name: $name[[:space:]]*$" "$dest/.agents/skills/$name/SKILL.md" || die "Thiếu skill $name"
     done
+}
+# A legacy launcher may already have applied the same release tag with seven skills.
+legacy_skills() {
+    [[ -f "$current/manifest" ]] && ! grep -q '/ka-toan/SKILL.md$' "$current/manifest"
 }
 # A single snapshot covers the lessons, version marker and all staged Codex copies.
 manifest() (
@@ -179,6 +186,12 @@ verify() {
         check_papers "$current/KA"
     fi
     for name in "${names[@]}"; do
+        if [[ "$name" == ka-toan && ${1:-} == repair ]] && legacy_skills; then
+            if [[ "$scope" == user ]] && { exists "$skills/ka-toan" || exists "$HOME/.codex/skills/ka-toan"; }; then
+                die "Đã có ka-toan cài riêng. Hãy sao lưu và chuyển thư mục đó ra ngoài trước khi nâng KA."
+            fi
+            continue
+        fi
         if [[ "$scope" == user ]]; then
             path="$skills/$name"
             check_path "$path"
@@ -255,7 +268,7 @@ install_bundle() {
     local next=$1 digest=$2 zip=$3 name
     valid_tag "$next" || die "Phiên bản không hợp lệ."
     if [[ -n "$tag" ]]; then
-        if [[ $(version "$next") < $(version "$tag") || "$tag" == "$next" ]]; then return; fi
+        if [[ $(version "$next") < $(version "$tag") ]]; then return; fi
     fi
     mkdir "$temp/new"
     unpack "$zip" "$temp/new/KA" "$digest"
@@ -268,7 +281,7 @@ install_bundle() {
             sed -i '' 's|](\.agents/skills/|](Codex/|g' "$temp/new/KA/$name"
         done
         for name in "${names[@]}"; do
-            if [[ -z "$tag" ]] && exists "$skills/$name"; then die "Đã có $name"; fi
+            if { [[ -z "$tag" ]] || { [[ "$name" == ka-toan ]] && legacy_skills; }; } && exists "$skills/$name"; then die "Đã có $name"; fi
             cp -R "$temp/new/KA/Codex/$name" "$temp/$name"
         done
     fi
@@ -308,7 +321,7 @@ check_launcher() {
 }
 main() {
     local action=${1:---install} next digest meta
-    if [[ "$action" == --verify-papers ]]; then action=--verify; fi
+    if [[ "$action" == --verify-papers || "$action" == --verify-skills ]]; then action=--verify; fi
     case "$action" in --install|--update|--verify) ;; *) exit 2 ;; esac
     prepare
     if [[ "$action" != --install && -z "$tag" ]]; then die "Chưa cài KA."; fi
@@ -322,8 +335,8 @@ main() {
         read -r next digest offline_digest <<< "$meta"
         if [[ -n "$tag" ]]; then verify repair; fi
         valid_tag "$next" && [[ $digest =~ ^[a-f0-9]{64}$ ]] || die "Bản phát hành không hợp lệ."
-        if [[ -z "$tag" || $(version "$next") > $(version "$tag") ]]; then
-            download "https://github.com/$repo/releases/download/$next/KA-2027.zip" "$temp/package.zip" 16000000
+        if [[ -z "$tag" || $(version "$next") > $(version "$tag") ]] || { [[ "$next" == "$tag" ]] && legacy_skills; }; then
+            download "https://github.com/$repo/releases/download/$next/KA-2027-Codex.zip" "$temp/package.zip" 16000000
             install_bundle "$next" "$digest" "$temp/package.zip"
         elif [[ -n "$tag" ]]; then
             paper_index "$current/KA"
@@ -348,9 +361,9 @@ main() {
     committed=yes
     echo "Đã xác minh $paper_count tệp đề của 5 môn. Tải ${downloaded:-0} tệp."
     if [[ "$scope" == project ]]; then
-        echo "KA $tag · 7 skill. Đã có tên trùng, mở thư mục KA làm dự án trong Codex."
+        echo "KA $tag · 8 skill. Đã có tên trùng, mở thư mục KA làm dự án trong Codex."
     else
-        echo "KA $tag · 7 skill. Mở lại Codex và gõ \$ka-assistant."
+        echo "KA $tag · 8 skill. Mở lại Codex và gõ \$ka-assistant."
     fi
     if [[ "$action" != --update ]]; then printf '%s\n%s\n' "$shortcut" "$current/KA"; fi
 }

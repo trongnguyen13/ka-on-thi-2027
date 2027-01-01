@@ -1,12 +1,12 @@
 # KA · Ôn Văn, Anh, Sử, Địa và Toán lớp 12 năm 2027
 
-**KA 3.3.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ.
+**KA 3.4.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ.
 
-**Nếu máy đã cài từ bản 3.2.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
+**Nếu máy đã cài từ bản 3.3.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
 
-> KA, nâng bộ cập nhật và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
+> KA, nâng bộ cập nhật, cài đủ 8 skill gồm ka-toan và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
 
-Bước này nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.3.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
+Bước này cài thêm lệnh `$ka-toan` và nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.4.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
 
 ## Làm đề gốc theo môn
 

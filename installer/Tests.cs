@@ -37,7 +37,7 @@ public class Tests {
     public static void Main(string[] args) {
         System.Net.ServicePointManager.SecurityProtocol=System.Net.SecurityProtocolType.Tls12;
         if(args.Contains("checksums")) {
-            var names=new[]{"Cai-KA.exe","Cai-KA.command","KA-2027.zip","ka-assistant.zip","ka-toan.zip","KA-2027-Offline.zip"};
+            var names=new[]{"Cai-KA.exe","Cai-KA.command","KA-2027.zip","KA-2027-Codex.zip","ka-assistant.zip","ka-toan.zip","KA-2027-Offline.zip"};
             File.WriteAllLines("output/SHA256SUMS.txt",names.Select(n=>Package.Hash(File.ReadAllBytes(Path.Combine("output",n)))+"  "+n),Encoding.ASCII);
             return;
         }
@@ -79,6 +79,19 @@ public class Tests {
                         body.Split(new[]{"**T"+n.ToString("D2",System.Globalization.CultureInfo.InvariantCulture)+"."+i+"**"},StringSplitOptions.None).Length==2)),"57 math items "+part);
                 }
             }
+            var sources=Directory.GetFiles(".agents/skills","SKILL.md",SearchOption.AllDirectories)
+                .Select(f=>Path.GetFileName(Path.GetDirectoryName(f))).OrderBy(n=>n).ToArray();
+            Check(sources.Length==8 && sources.SequenceEqual(Package.Names.OrderBy(n=>n)),"install every repo skill");
+            var compat=File.ReadAllBytes("output/KA-2027.zip");
+            Check(new Package(compat,true).Legacy,"compatibility ZIP has seven skills");
+            Reject(()=>new Package(compat),"reject seven-skill package for new installs");
+            using(var offline=new ZipArchive(File.OpenRead("output/KA-2027-Offline.zip"),ZipArchiveMode.Read)) {
+                foreach(string path in payload.Keys.Where(p=>p.StartsWith(Package.Prefix)))
+                    using(var f=offline.GetEntry(path).Open())
+                        Check(Package.Read(f,12000000).SequenceEqual(payload[path]),"offline matches "+path);
+            }
+            foreach(var path in payload.Keys.Where(p=>p.StartsWith(Package.Prefix+"ka-toan/")))
+                Reject(()=>new Package(Replace(initial,path,null)),"reject missing "+path);
             var topics=new[]{"van","anh","su","dia"};
             var files=new[]{"Ngu-van","Tieng-Anh","Lich-su","Dia-li"};
             var counts=new[]{11,14,17,35};
@@ -90,11 +103,11 @@ public class Tests {
             Check(Encoding.UTF8.GetString(payload["Theo-doi-trang.csv"]).Trim().Split('\n').Length==753,"all printed pages");
             const string series="Kết nối tri thức với cuộc sống";
             var tutors=payload.Keys.Where(p=>p.EndsWith("/SKILL.md")).ToArray();
-            Check(tutors.Length==7 && tutors.Concat(new[]{"ChatGPT/Gia-su-2027.txt","ChatGPT/Cap-nhat.txt"}).All(p=>{
+            Check(tutors.Length==8 && tutors.Concat(new[]{"ChatGPT/Gia-su-2027.txt","ChatGPT/Cap-nhat.txt"}).All(p=>{
                 var text=Encoding.UTF8.GetString(payload[p]);
                 return text.Contains("Chỉ tìm và dùng học liệu trực tuyến thuộc bộ "+series+" lớp 12.") &&
                     text.Contains("Loại nguồn không xác minh được.") && text.Contains("Ghi tên sách, bài và liên kết gốc khi dùng.") &&
-                    text.Contains("Chỉ dùng SGK lớp 12 thuộc bộ **"+series+"**") && text.Contains("Tiếng Anh 12 – Global Success");
+                    text.Contains("Chỉ dùng SGK lớp 12 thuộc bộ **"+series+"**") && (p==Package.Prefix+"ka-toan/SKILL.md" || text.Contains("Tiếng Anh 12 – Global Success"));
             }),"textbook series and online source rules across all KA tutors");
             foreach(var page in new[]{"Hoc-va-tu-kiem.html","Kiem-tra.html"}) {
                 var html=Encoding.UTF8.GetString(payload[page]);
@@ -112,6 +125,21 @@ public class Tests {
             cli.FetchPaper=(u,d,m)=>{throw new IOException("No download expected");};
             Window.InstallFromRequest(cli,typeof(Tests).Assembly.Location,cliDesktop);
             Check(cli.Downloaded==0,"no duplicate paper downloads");
+            foreach(var name in sources)Check(File.Exists(Path.Combine(cli.Skills,name,"SKILL.md")),"assistant installed "+name);
+            foreach(var path in payload.Keys.Where(p=>p.StartsWith(Package.Prefix+"ka-toan/"))) {
+                File.Delete(Path.Combine(cli.Skills,path.Substring(Package.Prefix.Length)));
+                File.Delete(Path.Combine(cli.App,"Codex",path.Substring(Package.Prefix.Length)));
+            }
+            Reject(cli.VerifyPapers,"verification fails without math skill");
+            File.WriteAllBytes(Path.Combine(cli.Root,"installed.zip"),compat);
+            File.WriteAllText(Path.Combine(cli.Root,"installed.txt"),tag+"\nuser\n"+Package.Hash(compat));
+            var mathDir=Path.Combine(cli.Skills,"ka-toan");
+            Reject(()=>Window.InstallFromRequest(cli,typeof(Tests).Assembly.Location,cliDesktop),"preserve existing math folder during migration");
+            Directory.Delete(Path.Combine(mathDir,"agents"));
+            Directory.Delete(Path.Combine(mathDir,"references"));
+            Directory.Delete(mathDir);
+            Window.InstallFromRequest(cli,typeof(Tests).Assembly.Location,cliDesktop);
+            Check(cli.Downloaded==0 && File.Exists(Path.Combine(mathDir,"SKILL.md")),"upgrade same-tag seven skills to eight and reuse papers");
             string index=Encoding.ASCII.GetString(payload[PaperIndex.Name]);
             Reject(()=>new PaperIndex(new Package(Replace(initial,PaperIndex.Name,index.Replace("De-Van/","../")))),"unsafe paper path");
             string one=Path.Combine(cli.App,"De-Anh","A001.js");
@@ -154,7 +182,7 @@ public class Tests {
             var old=Replace(Replace(small,"BAT-DAU.md","previous docs"),file,"---\nname: ka-anh\n---\nold");
             app.Install("v0.9.0",old);
             var skill=Path.Combine(app.Skills,"ka-anh","SKILL.md");
-            Check(Directory.GetDirectories(app.Skills,"ka-*").Length==7&&File.Exists(Path.Combine(app.App,"Kiem-tra.html")),"install 7 skills and app");
+            Check(Directory.GetDirectories(app.Skills,"ka-*").Length==8&&File.Exists(Path.Combine(app.App,"Kiem-tra.html")),"install 8 skills and app");
             Window.Shortcut(Path.Combine(temp,"shortcut"),app);
             Check(File.Exists(Path.Combine(temp,"shortcut","KA On thi 2027.lnk")),"desktop shortcut");
             var docs=Path.Combine(app.App,"BAT-DAU.md");
@@ -198,6 +226,8 @@ public class Tests {
             Check(other.Project,"existing skills detected");
             other.Install(installed,small);
             Check(File.Exists(Path.Combine(other.App,file)) && File.ReadAllText(skill)=="student edit","project fallback");
+            other.VerifyPapers();
+            Check(sources.All(n=>File.Exists(Path.Combine(other.App,".agents","skills",n,"SKILL.md"))),"all eight skills installed in project");
             if(args.Contains("screen")) {
                 using(var gui=new Window(new Installer(Path.Combine(temp,"screenshot"),Path.Combine(temp,"demo")))) {
                     gui.Opacity=0;gui.ShowInTaskbar=false;gui.Show();gui.Refresh();

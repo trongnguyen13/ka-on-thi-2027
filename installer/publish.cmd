@@ -26,7 +26,7 @@ for /f "delims=" %%i in ('gh release list -R %REPO% --exclude-drafts --exclude-p
 )
 output\Check-KA.exe checksums
 if errorlevel 1 exit /b 1
-gh release create %TAG% output/Cai-KA.exe output/Cai-KA.command output/KA-2027.zip output/KA-2027-Offline.zip output/ka-assistant.zip output/ka-toan.zip output/SHA256SUMS.txt --repo %REPO% --target %LOCAL_SHA% --latest --title "KA 2027 - %TAG%" --notes-file installer/RELEASE.md
+gh release create %TAG% output/Cai-KA.exe output/Cai-KA.command output/KA-2027.zip output/KA-2027-Codex.zip output/KA-2027-Offline.zip output/ka-assistant.zip output/ka-toan.zip output/SHA256SUMS.txt --repo %REPO% --target %LOCAL_SHA% --latest --title "KA 2027 - %TAG%" --notes-file installer/RELEASE.md
 if errorlevel 1 exit /b 1
 echo Published %TAG%. To test the public update, run installer\test.cmd live
 exit /b 0

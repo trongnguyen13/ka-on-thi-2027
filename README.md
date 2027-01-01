@@ -8,6 +8,8 @@
 
 Muốn **thi thử có tính giờ và lưu điểm** trên Windows hoặc MacBook? Em làm theo các bước dưới đây. Nếu chỉ muốn ôn bài trong ChatGPT, [bắt đầu học ngay](#hướng-dẫn).
 
+Bộ cài từ 3.4.0 cài đủ **8 skill cho Codex**, gồm cả `$ka-toan`. ChatGPT cần quyền thực hiện thao tác trên máy của em.
+
 **Bước 1.** Mở **ChatGPT** hoặc **Codex** trên máy tính. Sao chép cả khung dưới đây, dán vào ô nhắn tin rồi bấm **Gửi**.
 
 ```text
@@ -25,7 +27,7 @@ https://github.com/trongnguyen13/ka-on-thi-2027
 ChatGPT cần [quyền thao tác trên máy](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) để cài KA. Em cũng có thể tự tải về.
 
 - **Windows 10 hoặc 11** · [Tải bộ cài Windows](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/Cai-KA.exe), mở `Cai-KA.exe` và chọn **Cài đặt**. Bộ cài chưa ký số. Nếu máy chặn, dùng bản ZIP bên dưới.
-- **MacBook hoặc Windows** · [Tải bản ZIP](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip) và giải nén toàn bộ. Mở `Hoc-va-tu-kiem.html` để ôn bài hoặc `Kiem-tra.html` để thi thử.
+- **MacBook hoặc Windows** · [Tải bản ZIP](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Codex.zip) và giải nén toàn bộ. Mở `Hoc-va-tu-kiem.html` để ôn bài hoặc `Kiem-tra.html` để thi thử.
 
 [Xem hướng dẫn cài đặt chi tiết](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md)
 
@@ -36,17 +38,17 @@ ChatGPT cần [quyền thao tác trên máy](https://help.openai.com/en/articles
 
 **ChatGPT** · Nếu tài khoản hỗ trợ tải skill lên, [tải gói gia sư KA](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) rồi [làm theo hướng dẫn nhập gói](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md#chatgpt-desktop). Cài KA trên máy không tự thêm gói này vào tài khoản ChatGPT.
 
-**Codex** · Mở lại Codex và gõ `$ka-assistant`. Nếu chưa thấy KA, chọn **Mở thư mục KA** trong ứng dụng KA rồi mở thư mục đó làm dự án trong Codex. Nếu dùng bản ZIP, giữ cả thư mục ẩn `.agents` khi giải nén.
+**Codex** · Mở lại Codex và gõ `$ka-assistant` hoặc `$ka-toan`. Nếu chưa thấy KA, chọn **Mở thư mục KA** trong ứng dụng KA rồi mở thư mục đó làm dự án trong Codex. Nếu dùng bản ZIP, giữ cả thư mục ẩn `.agents` khi giải nén.
 
 </details>
 
 ## Cập nhật bộ skill
 
-**Nếu máy đã cài từ bản 3.2.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
+**Nếu máy đã cài từ bản 3.3.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
 
-> KA, nâng bộ cập nhật và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
+> KA, nâng bộ cập nhật, cài đủ 8 skill gồm ka-toan và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
 
-Bước này nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.3.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
+Bước này cài thêm lệnh `$ka-toan` và nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.4.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
 
 <details>
 <summary>Em đã tải gói riêng hoặc bản ZIP thì cập nhật thế nào?</summary>
@@ -54,7 +56,7 @@ Bước này nâng chương trình khởi động tại chỗ, kể cả khi tra
 | Em đang dùng | Cách cập nhật |
 | --- | --- |
 | Gia sư KA đã nhập vào ChatGPT | [Tải gói gia sư mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-assistant.zip) rồi nhập lại vào ChatGPT. |
-| Bản ZIP trên máy | Trong **Lịch sử**, chọn **Sao lưu tất cả lượt của em**. [Tải bản mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip), giải nén vào thư mục mới, rồi chọn **Nhập bản sao** và dùng lại mã cũ. |
+| Bản ZIP trên máy | Trong **Lịch sử**, chọn **Sao lưu tất cả lượt của em**. [Tải bản mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Codex.zip), giải nén vào thư mục mới, rồi chọn **Nhập bản sao** và dùng lại mã cũ. |
 | Lệnh `$ka-toan` cài riêng trong Codex | [Tải lại gói Toán](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip) rồi cập nhật thư mục `ka-toan` đã cài riêng. Nếu học Toán qua mục 9 của KA, em không cần tải gói này. |
 
 [Xem phiên bản mới nhất](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest) · [Xử lý lỗi cập nhật](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/installer/README.md)
@@ -119,7 +121,7 @@ Em vẫn có thể nhắn tên môn và bài muốn ôn. Ví dụ, “Em đang h
 
 ### Làm bài thi thử
 
-**KA 3.3.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ. [Xem các câu và đề đã tạm tách theo môn](Ngan-hang.md).
+**KA 3.4.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ. [Xem các câu và đề đã tạm tách theo môn](Ngan-hang.md).
 
 **Mở phòng thi từ ChatGPT Desktop**
 
@@ -237,9 +239,11 @@ Kho Toán có **19 bài, 101 câu và cụm câu luyện** trong chat. Em có th
 - **Tập hai (T11–T19)** · Nguyên hàm và tích phân, phương pháp tọa độ trong không gian, xác suất có điều kiện. Thử nhắn “KA, cho em luyện T19 bằng sơ đồ cây.” [Đọc Tập hai tại NXB](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-12-tap-hai.4701686488).
 
 <details>
-<summary>Em muốn dùng riêng lệnh $ka-toan trong Codex?</summary>
+<summary>Em muốn dùng lệnh $ka-toan trong Codex?</summary>
 
-[Tải skill Toán](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip) rồi giải nén. Chép thư mục `ka-toan` chứa `SKILL.md` vào thư mục `.agents/skills` của dự án Codex và mở lại dự án. Thử `$ka-toan Em muốn học T16 về góc trong không gian.` Nếu đã có lệnh này, em không cần cài thêm. Bản tải riêng cập nhật thủ công.
+Nếu đã dùng bộ cài từ 3.4.0, em chỉ cần mở lại Codex và gõ `$ka-toan`.
+
+Nếu chỉ muốn cài riêng môn Toán, [tải skill Toán](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip) rồi giải nén. Chép thư mục `ka-toan` chứa `SKILL.md` vào thư mục `.agents/skills` của dự án Codex và mở lại dự án. Thử `$ka-toan Em muốn học T16 về góc trong không gian.` Nếu đã có lệnh này, em không cần cài thêm. Bản tải riêng cập nhật thủ công.
 
 </details>
 
@@ -277,7 +281,7 @@ KA dùng định dạng tốt nghiệp THPT từ năm 2025 và mẫu Bộ Công 
 
 Khi học sinh gửi lời nhắn ở mục Học với ChatGPT, hỏi ngay “Em muốn ôn Toán, Ngữ văn, Tiếng Anh, Lịch sử hay Địa lí?” rồi đợi. Nếu đã nêu môn, vào bài ngay. Dùng [hướng dẫn gia sư](ChatGPT/Gia-su-2027.txt) và [cách tìm KA trên máy](ChatGPT/KA-Desktop.txt) khi có quyền. Nếu chưa đọc được học liệu, nói rõ và dùng bài tự soạn phù hợp thay vì nhận đã đọc.
 
-Khi em yêu cầu cài, làm theo [hướng dẫn cài KA](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md). Nếu chỉ có liên kết và chưa rõ mục đích, hỏi em muốn học hay cài trên máy. Không tự cài khi em chỉ muốn học.
+Khi em yêu cầu cài trên máy, cài và xác minh đủ 8 skill, gồm cả `ka-toan`, theo [hướng dẫn cài KA](https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md). Nếu chỉ có liên kết và chưa rõ mục đích, hỏi em muốn học hay cài trên máy. Không tự cài khi em chỉ muốn học.
 
 </details>
 

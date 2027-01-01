@@ -21,7 +21,7 @@ using System.Windows.Forms;
 namespace KA {
 public class Package {
     public const string Prefix = ".agents/skills/";
-    public static readonly string[] Names = {"ka-assistant","ka-van","ka-anh","ka-su","ka-dia","ka-cand","ka-planner"};
+    public static readonly string[] Names = {"ka-assistant","ka-van","ka-anh","ka-su","ka-dia","ka-cand","ka-planner","ka-toan"};
     static readonly string[] RootFiles = {"README.md","BAT-DAU.md","Kiem-tra.html","Hoc-va-tu-kiem.html","KA.py","Mo-KA.cmd","Doi-chieu-nguon.csv","Ngan-hang.md","Theo-doi-trang.csv"};
     public readonly Dictionary<string,byte[]> Files = new Dictionary<string,byte[]>(StringComparer.OrdinalIgnoreCase);
     static void Check(bool ok) { if(!ok) throw new InvalidDataException("Gói KA không hợp lệ hoặc thiếu tệp."); }
@@ -43,7 +43,8 @@ public class Package {
             return output.ToArray();
         }
     }
-    public Package(byte[] zip) {
+    public bool Legacy {get;private set;}
+    public Package(byte[] zip,bool allowLegacy=false) {
         Check(zip.Length<=16000000);
         using(var archive=new ZipArchive(new MemoryStream(zip),ZipArchiveMode.Read)) {
             long total=0;
@@ -67,7 +68,14 @@ public class Package {
                 }
             }
         }
+        const string math=Prefix+"ka-toan/";
+        Legacy=!Files.Keys.Any(p=>p.StartsWith(math,StringComparison.Ordinal));
+        if(!Legacy) {
+            foreach(string part in new[]{"agents/openai.yaml","references/chua.md","references/kho-kien-thuc.md"})
+                Check(Files.ContainsKey(math+part));
+        }
         foreach(string name in Names) {
+            if(allowLegacy && Legacy && name=="ka-toan")continue;
             var path=Prefix+name+"/SKILL.md";
             Check(Files.ContainsKey(path) && Regex.IsMatch(Encoding.UTF8.GetString(Files[path]),@"(?m)^name: "+name+@"\s*$"));
         }
@@ -116,10 +124,10 @@ public class Release {
         if((bool)release["draft"] || (bool)release["prerelease"])throw new InvalidDataException();
         var tag=(string)release["tag_name"]; Package.Parse(tag);
         foreach(Dictionary<string,object> asset in (object[])release["assets"]) {
-            if((string)asset["name"]=="KA-2027.zip" && (string)asset["state"]=="uploaded")
+            if((string)asset["name"]=="KA-2027-Codex.zip" && (string)asset["state"]=="uploaded")
                 return new Release {Tag=tag,Digest=(string)asset["digest"]};
         }
-        throw new InvalidDataException("Phiên bản chưa có gói KA-2027.zip.");
+        throw new InvalidDataException("Phiên bản chưa có gói KA-2027-Codex.zip.");
     }
     public byte[] Verify(byte[] bytes) {
         if(Digest!="sha256:"+Package.Hash(bytes))throw new InvalidDataException("Mã kiểm tra SHA-256 không khớp. Đã bỏ qua bản tải.");
@@ -127,7 +135,7 @@ public class Release {
     }
     public byte[] Fetch() {
         Package.Parse(Tag);
-        return Verify(Download(Web+"/releases/download/"+Tag+"/KA-2027.zip",16000000));
+        return Verify(Download(Web+"/releases/download/"+Tag+"/KA-2027-Codex.zip",16000000));
     }
 }
 
@@ -245,10 +253,19 @@ public class Installer {
         Guard(path);Guard(Marker);
         byte[] previous=File.ReadAllBytes(path);
         if(Package.Hash(previous)!=File.ReadAllLines(Marker)[2])throw new InvalidDataException("Không xác minh được bản cài trước.");
-        return new Package(previous);
+        return new Package(previous,true);
     }
+    public bool NeedsSkills() {return Saved().Legacy;}
     public void VerifyPapers() {
         var saved=Saved();
+        if(saved.Legacy)throw new InvalidDataException("Cần nâng cấp KA để cài đủ 8 skill.");
+        foreach(var item in Map(saved)) {
+            if(!item.Key.EndsWith("SKILL.md",StringComparison.OrdinalIgnoreCase) &&
+               item.Key.IndexOf(@"\ka-toan\",StringComparison.OrdinalIgnoreCase)<0)continue;
+            Guard(item.Key);
+            if(!File.Exists(item.Key)||Package.FileHash(item.Key)!=Package.Hash(item.Value))
+                throw new InvalidDataException("Thiếu hoặc sai nội dung skill "+item.Key);
+        }
         var index=new PaperIndex(saved);
         if(index.Revision==null)throw new InvalidDataException("Cần nâng cấp bộ cài KA.");
         foreach(string key in new[]{"Kiem-tra.html",PaperIndex.Name}) {
@@ -265,7 +282,12 @@ public class Installer {
         Version next=Package.Parse(tag);
         if(Tag!=null && next<Package.Parse(Tag))return;
         var old=Tag==null?null:Saved();
-        bool repair=tag==Tag;
+        // Old launchers can already have installed this tag from the compatibility ZIP.
+        bool repair=tag==Tag && !old.Legacy;
+        if(old!=null && old.Legacy && !Project &&
+           (Directory.Exists(Path.Combine(Skills,"ka-toan")) || Directory.Exists(Path.Combine(Home,".codex","skills","ka-toan"))))
+            throw new IOException("Đã có ka-toan cài riêng. Hãy sao lưu và chuyển thư mục đó ra ngoài trước khi nâng KA.");
+        if(!repair && zip==null)throw new InvalidDataException("Cần bộ cài KA đủ 8 skill.");
         var pack=repair?old:new Package(zip);
         var index=new PaperIndex(pack);
         if(index.Revision==null)throw new InvalidDataException("Thiếu danh mục đề.");
@@ -410,7 +432,7 @@ public class Window:Form {
         github.Click+=(s,e)=>Link(Release.Web+"#readme");
         check.Click+=(s,e)=>UpdateKA();
         FormClosing+=(s,e)=>{if(busy)e.Cancel=true;};
-        Shown+=(s,e)=>{if(setup.Tag!=null){EnsureShortcut();UpdateKA();}};
+        Shown+=(s,e)=>{if(setup.Tag!=null){UpdateKA();}};
         DrawState();
     }
     void Place(Control c,string text,int x,int y,int w,int h){
@@ -420,9 +442,9 @@ public class Window:Form {
         bool done=setup.Tag!=null;
         heading.Text=done?"KA Ôn thi 2027   ·   "+setup.Tag:"Cài đặt KA Ôn thi 2027";
         info.Text=done?
-            (setup.Project?"Đã có skill trùng tên. Mở thư mục KA làm dự án trong Codex.":"7 skill đã cài cho tài khoản này. Mở Codex và gõ $ka-assistant.")+
+            (setup.Project?"Đã có skill trùng tên. Mở thư mục KA làm dự án trong Codex.":"8 skill đã cài cho tài khoản này. Mở Codex và gõ $ka-assistant.")+
             "\nÔn và thi trên trình duyệt lưu riêng với chế độ Python.\nDùng cùng một cách mở để theo dõi tiến bộ.":
-            "7 skill Codex  ·  Văn, Toán, Anh, Sử, Địa  ·  Thi thử THPT\n"+
+            "8 skill Codex  ·  Văn, Toán, Anh, Sử, Địa  ·  Thi thử THPT\n"+
             (setup.Project?"Đã có skill cùng tên. KA sẽ cài riêng trong dự án tại ":"Thư mục cài đặt cho tài khoản Windows hiện tại\n")+
             setup.Root;
         study.Visible=folder.Visible=python.Visible=check.Visible=done;
@@ -477,7 +499,7 @@ public class Window:Form {
     public static void RefreshInstalled(Installer target) {
         if(target.Tag==null)throw new InvalidDataException("Chưa cài KA.");
         var latest=Release.Latest();
-        if(Package.Parse(latest.Tag)>Package.Parse(target.Tag))target.Install(latest.Tag,latest.Fetch());
+        if(Package.Parse(latest.Tag)>Package.Parse(target.Tag) || (latest.Tag==target.Tag && target.NeedsSkills()))target.Install(latest.Tag,latest.Fetch());
         else target.Install(target.Tag,null);
     }
     async void UpdateKA(){
@@ -488,9 +510,10 @@ public class Window:Form {
             string result=await Task.Run(delegate {
                 if(Package.Parse(version)>Package.Parse(setup.Tag))setup.Install(version,Resource("bank"));
                 RefreshInstalled(setup);
+                setup.VerifyPapers();
                 return "KA "+setup.Tag+" · Đã xác minh "+setup.PaperCount+" tệp đề của 5 môn, tải "+setup.Downloaded+" tệp. Có thể học ngoại tuyến.";
             });
-            status.Text=result;
+            EnsureShortcut();status.Text=result;
         }catch(WebException){
             status.Text="Chưa kết nối được GitHub. Em vẫn có thể học bằng bản đang cài. KA sẽ thử lại lần sau.";
         }catch(Exception e){
@@ -501,7 +524,7 @@ public class Window:Form {
     [STAThread]
     public static int Main(string[] args) {
         bool requested=args.Length==1;
-        if(args.Length>0 && (!requested||!new[]{"--install","--update","--verify","--verify-papers"}.Contains(args[0])))return 2;
+        if(args.Length>0 && (!requested||!new[]{"--install","--update","--verify","--verify-papers","--verify-skills"}.Contains(args[0])))return 2;
         ServicePointManager.SecurityProtocol=SecurityProtocolType.Tls12;
         Application.EnableVisualStyles();
         Application.SetCompatibleTextRenderingDefault(false);
@@ -512,7 +535,7 @@ public class Window:Form {
                 if(!ok){if(!requested)MessageBox.Show("KA đang mở. Hãy quay lại cửa sổ KA hiện tại.","KA Ôn thi 2027");return 3;}
                 var app=new Installer(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                                       Environment.GetFolderPath(Environment.SpecialFolder.UserProfile));
-                if(requested && (args[0]=="--verify"||args[0]=="--verify-papers"))app.VerifyPapers();
+                if(requested && (args[0]=="--verify"||args[0]=="--verify-papers"||args[0]=="--verify-skills"))app.VerifyPapers();
                 else if(requested && args[0]=="--update"){RefreshInstalled(app);app.VerifyPapers();}
                 else if(requested)InstallFromRequest(app,Application.ExecutablePath,Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory));
                 else Application.Run(new Window(app));

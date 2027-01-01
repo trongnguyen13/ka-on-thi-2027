@@ -9,14 +9,14 @@ export HOME="$sandbox/Học sinh 12"
 mkdir -p "$HOME/KA-2027/Bai-kiem-tra"
 echo keep > "$HOME/KA-2027/Bai-kiem-tra/example"
 git archive --format=zip -o "$sandbox/KA.zip" HEAD -- \
-    .agents/skills/ka-{assistant,van,anh,su,dia,cand,planner} ChatGPT \
+    .agents/skills/ka-{assistant,van,anh,su,dia,cand,planner,toan} ChatGPT \
     README.md BAT-DAU.md Kiem-tra.html Hoc-va-tu-kiem.html KA.py Mo-KA.cmd \
     Doi-chieu-nguon.csv Ngan-hang.md Theo-doi-trang.csv
 digest=$(shasum -a 256 < "$sandbox/KA.zip" | awk '{print $1}')
 git archive --format=zip -o "$sandbox/offline.zip" HEAD -- De-{Toan,Van,Anh,Su,Dia}
 offline_digest=$(shasum -a 256 < "$sandbox/offline.zip" | awk '{print $1}')
 release() {
-    printf '{"draft":false,"prerelease":false,"tag_name":"%s","assets":[{"state":"uploaded","name":"KA-2027.zip","digest":"sha256:%s"},{"state":"uploaded","name":"KA-2027-Offline.zip","digest":"sha256:%s"}]}' \
+    printf '{"draft":false,"prerelease":false,"tag_name":"%s","assets":[{"state":"uploaded","name":"KA-2027-Codex.zip","digest":"sha256:%s"},{"state":"uploaded","name":"KA-2027-Offline.zip","digest":"sha256:%s"}]}' \
         "$1" "${2:-$digest}" "$offline_digest" > "$sandbox/latest.json"
 }
 # Only the test driver replaces network I/O. Each trial uses a fresh Bash process and exit trap.
@@ -26,7 +26,7 @@ trial() {
         download() {
             case "$1" in
                 */releases/latest) cp "$sandbox/latest.json" "$2" ;;
-                */KA-2027.zip) cp "$sandbox/KA.zip" "$2" ;;
+                */KA-2027-Codex.zip) cp "$sandbox/KA.zip" "$2" ;;
                 */KA-2027-Offline.zip) echo full >> "$sandbox/traffic"; cp "$sandbox/offline.zip" "$2" ;;
                 */De-Anh/A001.js)
                     echo A001 >> "$sandbox/traffic"
@@ -56,10 +56,14 @@ trial --install
 trial --install
 /bin/bash installer/Cai-KA.command --verify
 test "$(tail -1 "$marker")" = user
-test -f "$HOME/.agents/skills/ka-assistant/SKILL.md"
+for name in ka-{assistant,van,anh,su,dia,cand,planner,toan}; do
+    test -s "$HOME/.agents/skills/$name/SKILL.md"
+    diff -qr ".agents/skills/$name" "$HOME/.agents/skills/$name"
+done
+trial --verify-skills
 test -L "$HOME/Desktop/KA On thi 2027.app"
 osadecompile "$base/KA On thi 2027.app" | grep -q -- '--update'
-echo 'PASS native app, shortcut, repeat installation and seven skills'
+echo 'PASS native app, shortcut, repeat installation and eight skills'
 study="$base/current/KA"
 test "$(cat "$sandbox/traffic")" = full
 test "$(find "$study" -name '*.js' | wc -l)" -eq 516
@@ -86,6 +90,18 @@ trial --install
 cmp installer/Cai-KA.command "$base/launcher.sh"
 trial --verify-papers
 test "$(grep -c full "$sandbox/traffic")" = 2
+mv "$study/Codex/ka-toan" "$sandbox/hold/math"
+mv "$HOME/.agents/skills/ka-toan" "$sandbox/hold/user-math"
+(cd "$base/current" && find . -type f ! -path ./manifest -print0 | xargs -0 shasum -a 256 | sort) > "$base/current/manifest"
+reject --verify-skills
+mkdir -p "$HOME/.codex/skills/ka-toan"
+reject --install
+rmdir "$HOME/.codex/skills/ka-toan"
+trial --install
+trial --verify-skills
+diff -qr .agents/skills/ka-toan "$HOME/.agents/skills/ka-toan"
+test "$(grep -c full "$sandbox/traffic")" = 2
+echo 'PASS migration from seven to eight skills without downloading papers again'
 echo 'PASS same-tag migration from lightweight core and launcher replacement'
 cmp "$study/ChatGPT/KA-Desktop.txt" "$HOME/.agents/skills/ka-assistant/references/ka-desktop.md"
 test -s "$study/ChatGPT/Bat-dau-KA.txt"
@@ -134,11 +150,18 @@ echo custom >> "$HOME/.agents/skills/ka-anh/SKILL.md"
 reject --update
 test "$(tail -1 "$HOME/.agents/skills/ka-anh/SKILL.md")" = custom
 export HOME="$sandbox/Other"
-mkdir -p "$HOME/.codex/skills/ka-dia"
+mkdir -p "$HOME/.codex/skills/ka-toan"
 trial --install
-test -s "$HOME/Library/Application Support/KA-On-Thi-2027/current/KA/.agents/skills/ka-dia/SKILL.md"
-test ! -e "$HOME/.agents/skills/ka-dia"
+test -s "$HOME/Library/Application Support/KA-On-Thi-2027/current/KA/.agents/skills/ka-toan/SKILL.md"
+test ! -e "$HOME/.agents/skills/ka-toan"
 echo 'PASS preserve edits and project fallback'
+export HOME="$sandbox/Missing"
+cp "$sandbox/KA.zip" "$sandbox/backup.zip"
+zip -qd "$sandbox/KA.zip" .agents/skills/ka-toan/references/chua.md
+release v4.0.0 "$(shasum -a 256 < "$sandbox/KA.zip" | awk '{print $1}')"
+reject --install
+test ! -e "$HOME/.agents/skills/ka-toan"
+mv "$sandbox/backup.zip" "$sandbox/KA.zip"
 export HOME="$sandbox/Bad"
 echo extra > "$sandbox/extra"
 (cd "$sandbox" && zip -q KA.zip extra)

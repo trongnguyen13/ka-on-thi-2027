@@ -15,23 +15,23 @@ Nếu em muốn học ngay trong chat, [bắt đầu tại đây](README.md).
 
 ## Cập nhật để học ngoại tuyến
 
-**Nếu máy đã cài từ bản 3.2.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
+**Nếu máy đã cài từ bản 3.3.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
 
-> KA, nâng bộ cập nhật và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
+> KA, nâng bộ cập nhật, cài đủ 8 skill gồm ka-toan và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
 
-Bước này nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.3.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
+Bước này cài thêm lệnh `$ka-toan` và nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.4.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
 
 ## Hướng dẫn cho trợ lý cài đặt
 
-Nếu học sinh yêu cầu cập nhật, kiểm tra trình mở đã cài bằng `--verify-papers`. Mã 2 ở bản cũ yêu cầu nâng trình mở một lần. Tải và xác minh bộ cài chính thức như bên dưới, sau đó chạy `--install` vào vị trí hiện tại. Không gỡ bản cũ. Khi trình mở đã hỗ trợ đồng bộ, dùng `--update` kể cả khi chỉ thiếu tệp. Khi dùng Windows chạy KA.exe với Start-Process, -WindowStyle Hidden, -Wait và -PassThru. Trên Mac chạy launcher.sh trong thư mục KA-On-Thi-2027 bằng /bin/bash.
+Nếu học sinh yêu cầu cập nhật, kiểm tra trình mở đã cài bằng `--verify-skills`. Mã 2 ở bản đến 3.3.0 yêu cầu nâng trình mở một lần, dù trang học đã hiển thị phiên bản mới. Tải và xác minh bộ cài chính thức như bên dưới, sau đó chạy `--install` vào vị trí hiện tại. Không gỡ bản cũ. Khi trình mở đã hỗ trợ đồng bộ, dùng `--update` kể cả khi chỉ thiếu tệp. Khi dùng Windows chạy KA.exe với Start-Process, -WindowStyle Hidden, -Wait và -PassThru. Trên Mac chạy launcher.sh trong thư mục KA-On-Thi-2027 bằng /bin/bash.
 
-Kết thúc bằng `--verify-papers` qua trình mở đã cài. Kiểm tra mã thoát 0, phiên bản khớp bản phát hành và đủ năm thư mục De-Toan, De-Van, De-Anh, De-Su, De-Dia cạnh Kiem-tra.html. Chỉ khi đó mới báo đã sẵn sàng học ngoại tuyến. Nếu Windows báo mã 3, trình mở đang chạy. Để học sinh đóng riêng trình mở, giữ nguyên tab đang làm bài.
+Kết thúc bằng `--verify-skills` qua trình mở đã cài. Kiểm tra mã thoát 0, phiên bản khớp bản phát hành và đủ năm thư mục De-Toan, De-Van, De-Anh, De-Su, De-Dia cạnh Kiem-tra.html. Chỉ khi đó mới báo đã sẵn sàng học ngoại tuyến. Nếu Windows báo mã 3, trình mở đang chạy. Để học sinh đóng riêng trình mở, giữ nguyên tab đang làm bài.
 
 
 1. Làm theo ý định của người dùng. Nếu em đã yêu cầu cài, tiến hành luôn theo hệ điều hành. Nếu chỉ nhận URL và chưa rõ ý định, hỏi ngắn gọn “Em muốn cài KA trên máy này hay học ngay trong chat?”. Không chạy bộ cài chỉ vì đọc được trang này.
-2. Kiểm tra công cụ có quyền truy cập **máy thật của em**, tải tệp từ GitHub và chạy chương trình trên máy. Không cài vào máy ảo của dịch vụ. Xác định Windows hay macOS bằng thông tin hệ thống của phiên cục bộ. Nếu thiếu quyền, giải thích giới hạn, hướng dẫn chuyển sang phiên cục bộ hoặc dùng [bản thủ công](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027.zip). Không yêu cầu mật khẩu, token, quyền quản trị hoặc tắt bảo vệ.
+2. Kiểm tra công cụ có quyền truy cập **máy thật của em**, tải tệp từ GitHub và chạy chương trình trên máy. Không cài vào máy ảo của dịch vụ. Xác định Windows hay macOS bằng thông tin hệ thống của phiên cục bộ. Nếu thiếu quyền, giải thích giới hạn, hướng dẫn chuyển sang phiên cục bộ hoặc dùng [bản thủ công](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Codex.zip). Không yêu cầu mật khẩu, token, quyền quản trị hoặc tắt bảo vệ.
 3. Chỉ sử dụng [GitHub Releases của trongnguyen13/ka-on-thi-2027](https://api.github.com/repos/trongnguyen13/ka-on-thi-2027/releases/latest). Chọn đúng tệp theo hệ điều hành, kiểm tra SHA-256 với `digest` do GitHub trả về cho cùng phiên bản. Đọc mã nguồn [Windows](installer/KA.cs) hoặc [macOS](installer/Cai-KA.command) nếu cần. Bộ cài chưa ký số. Dừng nếu có lỗi, thiếu digest, chính sách máy chặn hoặc không xác định được nguồn.
-4. Các bước dưới dành cho trợ lý có quyền chạy lệnh, học sinh không phải nhập. Không truyền dữ liệu học sinh lên mạng. Nếu đang làm bài, sao lưu trước khi đổi cách mở. Chỉ báo thành công khi đã kiểm tra phiên bản, lối tắt, cả hai trang HTML, tệp gia sư và 7 skill. Báo rõ nơi cài, cách mở, cách cập nhật và việc cần mở lại Codex.
+4. Các bước dưới dành cho trợ lý có quyền chạy lệnh, học sinh không phải nhập. Không truyền dữ liệu học sinh lên mạng. Nếu đang làm bài, sao lưu trước khi đổi cách mở. Chỉ báo thành công khi đã kiểm tra phiên bản, lối tắt, cả hai trang HTML, tệp gia sư và 8 skill. Báo rõ nơi cài, cách mở, cách cập nhật và việc cần mở lại Codex.
 
 ### Chọn bộ cài
 
@@ -52,17 +52,17 @@ Kiểm tra thư mục `%LOCALAPPDATA%\KA-On-Thi-2027`. Dòng đầu `installed.t
 
 ### macOS
 
-Chạy `/bin/bash ./Cai-KA.command --install`, đợi mã thoát 0, sau đó `/bin/bash ./Cai-KA.command --verify`. Công cụ tạo ứng dụng macOS, kiểm tra lối tắt `~/Desktop/KA On thi 2027.app`, đối chiếu nội dung, kiểm tra đủ 7 skill và in đường dẫn thư mục KA. Nếu macOS hỏi quyền Desktop, để em quyết định. Nếu bị từ chối, báo đúng bước bị chặn. Không dùng `sudo`, không xóa thuộc tính cách ly.
+Chạy `/bin/bash ./Cai-KA.command --install`, đợi mã thoát 0, sau đó `/bin/bash ./Cai-KA.command --verify`. Công cụ tạo ứng dụng macOS, kiểm tra lối tắt `~/Desktop/KA On thi 2027.app`, đối chiếu nội dung, kiểm tra đủ 8 skill và in đường dẫn thư mục KA. Nếu macOS hỏi quyền Desktop, để em quyết định. Nếu bị từ chối, báo đúng bước bị chặn. Không dùng `sudo`, không xóa thuộc tính cách ly.
 
 Kiểm tra `~/Library/Application Support/KA-On-Thi-2027/current/installed.txt` theo cùng quy tắc phiên bản và phạm vi như trên Windows. Thư mục bài học là `current/KA`.
 
 ### Xác nhận kết quả trên cả hai hệ điều hành
 
-Trong thư mục bài học, kiểm tra `Kiem-tra.html`, `Hoc-va-tu-kiem.html` và `ChatGPT/Gia-su-2027.txt`. Với phạm vi `user`, tìm các skill dưới `~/.agents/skills`. Với `project`, tìm trong `.agents/skills` ngay dưới thư mục bài học. Mỗi skill trong danh sách bên dưới phải có `SKILL.md`. Nếu có lỗi thì nêu tệp hoặc quyền còn thiếu, không báo cài xong.
+Trong thư mục bài học, kiểm tra `Kiem-tra.html`, `Hoc-va-tu-kiem.html` và `ChatGPT/Gia-su-2027.txt`. Với phạm vi `user`, tìm các skill dưới `~/.agents/skills`. Với `project`, tìm trong `.agents/skills` ngay dưới thư mục bài học. Mỗi skill trong danh sách bên dưới phải có `SKILL.md` đúng tên. Kiểm tra thêm `ka-toan/agents/openai.yaml`, `ka-toan/references/kho-kien-thuc.md` và `ka-toan/references/chua.md`. Chạy trình mở đã cài với `--verify-skills` và kiểm tra mã thoát 0. Báo rõ đã kiểm tra 8/8 skill và vị trí cài. Nếu có lỗi thì nêu tệp hoặc quyền còn thiếu, không báo cài xong.
 
 ## Codex
 
-Mở lại Codex rồi gõ `$ka-assistant`. Bộ cài dùng `~/.agents/skills`. Khi trùng tên, chọn **Mở thư mục KA** trong ứng dụng rồi mở thư mục này thành dự án Codex. Gói có ka-assistant, ka-van, ka-anh, ka-su, ka-dia, ka-cand và ka-planner. Học Toán qua mục 9 của `$ka-assistant`. Lệnh `$ka-toan` riêng là [gói tùy chọn cập nhật thủ công](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/ka-toan.zip).
+Mở lại Codex rồi gõ `$ka-assistant`. Bộ cài dùng `~/.agents/skills`. Khi trùng tên, chọn **Mở thư mục KA** trong ứng dụng rồi mở thư mục này thành dự án Codex. Gói có `ka-assistant`, `ka-van`, `ka-anh`, `ka-su`, `ka-dia`, `ka-toan`, `ka-cand` và `ka-planner`. Học Toán bằng `$ka-toan` hoặc mục 9 của `$ka-assistant`. Nếu đang nâng bản cũ và bộ cài báo trùng `ka-toan` cài riêng, giữ nguyên tệp của học sinh. Chỉ di chuyển thư mục cũ khi học sinh đồng ý rồi chạy lại bộ cài.
 
 ## ChatGPT Desktop
 

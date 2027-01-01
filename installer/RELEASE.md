@@ -1,13 +1,13 @@
-## KA 3.3.0 · Đồng bộ đề gốc để học ngoại tuyến
+## KA 3.4.0 · Cài đủ 8 skill, gồm cả ka-toan
 
-**Nếu máy đã cài từ bản 3.2.0 trở về trước**, hãy nhắn ChatGPT Desktop hoặc Codex một lần khi ứng dụng có quyền dùng máy.
+Khi nhờ ChatGPT Desktop hoặc Codex có quyền dùng máy cài KA từ liên kết kho, bộ cài Windows và Mac cài đủ 8 skill cho Codex. Mở lại Codex để học qua `$ka-toan` hoặc mục 9 của `$ka-assistant`. Việc nhập gói gia sư vào tài khoản ChatGPT là bước riêng.
 
-> KA, nâng bộ cập nhật và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
+**Máy đã cài đến bản 3.3.0** cần nâng trình mở một lần, kể cả khi trang học đã hiện 3.4.0. Nhắn cho trợ lý trên máy em
 
-Bước này nâng chương trình khởi động tại chỗ, kể cả khi trang học đã hiện 3.3.0. Sau đó, chỉ cần nhắn **KA, cập nhật** hoặc mở **KA On thi 2027** khi có mạng. Lần đầu KA tải kho đề cả năm môn (khoảng 138 MB). Lần sau KA chỉ tải đề thiếu, hỏng hoặc có thay đổi. Đợi xác minh đủ tệp rồi mở lại trang học. Giữ cùng trình duyệt, mã học sinh và cách mở để tiếp tục bài cũ.
+> KA, nâng bộ cập nhật, cài đủ 8 skill gồm ka-toan và đồng bộ đề ngoại tuyến theo https://github.com/trongnguyen13/ka-on-thi-2027/blob/main/INSTALL.md
 
-- Đồng bộ 516 tệp đề và bài luyện vào năm thư mục cạnh trang thi. Kiểm tra SHA-256 từng tệp trước khi chuyển phiên bản.
-- Nếu quá trình tải thất bại, giữ bản đang dùng. Mở lại KA khi có mạng để thử tiếp.
-- Giữ nguyên 1.056 lượt câu chờ duyệt của bốn môn và 479 lượt Toán. Phiên bản này chỉ thay đổi phần mềm và hướng dẫn.
+- Dùng lại đề đã xác minh. Khi cài mới, tải 516 tệp đề năm môn để học ngoại tuyến.
+- Bộ cài kiểm tra 8 skill và các tệp đi kèm của Toán. Giữ nguyên skill đã cài riêng khi trùng tên.
+- Gói KA-2027.zip dành cho trình mở cũ, giữ 7 skill. Dùng KA-2027-Codex.zip hoặc KA-2027-Offline.zip nếu cần giải nén đủ 8 skill.
 
-[Hướng dẫn cài đặt](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v3.3.0/INSTALL.md) · [Gói ngoại tuyến thủ công](https://github.com/trongnguyen13/ka-on-thi-2027/releases/download/v3.3.0/KA-2027-Offline.zip)
+[Hướng dẫn cài đặt](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v3.4.0/INSTALL.md) · [Bản ngoại tuyến](https://github.com/trongnguyen13/ka-on-thi-2027/releases/download/v3.4.0/KA-2027-Offline.zip)
