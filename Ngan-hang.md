@@ -5,6 +5,16 @@
 
 [Phòng kiểm tra](Kiem-tra.html) · [Bảng tra theo tệp](Doi-chieu-nguon.csv) · [Hướng dẫn dùng và sao lưu](BAT-DAU.md)
 
+## Đề gốc Toán 12
+
+[Phòng đề gốc](Kiem-tra.html?goc) có 256 đề trong 254 tệp. Danh mục 5.583 vị trí trước đây đếm một đề mỗi tệp. M048B và M246B bổ sung hai mã thứ hai, mỗi mã 22 câu. Tổng cộng có 5.627 lượt câu, kể cả câu lặp giữa các đề. Có 250 đề thi thử hoặc khảo sát, 5 đề cuối kỳ I và 1 đề thi độc lập.
+
+Trong 5.627 lượt có 3.072 câu chọn đáp án, 1.014 cụm đúng/sai, 1.520 câu trả lời ngắn và 21 câu cần trình bày. KA trích xuất văn bản, công thức, bảng và hình từ tệp gốc rồi dàn trang cho HTML. Hình bổ sung từ phần giải cùng câu được ghi chú. Cách dàn trang có thể khác bản Word.
+
+KA đã rà soát 222 câu còn thiếu đáp án. Trong đó, 30 câu chọn đáp án, 117 cụm đúng/sai và 54 câu trả lời ngắn được chấm tự động. 21 câu tự luận có đáp án mẫu để so từng bước. Nếu dữ kiện có chỗ mâu thuẫn hoặc cần thêm giả thiết, hãy đọc ghi chú ngay trên câu hỏi.
+
+Cả 250 đề THPT đều chấm theo thang 10. Tính cả 6 đề còn lại, KA chấm tự động 5.606 lượt câu. 5.405 đáp án ban đầu được trích từ tài liệu và chưa được giải lại độc lập từng câu. Không cộng số lượt câu với kho KA tự tạo để suy ra số câu khác nhau.
+
 ## Nội dung được thêm
 
 | Môn | Đơn vị bổ sung | Cách dùng |
@@ -33,7 +43,7 @@ Khi tìm tài liệu trên Internet, KA chỉ chọn học liệu lớp 12 do NX
 
 - [Bộ GD&ĐT công bố định dạng tham khảo từ 2025](https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html) và [Học viện Cảnh sát nhân dân giới thiệu các phần thi năm 2026](https://hvcsnd.bocongan.gov.vn/bo-cong-an-cong-bo-de-minh-hoa-ky-thi-danh-gia-tuyen-sinh-cong-an-nhan-dan-nam-2026-13996) là căn cứ giữ cấu trúc luyện. Thời gian 180 phút áp dụng cho toàn bài Bộ Công an. Với Bộ Công an, KA chỉ luyện từng phần của bốn môn.
 
-**Kho Toán v2.6.0** · 3.348 câu và biến thể gồm 1.056 biến thể đã có, 44 bài từ kho luyện và 2.248 câu được KA biên soạn theo dữ kiện hoặc dạng toán trong bộ đề tham khảo. Các mã như M002 I.3 chỉ tệp, phần và câu dùng để tham khảo. Dữ kiện hoặc yêu cầu có thể thay đổi nên hãy xem lời giải của chính đề đang làm. Mã TL05 trong phòng thi dùng đơn vị triệu đồng và TL09 yêu cầu làm tròn đến hàng phần mười để vừa ô trả lời.
+**Kho Toán do KA biên soạn** · 3.348 câu và biến thể gồm 1.056 biến thể đã có, 44 bài từ kho luyện và 2.248 câu được KA biên soạn theo dữ kiện hoặc dạng toán trong bộ đề tham khảo. Các mã như M002 I.3 chỉ tệp, phần và câu dùng để tham khảo. Dữ kiện hoặc yêu cầu có thể thay đổi nên hãy xem lời giải của chính đề đang làm. Mã TL05 trong phòng thi dùng đơn vị triệu đồng và TL09 yêu cầu làm tròn đến hàng phần mười để vừa ô trả lời.
 
 Ở mục **Em muốn ôn kỹ bài nào?**, em chọn một bài hoặc để KA ưu tiên phần còn yếu. Mỗi đề dùng nhiều dạng, hạn chế dùng lại cùng dữ kiện và tránh lặp nguyên câu đã làm. Khi hết câu mới ở một dạng, hãy xem nhãn ôn lại sau khi nộp.
 

@@ -73,3 +73,7 @@ Trên macOS, chạy `/bin/bash installer/test_mac.sh` ở gốc dự án. Thử 
 `python -B installer/test_math.py` kiểm tra thêm các mã mở phòng THPT (TM, TV, TA, TS, TD), từng phần Bộ Công an (CV, CA, CS, CD), LOG, lời nhắn khởi động, lọc hồ sơ, tóm tắt và truy vấn Python. `KA.py --room TM` mở trang chọn Toán trong chế độ Python. `KA.py --progress` nhận một mã qua đầu vào chuẩn và trả JSON tổng hợp, có thể thêm mã phòng để giới hạn kết quả. Các bài thử không đăng nhập hoặc thay đổi tài khoản ChatGPT.
 
 Khi kiểm tra thủ công trên ChatGPT Desktop, dùng mã giả và cuộc trò chuyện riêng, xác nhận công cụ có quyền dùng máy. Thử các câu trong [hướng dẫn](../ChatGPT/KA-Desktop.txt), kiểm tra phòng thi dừng ở màn hình chọn môn. Từ chối quyền để kiểm tra cách chuyển sang học bằng tệp.
+
+## Kho đề gốc Toán
+
+Chạy `python -B installer/test_originals.py` từ thư mục gốc để kiểm tra mã đề, đáp án và SHA-256 của từng tệp. Khi thay dữ liệu, đẩy riêng thư mục De-Toan lên GitHub trước. Đặt mã commit cố định và danh mục có SHA-256 tương ứng trong cả hai trang HTML. Bản cài nhẹ tải đề theo mã. Lệnh build tạo thêm KA-2027-Offline.zip với đủ thư mục De-Toan và De-goc.html. Lệnh publish kèm cả hai gói và SHA256SUMS.txt.

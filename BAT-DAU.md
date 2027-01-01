@@ -1,5 +1,18 @@
 # KA · Ôn Văn, Anh, Sử, Địa và Toán lớp 12 năm 2027
 
+## Làm đề gốc Toán 12
+
+Em có thể nhắn trong ChatGPT Desktop hoặc Codex khi ứng dụng có quyền mở tệp trên máy.
+
+> KA, mở kho đề gốc Toán 12 cho em.
+
+1. Trong phòng thi, chọn **Toán → Làm đề gốc**. Nhập mã học sinh em thường dùng.
+2. Chọn **THPT chấm đủ 10 điểm** để luyện một trong 250 đề. Tìm theo tên trường, mã đề hoặc chủ đề rồi bấm **Làm đề**. Mỗi đề có 22 câu trong 90 phút. Đồng hồ vẫn chạy khi em rời trang.
+3. Sau khi **Nộp bài**, xem điểm và mở lời giải nếu có. Với 5 đề cuối học kỳ I và 1 đề thi độc lập, em tự so bài làm với đáp án mẫu ở phần tự luận.
+4. Mở **Lịch sử đề gốc → Tải lịch sử**. Đính kèm tệp `KA-Toan-de-goc.json` vào ChatGPT và nhắn “So sánh ba bài gần nhất của em và chọn hai chủ đề em cần ôn lại”. Lịch sử này lưu riêng. Hãy mở lại bằng cùng trình duyệt, cùng cách mở và cùng mã học sinh.
+
+**Muốn thi khi mất mạng?** Bản cài thông thường cần mạng khi mở một đề mới và lưu đề trong trình duyệt nếu còn dung lượng. Em có thể [tải cả 256 đề](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Offline.zip), giải nén toàn bộ rồi mở `Kiem-tra.html`. Giữ thư mục `De-Toan` cạnh tệp này.
+
 ## Học cùng ChatGPT Desktop
 
 1. Trong góc tự học hoặc phòng thi, bấm **Học cùng ChatGPT Desktop → Sao chép lời nhắn**.

@@ -147,7 +147,12 @@ class Handler(BaseHTTPRequestHandler):
         if self.headers.get('Host')!=self.origin():
             return self.send({},403)
         path=self.path.split('?',1)[0]
-        if path not in ['/','/Kiem-tra.html','/Hoc-va-tu-kiem.html']:
+        if re.fullmatch(r'/De-Toan/M[0-9]{3}B?\.js',path):
+            packet=ROOT / path[1:]
+            if not packet.is_file():
+                return self.send({},404)
+            return self.send(packet.read_text(encoding='utf-8'),kind='application/javascript')
+        if path not in ['/','/Kiem-tra.html','/Hoc-va-tu-kiem.html','/De-goc.html']:
             return self.send({},404)
         page=ROOT/('Kiem-tra.html' if path=='/' else path[1:])
         self.send(page.read_text(encoding='utf-8-sig').replace('__SESSION__',SESSION),kind='text/html')

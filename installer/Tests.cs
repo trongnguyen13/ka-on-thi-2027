@@ -30,7 +30,7 @@ public class Tests {
     public static void Main(string[] args) {
         System.Net.ServicePointManager.SecurityProtocol=System.Net.SecurityProtocolType.Tls12;
         if(args.Contains("checksums")) {
-            var names=new[]{"Cai-KA.exe","Cai-KA.command","KA-2027.zip","ka-assistant.zip","ka-toan.zip"};
+            var names=new[]{"Cai-KA.exe","Cai-KA.command","KA-2027.zip","ka-assistant.zip","ka-toan.zip","KA-2027-Offline.zip"};
             File.WriteAllLines("output/SHA256SUMS.txt",names.Select(n=>Package.Hash(File.ReadAllBytes(Path.Combine("output",n)))+"  "+n),Encoding.ASCII);
             return;
         }
