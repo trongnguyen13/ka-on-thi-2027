@@ -77,3 +77,9 @@ Khi kiểm tra thủ công trên ChatGPT Desktop, dùng mã giả và cuộc tr�
 ## Kho đề gốc Toán
 
 Chạy `python -B installer/test_originals.py` từ thư mục gốc để kiểm tra mã đề, đáp án và SHA-256 của từng tệp. Khi thay dữ liệu, đẩy riêng thư mục De-Toan lên GitHub trước. Đặt mã commit cố định và danh mục có SHA-256 tương ứng trong cả hai trang HTML. Bản cài nhẹ tải đề theo mã. Lệnh build tạo thêm KA-2027-Offline.zip với đủ thư mục De-Toan và De-goc.html. Lệnh publish kèm cả hai gói và SHA256SUMS.txt.
+
+## Duyệt câu Toán trước khi phát hành
+
+Lệnh phát hành chạy python -I -B installer/test_originals.py bằng Python 3 để đối chiếu hai phòng thi, gói đề và installer/held-math.txt. Máy học sinh không cần Python cho việc này. Khi thay đổi cách chấm, chạy thêm python -B installer/test_original_room.py với Playwright và Chrome.
+
+Giữ mã câu trong danh sách chờ cho đến khi giáo viên duyệt chính xác bản đề, đáp án và lời giải được đề xuất. Lưu phiếu duyệt riêng với mã đề, mã câu, phiên bản, căn cứ, ngày và người duyệt. Không đưa thông tin cá nhân lên GitHub. Sau khi duyệt, đồng bộ gói đề, danh mục, danh sách chờ và các kiểm thử. Không phục hồi nguyên gói cũ. Kiểm tra điểm tối đa, lịch sử, số câu và hướng dẫn trước khi xuất bản.

@@ -1,11 +1,10 @@
-## Toán 12 · Xem lời giải sau mỗi câu
+## Toán 12 · Tách câu chờ giáo viên duyệt
 
-Mở **KA On thi 2027** để cập nhật, vào phòng thi rồi chọn **Toán → Làm đề gốc**. Chọn **THPT chấm đủ 10 điểm** để làm một trong 250 đề, mỗi đề 90 phút. Sau khi nộp, chọn **Xem lời giải** dưới từng câu hoặc vào **Lịch sử đề gốc** để xem tiến bộ.
+Mở **KA On thi 2027** để cập nhật. Chọn **Làm đề kiểm tra → Toán → Làm đề gốc → THPT chấm đủ 10 điểm** để luyện một trong 38 đề, mỗi đề 22 câu trong 90 phút.
 
-- 256 đề với 5.627 lượt câu, bao gồm 5 đề cuối kỳ I và 1 đề thi độc lập.
-- Đã đối chiếu 5.405 lượt câu còn lại. Đổi đáp án 194 lượt và chấp nhận thêm một phương án hợp lệ ở 7 câu. Điểm bài đã nộp vẫn giữ nguyên.
-- Bổ sung 487 lời giải còn thiếu và giải thích thêm 120 câu trắc nghiệm. KA chấm tự động 5.606 lượt câu. 21 câu tự luận có đáp án mẫu.
-- Với đề lỗi hoặc thiếu dữ kiện, hãy đọc ghi chú trước khi làm. [Xem phạm vi kiểm chứng và các điều chỉnh](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v2.8.0/Ngan-hang.md#đề-gốc-toán-12).
-- Bản cài nhẹ tải từng đề từ GitHub khi cần. [Tải cả kho dùng ngoại tuyến](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Offline.zip) rồi giải nén toàn bộ để thi khi không có mạng.
+- KA tạm tách 453 lượt câu ở 216 đề. Các câu này không xuất hiện trong bài làm và không tính vào điểm hay nhận xét điểm yếu.
+- 212 đề THPT còn lại dùng để luyện từng phần. Ví dụ, M242 tạm bỏ câu II.3 nên điểm tối đa là 9. KA giữ số câu như trong đề gốc.
+- Điểm cũ được giữ nguyên. KA chỉ dùng các đề THPT vẫn đủ 10 điểm để so sánh tiến bộ.
+- [Xem phạm vi rà soát](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v2.9.0/Ngan-hang.md#đề-gốc-toán-12). Chưa có xác nhận giáo viên duyệt toàn bộ kho.
 
-Hãy dùng lại cùng trình duyệt và mã học sinh. Lịch sử đề gốc lưu riêng với đề KA tự tạo. Dùng **Tải lịch sử** để lưu kết quả trước khi đổi máy.
+Nếu dùng ZIP, hãy [tải gói ngoại tuyến mới](https://github.com/trongnguyen13/ka-on-thi-2027/releases/latest/download/KA-2027-Offline.zip) và giải nén vào thư mục mới. Hãy tải lịch sử trước khi chuyển máy hoặc thay đổi cách mở phòng thi.

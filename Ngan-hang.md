@@ -11,15 +11,15 @@
 
 Trong 5.627 lượt có 3.072 câu chọn đáp án, 1.014 cụm đúng/sai, 1.520 câu trả lời ngắn và 21 câu cần trình bày. KA trích xuất văn bản, công thức, bảng và hình từ tệp gốc rồi dàn trang cho HTML. Hình bổ sung từ phần giải cùng câu được ghi chú. Cách dàn trang có thể khác bản Word.
 
-KA đã rà soát 222 câu còn thiếu đáp án. Trong đó, 30 câu chọn đáp án, 117 cụm đúng/sai và 54 câu trả lời ngắn được chấm tự động. 21 câu tự luận có đáp án mẫu để so từng bước. Nếu dữ kiện có chỗ mâu thuẫn hoặc cần thêm giả thiết, hãy đọc ghi chú ngay trên câu hỏi.
+### Câu chờ giáo viên duyệt · v2.9.0
 
-Cả 250 đề THPT đều chấm theo thang 10. Tính cả 6 đề còn lại, KA chấm tự động 5.606 lượt câu. Không cộng số lượt câu với kho KA tự tạo để suy ra số câu khác nhau.
+Trong 250 đề THPT có **38 đề đủ 22 câu, 90 phút và 10 điểm**. 212 đề THPT còn lại dùng để luyện từng phần. KA giữ nguyên số thứ tự và chỉ cộng điểm tối đa của những câu còn chấm. KA không quy đổi điểm luyện từng phần sang thang 10.
 
-KA đã giải và đối chiếu 5.405 lượt câu còn lại gồm 3.042 câu trắc nghiệm, 897 cụm đúng/sai và 1.466 câu trả lời ngắn. So với v2.7.0, KA đổi đáp án của 194 lượt câu gồm 36 câu trắc nghiệm, 84 cụm đúng/sai (105 ý) và 74 câu trả lời ngắn. Có thêm 7 câu chấp nhận một trong hai phương án, mỗi câu tối đa 0,25 điểm.
+Trong 256 đề, 453 lượt câu ở 216 đề được tạm tách, gồm 94 câu chọn đáp án, 190 cụm đúng/sai và 169 câu trả lời ngắn. Danh sách gồm các câu đã đổi đáp án, có nhiều phương án hợp lệ hoặc có ghi chú về cách hiểu, dữ kiện hay làm tròn. Các nhóm này có thể trùng nhau. Đây là danh sách cần duyệt, chưa có kết luận rằng mọi câu trong danh sách đều sai.
 
-KA bổ sung lời giải cho 487 câu còn trống và viết thêm cách làm cho 120 câu trắc nghiệm có lời giải quá ngắn. Cả 5.627 lượt câu đều có lời giải hoặc đáp án mẫu. Một số lời giải chi tiết được giữ từ tài liệu nguồn.
+Gói học sinh còn 5.153 lượt chấm tự động và 21 câu tự luận có hướng dẫn để tự đối chiếu. Các lượt câu bị tách không xuất hiện khi làm bài, không tính vào điểm và không dùng để nhận xét kiến thức yếu. Bài cũ được giữ điểm và đánh dấu khi có câu đang chờ duyệt. Khi so sánh tiến bộ, chỉ dùng đề THPT chấm đủ 10 điểm.
 
-**Cách đọc đính chính** · Trong nhóm 5.405 lượt, 279 lượt có ghi chú về dữ kiện, hình, thuật ngữ hoặc quy tắc làm tròn. Khi đề thiếu dữ kiện hoặc có lỗi in, KA ghi rõ quy ước hoặc điều chỉnh bài luyện. Ví dụ, M246 câu I.9 và M246B câu I.10 dùng chiều cao thay thế vì bản gốc ghi một góc thay cho độ dài. Kết quả ở những câu này chỉ áp dụng cho bài hiển thị. Đây là bản đối chiếu của KA bằng AI, chưa qua thẩm định của giáo viên. Điểm bài đã nộp được giữ nguyên.
+[Xem mã câu chờ duyệt](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v2.9.0/installer/held-math.txt). Chỉ đưa một câu trở lại sau khi giáo viên duyệt đề, đáp án và lời giải của phiên bản sửa, rồi kiểm tra lại cách chấm. KA đã dùng AI đối chiếu kho Toán. Chưa có xác nhận giáo viên duyệt toàn bộ kho.
 
 ## Nội dung được thêm
 

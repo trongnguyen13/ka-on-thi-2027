@@ -13,6 +13,7 @@ if not defined LOCAL_SHA exit /b 1
 if not "%LOCAL_SHA%"=="%REMOTE_SHA%" goto dirty
 git ls-files --others --exclude-standard >nul || exit /b 1
 for /f "delims=" %%i in ('git ls-files --others --exclude-standard') do goto dirty
+python -I -B installer\test_originals.py || exit /b 1
 call installer\build.cmd %TAG% || exit /b 1
 call installer\test.cmd || exit /b 1
 set "PRIOR="
