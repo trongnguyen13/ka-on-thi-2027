@@ -259,9 +259,11 @@ public class Installer {
     public void VerifyPapers() {
         var saved=Saved();
         if(saved.Legacy)throw new InvalidDataException("Cần nâng cấp KA để cài đủ 8 skill.");
+        var primary=(Project?Path.Combine(App,".agents","skills"):Skills)+Path.DirectorySeparatorChar;
+        var mirror=Path.Combine(App,"Codex")+Path.DirectorySeparatorChar;
         foreach(var item in Map(saved)) {
-            if(!item.Key.EndsWith("SKILL.md",StringComparison.OrdinalIgnoreCase) &&
-               item.Key.IndexOf(@"\ka-toan\",StringComparison.OrdinalIgnoreCase)<0)continue;
+            if(!item.Key.StartsWith(primary,StringComparison.OrdinalIgnoreCase) &&
+               !item.Key.StartsWith(mirror,StringComparison.OrdinalIgnoreCase))continue;
             Guard(item.Key);
             if(!File.Exists(item.Key)||Package.FileHash(item.Key)!=Package.Hash(item.Value))
                 throw new InvalidDataException("Thiếu hoặc sai nội dung skill "+item.Key);
@@ -442,7 +444,7 @@ public class Window:Form {
         bool done=setup.Tag!=null;
         heading.Text=done?"KA Ôn thi 2027   ·   "+setup.Tag:"Cài đặt KA Ôn thi 2027";
         info.Text=done?
-            (setup.Project?"Đã có skill trùng tên. Mở thư mục KA làm dự án trong Codex.":"8 skill đã cài cho tài khoản này. Mở Codex và gõ $ka-assistant.")+
+            (setup.Project?"Đã có skill trùng tên. Mở thư mục KA làm dự án trong Codex.":"Mở lại Codex và gõ $ka-assistant hoặc $ka-toan.")+
             "\nÔn và thi trên trình duyệt lưu riêng với chế độ Python.\nDùng cùng một cách mở để theo dõi tiến bộ.":
             "8 skill Codex  ·  Văn, Toán, Anh, Sử, Địa  ·  Thi thử THPT\n"+
             (setup.Project?"Đã có skill cùng tên. KA sẽ cài riêng trong dự án tại ":"Thư mục cài đặt cho tài khoản Windows hiện tại\n")+
@@ -491,8 +493,8 @@ public class Window:Form {
     async void FirstInstall() {
         try{
             busy=true;DrawState();status.Text="Đang cài KA và tải kho đề năm môn (khoảng 138 MB)…";
-            await Task.Run(()=>setup.Install(version,Resource("bank")));EnsureShortcut();
-            status.Text="Đã xác minh "+setup.PaperCount+" tệp đề. Có thể học ngoại tuyến.";
+            await Task.Run(()=>{setup.Install(version,Resource("bank"));setup.VerifyPapers();});EnsureShortcut();
+            status.Text="Đã xác minh 8 skill và "+setup.PaperCount+" tệp đề. Có thể học ngoại tuyến.";
         }catch(Exception e){MessageBox.Show(e.Message,Text);}
         finally{busy=false;DrawState();}
     }
@@ -511,7 +513,7 @@ public class Window:Form {
                 if(Package.Parse(version)>Package.Parse(setup.Tag))setup.Install(version,Resource("bank"));
                 RefreshInstalled(setup);
                 setup.VerifyPapers();
-                return "KA "+setup.Tag+" · Đã xác minh "+setup.PaperCount+" tệp đề của 5 môn, tải "+setup.Downloaded+" tệp. Có thể học ngoại tuyến.";
+                return "KA "+setup.Tag+" · Đã xác minh 8 skill và "+setup.PaperCount+" tệp đề của 5 môn, tải "+setup.Downloaded+" tệp. Có thể học ngoại tuyến.";
             });
             EnsureShortcut();status.Text=result;
         }catch(WebException){

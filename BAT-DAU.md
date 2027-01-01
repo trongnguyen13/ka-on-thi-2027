@@ -158,7 +158,7 @@ Có 71 bài chính và 6 phần ôn, tổng cộng 154 thẻ và 231 câu tự s
 
 ## Em dùng Codex
 
-Mở thư mục chứa README.md và Kiem-tra.html trong Codex. Bảy skill nằm trong `.agents/skills/`. Nếu chưa thấy, đóng rồi mở lại Codex và tạo cuộc trò chuyện trong chính thư mục này.
+Mở thư mục chứa README.md và Kiem-tra.html trong Codex. Bộ cài mới có tám skill, gồm cả $ka-toan. Với bản ZIP dành cho Codex, các skill nằm trong `.agents/skills/`. Nếu chưa thấy, đóng rồi mở lại Codex và tạo cuộc trò chuyện trong chính thư mục này.
 
 | Mục tiêu | Tin nhắn có thể dùng ngay |
 |---|---|

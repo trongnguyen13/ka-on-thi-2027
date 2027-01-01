@@ -165,7 +165,7 @@ public class Tests {
             cli.Install("v999.0.0",updated);
             cli.VerifyPapers();
             Check(cli.Downloaded==1 && Package.FileHash(one)==newer,"one changed paper across releases");
-            Check(File.Exists(cli.Launcher) && File.Exists(Path.Combine(cliDesktop,"KA On thi 2027.lnk")) && Directory.GetDirectories(cli.Skills).Length==7,"assistant install and repeat");
+            Check(File.Exists(cli.Launcher) && File.Exists(Path.Combine(cliDesktop,"KA On thi 2027.lnk")) && Directory.GetDirectories(cli.Skills).Length==sources.Length,"assistant install and repeat");
             Check(!app.Project && app.Tag==null,"new user");
             string student=Path.Combine(home,"KA-2027","Bai-kiem-tra","keep.json");
             Directory.CreateDirectory(Path.GetDirectoryName(student));File.WriteAllText(student,"private");
