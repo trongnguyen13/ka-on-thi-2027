@@ -13,7 +13,13 @@ Trong 5.627 lượt có 3.072 câu chọn đáp án, 1.014 cụm đúng/sai, 1.5
 
 KA đã rà soát 222 câu còn thiếu đáp án. Trong đó, 30 câu chọn đáp án, 117 cụm đúng/sai và 54 câu trả lời ngắn được chấm tự động. 21 câu tự luận có đáp án mẫu để so từng bước. Nếu dữ kiện có chỗ mâu thuẫn hoặc cần thêm giả thiết, hãy đọc ghi chú ngay trên câu hỏi.
 
-Cả 250 đề THPT đều chấm theo thang 10. Tính cả 6 đề còn lại, KA chấm tự động 5.606 lượt câu. 5.405 đáp án ban đầu được trích từ tài liệu và chưa được giải lại độc lập từng câu. Không cộng số lượt câu với kho KA tự tạo để suy ra số câu khác nhau.
+Cả 250 đề THPT đều chấm theo thang 10. Tính cả 6 đề còn lại, KA chấm tự động 5.606 lượt câu. Không cộng số lượt câu với kho KA tự tạo để suy ra số câu khác nhau.
+
+KA đã giải và đối chiếu 5.405 lượt câu còn lại gồm 3.042 câu trắc nghiệm, 897 cụm đúng/sai và 1.466 câu trả lời ngắn. So với v2.7.0, KA đổi đáp án của 194 lượt câu gồm 36 câu trắc nghiệm, 84 cụm đúng/sai (105 ý) và 74 câu trả lời ngắn. Có thêm 7 câu chấp nhận một trong hai phương án, mỗi câu tối đa 0,25 điểm.
+
+KA bổ sung lời giải cho 487 câu còn trống và viết thêm cách làm cho 120 câu trắc nghiệm có lời giải quá ngắn. Cả 5.627 lượt câu đều có lời giải hoặc đáp án mẫu. Một số lời giải chi tiết được giữ từ tài liệu nguồn.
+
+**Cách đọc đính chính** · Trong nhóm 5.405 lượt, 279 lượt có ghi chú về dữ kiện, hình, thuật ngữ hoặc quy tắc làm tròn. Khi đề thiếu dữ kiện hoặc có lỗi in, KA ghi rõ quy ước hoặc điều chỉnh bài luyện. Ví dụ, M246 câu I.9 và M246B câu I.10 dùng chiều cao thay thế vì bản gốc ghi một góc thay cho độ dài. Kết quả ở những câu này chỉ áp dụng cho bài hiển thị. Đây là bản đối chiếu của KA bằng AI, chưa qua thẩm định của giáo viên. Điểm bài đã nộp được giữ nguyên.
 
 ## Nội dung được thêm
 

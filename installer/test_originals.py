@@ -23,6 +23,8 @@ def main():
     assert ids == {f.stem for f in (ROOT / 'De-Toan').glob('*.js')}
     formats = {'mc': '[ABCD]', 'tf': '[ĐS]{4}', 'num': r'-?\d+(?:\.\d+)?'}
     reviewed = Counter()
+    audited = Counter()
+    multi = set()
     keys = {}
     total = graded = full = 0
     for p in papers:
@@ -33,6 +35,7 @@ def main():
         prefix = b'window.KA_PAPER='
         assert raw.startswith(prefix) and raw.endswith(b';\n')
         data = json.loads(raw[len(prefix):-2])
+        assert data['edition'] == 28
         qs = data['qs']
         assert data['id'] == name and len(qs) == p['count'] == len(p['topics'])
         assert sum(bool(q['key']) for q in qs) == p['graded']
@@ -45,6 +48,14 @@ def main():
             assert ref not in keys and q['body'].strip(), ref
             keys[ref] = q['key']
             total += 1
+            assert q['explain'].strip(), ref
+            assert bool(q.get('verified')) != bool(q.get('audited')), ref
+            if q.get('audited'):
+                audited[q['type']] += 1
+            if q['type'] == 'mc' and 'accept' in q:
+                assert q['key'] in q['accept'] and len(set(q['accept'])) == 2, ref
+                assert set(q['accept']) <= set('ABCD') and q['note'], ref
+                multi.add(ref)
             if q.get('verified'):
                 reviewed[q['type']] += 1
                 assert q['explain'].strip(), ref
@@ -53,13 +64,18 @@ def main():
             else:
                 assert re.fullmatch(formats[q['type']], q['key']), ref
                 graded += 1
-            for n in re.findall(r'⟨(\d+)⟩', q['body'] + q['explain']):
+            for n in re.findall(r'⟨(\d+)⟩', q['body'] + q['explain'] + q.get('sourceSolution', '')):
                 assert int(n) < len(data['pics']), ref
     assert (total, graded, full) == (5627, 5606, 250)
+    assert audited == dict(mc=3042, tf=897, num=1466)
+    assert len(multi) == 7 and ('M072', 'I.1') in multi
+    assert keys['M016', 'III.2'] == '0.25'
+    assert keys['M092', 'III.1'] == '5880'
     assert reviewed == dict(mc=30, tf=117, num=54, essay=21)
     assert keys['M178', 'III.5'] == '8.97'
     assert keys['M012', 'III.5'] == '11664'
     print(f'PASS {len(ids)} papers, {total} items, {graded} graded, {full} complete THPT papers')
+    print('Audited', sum(audited.values()), dict(audited))
     print('Reviewed', sum(reviewed.values()), dict(reviewed))
 
 
