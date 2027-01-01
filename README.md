@@ -117,7 +117,7 @@ Em vẫn có thể nhắn tên môn và bài muốn ôn. Ví dụ, “Em đang h
 
 ### Làm bài thi thử
 
-**KA 3.0.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ. [Xem các câu và đề đã tạm tách theo môn](Ngan-hang.md).
+**KA 3.1.0** · Em mở **KA On thi 2027** để cập nhật rồi chọn **Làm đề kiểm tra**. Nếu bài cũ hiện **Chờ duyệt**, em vẫn xem được bài làm. Hãy làm đề mới để lấy điểm. KA bỏ qua lượt đang chờ khi so sánh tiến bộ. [Xem các câu và đề đã tạm tách theo môn](Ngan-hang.md).
 
 **Mở phòng thi từ ChatGPT Desktop**
 
@@ -161,7 +161,7 @@ Em có thể nhắn trong ChatGPT Desktop hoặc Codex khi ứng dụng có quy�
 > KA, mở kho đề gốc Toán 12 cho em.
 
 1. Trong phòng thi, chọn **Toán → Làm đề gốc**. Nhập mã học sinh em thường dùng.
-2. Chọn **THPT chấm đủ 10 điểm** để luyện một trong 38 đề đủ cấu trúc. Tìm theo tên trường, mã đề hoặc chủ đề rồi bấm **Làm đề**. Mỗi đề có 22 câu trong 90 phút. Đồng hồ vẫn chạy khi em rời trang.
+2. Chọn **THPT chấm đủ 10 điểm** để luyện một trong 31 đề đủ cấu trúc. Tìm theo tên trường, mã đề hoặc chủ đề rồi bấm **Làm đề**. Mỗi đề có 22 câu trong 90 phút. Đồng hồ vẫn chạy khi em rời trang.
 3. Nếu đề có nhãn **Luyện từng phần**, bỏ qua số câu đang chờ giáo viên duyệt. Ví dụ, đề M242 tạm bỏ câu II.3 nên điểm tối đa là 9. Sau khi **Nộp bài**, chọn **Xem lời giải** dưới từng câu. Với câu đúng/sai, KA chỉ rõ ý em cần xem lại. Với 5 đề cuối học kỳ I và 1 đề thi độc lập, em tự so bài làm với đáp án mẫu ở phần tự luận.
 4. Mở **Lịch sử đề gốc → Tải lịch sử**. Đính kèm tệp `KA-Toan-de-goc.json` vào ChatGPT và nhắn “So sánh ba bài gần nhất của em và chọn hai chủ đề em cần ôn lại”. Lịch sử này lưu riêng. Hãy mở lại bằng cùng trình duyệt, cùng cách mở và cùng mã học sinh.
 

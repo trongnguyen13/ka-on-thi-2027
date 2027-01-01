@@ -20,7 +20,7 @@ def main():
             let count = 0, graded = 0, completeCount = 0, held = 0;
             for (const p of catalog) {
                 paper = await loadPaper(p.id);
-                r = {schema:29, code:p.id, answers:paper.qs.map(q => q.key)};
+                r = {schema:31, code:p.id, answers:paper.qs.map(q => q.key)};
                 r.result = calculate();
                 if (r.result.count !== p.graded || r.result.points !== r.result.possible ||
                     (full(p) && r.result.points !== 10)) throw Error(p.id);
@@ -68,21 +68,34 @@ def main():
             if (!document.querySelector('#exam h1').textContent.includes('10 / 10') ||
                 document.querySelector('#q14') || historyEntry(r).compareFull || !historyEntry(r).warning ||
                 document.querySelector('#exam').textContent.includes('Em nên ôn lại')) throw Error('legacy');
+            // A 3.0 attempt must only gain a warning when more items were withdrawn.
+            if (hasNewExclusions({...r, schema:29})) throw Error('unchanged 3.0 paper');
+            paper = await loadPaper('M072');
+            r = {schema:29, code:'M072', start:100, end:200, answers:paper.qs.map(q=>q.key)};
+            r.result = calculate();
+            r.result.review = ['T01'];
+            r.result.label = '8,75 / 8,75';
+            render();
+            if (!historyEntry(r).warning || historyEntry(r).compareFull ||
+                document.querySelector('#q14') ||
+                !document.querySelector('#exam h1').textContent.includes('8,75 / 8,75') ||
+                document.querySelector('#exam').textContent.includes('Em nên ôn lại') ||
+                hasNewExclusions({...r, schema:31})) throw Error('new exclusions');
             r = null;
             paper = null;
             return [count, graded, completeCount, held];
         }""")
-        assert counts == [5627, 5153, 38, 453], counts
+        assert counts == [5627, 5127, 31, 479], counts
         page.goto((ROOT / 'Kiem-tra.html').as_uri() + '?goc')
         page.wait_for_selector('#home h1')
         page.fill('#person', 'TEST')
         page.fill('#search', 'M072')
         page.click('[data-code="M072"]')
         page.wait_for_selector('#q1')
-        assert not page.locator('#q0, #q15').count()
-        assert '0/20' in page.inner_text('#progress')
+        assert not page.locator('#q0, #q14, #q15').count()
+        assert '0/19' in page.inner_text('#progress')
         page.click('#q1 button[data-val="D"]')
-        assert '1/20' in page.inner_text('#progress')
+        assert '1/19' in page.inner_text('#progress')
         page.wait_for_selector('#nav button.done[data-jump="1"]')
         page.reload()
         page.wait_for_selector('#home h1')
@@ -92,13 +105,13 @@ def main():
         assert not page.locator('article details').count()
         page.click('#finish')
         page.wait_for_selector('#q1 .result')
-        assert '0,25 / 8,75' in page.inner_text('#exam h1')
-        assert 'I.1, II.4' in page.inner_text('#exam .notice')
+        assert '0,25 / 7,75' in page.inner_text('#exam h1')
+        assert 'I.1, II.3, II.4' in page.inner_text('#exam .notice')
         page.click('#back')
         page.click('#logBtn')
         page.locator('#history button[data-record]').first.click()
         page.wait_for_selector('#q1 .result')
-        assert '0,25 / 8,75' in page.inner_text('#exam h1')
+        assert '0,25 / 7,75' in page.inner_text('#exam h1')
         assert not errors, errors
         print('PASS offline grading, quarantine, review, history', counts)
         browser.close()

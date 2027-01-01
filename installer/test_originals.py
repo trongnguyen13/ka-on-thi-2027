@@ -23,8 +23,8 @@ def main():
     assert ids == {f.stem for f in (ROOT / 'De-Toan').glob('*.js')}
     formats = {'mc': '[ABCD]', 'tf': '[ĐS]{4}', 'num': r'-?\d+(?:\.\d+)?'}
     held = json.loads((ROOT / 'installer/held-math.txt').read_text('utf-8'))
-    assert len(held) == 216 and set(held) <= ids
-    assert sum(map(len, held.values())) == 453
+    assert len(held) == 223 and set(held) <= ids
+    assert sum(map(len, held.values())) == 479
     types = Counter()
     keys = {}
     total = graded = full = 0
@@ -36,7 +36,7 @@ def main():
         prefix = b'window.KA_PAPER='
         assert raw.startswith(prefix) and raw.endswith(b';\n')
         data = json.loads(raw[len(prefix):-2])
-        assert data['edition'] == 29
+        assert data['edition'] == p.get('edition', 29) in (29, 31)
         qs = data['qs']
         assert data['id'] == name and len(qs) == p['count'] == len(p['topics'])
         assert sum(bool(q['key']) for q in qs) == p['graded']
@@ -59,6 +59,12 @@ def main():
                                  reason='Chờ giáo viên duyệt', explain='', tags=[]), ref
                 assert p['topics'][i] == []
                 continue
+            if ref == ('M146', 'III.21'):
+                assert '6√391/25' in q['explain'] and '84√2/25' not in q['explain']
+            if ref == ('M094', 'II.4'):
+                assert 't ∈ ℝ' in q['body']
+            if ref == ('M258', 'Tự luận.3'):
+                assert '(J)' in q['body'] and '490 J' in q['explain']
             assert q['explain'].strip() and q['body'].strip(), ref
             assert bool(q.get('verified')) != bool(q.get('audited')), ref
             assert not q.get('note') and not q.get('accept') and not q.get('changed'), ref
@@ -71,9 +77,11 @@ def main():
                 assert int(n) < len(data['pics']), ref
                 used.add(int(n))
         assert used == set(range(len(data['pics']))), name
-    assert (total, graded, full) == (5627, 5153, 38)
-    assert types == dict(mc=2978, tf=824, num=1351, essay=21, held=453)
+    assert (total, graded, full) == (5627, 5127, 31)
+    assert types == dict(mc=2973, tf=818, num=1336, essay=21, held=479)
     assert not keys['M242', 'II.3'] and not keys['M002', 'II.1']
+    assert not keys['M072', 'II.3'] and not keys['M047', 'III.1']
+    assert sum(bool(p.get('newHeld')) for p in papers) == 24
     assert keys['M178', 'III.5'] == '8.97'
     print(f'PASS {len(ids)} papers, {total} slots, {graded} graded, {full} complete THPT papers')
     print('Types', dict(types))

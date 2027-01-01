@@ -1,12 +1,12 @@
 # Ngân hàng đề lớp 12 · Bản mở rộng
 
-## Rà soát năm môn · KA 3.0.0
+## Rà soát năm môn · KA 3.0.0 và bản cập nhật Toán 3.1.0
 
 **Khi em thấy “Chờ duyệt”**, em vẫn xem được câu hỏi và phần đã trả lời. Hãy chọn đề mới để lấy điểm. KA tạm ngừng chấm cả lượt cũ nếu nhận diện được câu chờ duyệt. Điểm đã lưu của lượt đó không dùng để so sánh tiến bộ. Đề gốc Toán vẫn có quy tắc riêng ở phần dưới.
 
 | Môn | Đã kiểm tra | Quyết định cho phòng thi |
 |---|---|---|
-| Toán | 101 bài trong skill. Kiểm tra công thức, đáp án và các mẫu sinh 3.348 câu hoặc biến thể. Đối chiếu 256 bộ đề gốc với hồ sơ kiểm chứng đã có. | Giữ 5.153 lượt chấm tự động, 21 lượt tự luận đối chiếu và 453 lượt chờ duyệt. Có 38 đề THPT chấm đủ 10 điểm. |
+| Toán | 101 bài trong skill. Kiểm tra công thức, đáp án và các mẫu sinh 3.348 câu hoặc biến thể. Giải lại 5.627 lượt câu trong 256 đề gốc ở bản 3.1.0. | Giữ 5.127 lượt chấm tự động, 21 lượt tự luận đối chiếu và 479 lượt chờ duyệt. Có 31 đề THPT chấm đủ 10 điểm. |
 | Ngữ văn | Đối chiếu yêu cầu, ngữ liệu và gợi ý chấm của 46 đề, mỗi đề 7 nhiệm vụ. | Dùng 21 đề trong nhóm này. Tạm tách 25 đề vì có câu thiếu dữ kiện, khác yêu cầu chấm hoặc cần xác minh. Các bài và tình huống KA tự soạn là nhóm riêng. |
 | Tiếng Anh | 959 vị trí câu hỏi, gồm câu theo mẫu và câu trong bài đọc. | Giữ 848, tạm tách 111, có trường hợp phải bỏ cả cụm. Ngoài phòng thi, bài AN09 chỉ tính câu tự kiểm 2 và 3. Phần nghe chờ tệp chính thức. |
 | Lịch sử | Giải đối chiếu 1.712 mục cố định, mỗi cụm đúng sai là một mục. Kiểm tra 46 mốc niên biểu. | Giữ 1.517 mục cố định, tạm tách 195. Hai nhóm S034 và S042 có nhiều lựa chọn lệch đáp án nguồn. |
@@ -35,15 +35,26 @@ Các số trên có đơn vị khác nhau. Một cụm đúng sai có bốn ý. 
 
 Trong 5.627 lượt có 3.072 câu chọn đáp án, 1.014 cụm đúng/sai, 1.520 câu trả lời ngắn và 21 câu cần trình bày. KA trích xuất văn bản, công thức, bảng và hình từ tệp gốc rồi dàn trang cho HTML. Hình bổ sung từ phần giải cùng câu được ghi chú. Cách dàn trang có thể khác bản Word.
 
-### Câu chờ giáo viên duyệt · v2.9.0
+### Giải lại đề gốc và đối chiếu lời giải · KA 3.1.0
 
-Trong 250 đề THPT có **38 đề đủ 22 câu, 90 phút và 10 điểm**. 212 đề THPT còn lại dùng để luyện từng phần. KA giữ nguyên số thứ tự và chỉ cộng điểm tối đa của những câu còn chấm. KA không quy đổi điểm luyện từng phần sang thang 10.
+KA tách đề khỏi đáp án và lời giải cũ, lưu kết quả giải hoặc lý do chưa thể kết luận cho từng mã câu. Một cụm đúng/sai được tính một lượt. Các câu lặp giữa các đề vẫn có mã riêng.
 
-Trong 256 đề, 453 lượt câu ở 216 đề được tạm tách, gồm 94 câu chọn đáp án, 190 cụm đúng/sai và 169 câu trả lời ngắn. Danh sách gồm các câu đã đổi đáp án, có nhiều phương án hợp lệ hoặc có ghi chú về cách hiểu, dữ kiện hay làm tròn. Các nhóm này có thể trùng nhau. Đây là danh sách cần duyệt, chưa có kết luận rằng mọi câu trong danh sách đều sai.
+- Trong 5.153 lượt từng được chấm tự động, 5.122 kết quả ban đầu trùng khóa. KA xem lại 31 lượt còn lệch hoặc chưa rõ. Sau khi đối chiếu đề và hình, 23 lượt giữ đáp án và 8 lượt chuyển sang chờ duyệt.
+- Thêm 18 lượt trùng khóa nhưng đề, hình hoặc giả thiết cần làm rõ cũng được tách ra. Ví dụ, nếu không yêu cầu phân số tối giản thì 1/8 và 2/16 cho hai tổng tử và mẫu khác nhau.
+- Giữ nguyên toàn bộ 453 lượt chờ duyệt trước đó. Không dùng kết quả trùng khóa để tự động đưa câu trở lại.
+- Rà lại 21 lời giải tự luận, sửa kết quả hình học ở M146 III.21, bổ sung kết quả chính xác ở M258 Tự luận.1 và sửa đơn vị công ở M258 Tự luận.3. Phục hồi một số ký hiệu ℝ bị hiện thành ô vuông.
 
-Gói học sinh còn 5.153 lượt chấm tự động và 21 câu tự luận có hướng dẫn để tự đối chiếu. Các lượt câu bị tách không xuất hiện khi làm bài, không tính vào điểm và không dùng để nhận xét kiến thức yếu. Bài cũ được giữ điểm và đánh dấu khi có câu đang chờ duyệt. Khi so sánh tiến bộ, chỉ dùng đề THPT chấm đủ 10 điểm.
+Đối chiếu kết hợp lời giải độc lập của AI với kiểm tra tự động theo mã câu, đáp án, nội dung lời giải và hình tham chiếu. Các trường hợp có dấu hiệu bất thường được xem riêng. Kết quả trùng đáp án chưa xác nhận từng bước biến đổi hoặc từng hình trong lời giải nguồn. Hãy báo mã đề và số câu nếu em thấy điểm chưa hợp lý.
 
-[Xem mã câu chờ duyệt](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v2.9.0/installer/held-math.txt). Chỉ đưa một câu trở lại sau khi giáo viên duyệt đề, đáp án và lời giải của phiên bản sửa, rồi kiểm tra lại cách chấm. KA đã dùng AI đối chiếu kho Toán. Chưa có xác nhận giáo viên duyệt toàn bộ kho.
+### Câu chờ giáo viên duyệt · v3.1.0
+
+Trong 250 đề THPT có **31 đề đủ 22 câu, 90 phút và 10 điểm**. 219 đề THPT còn lại dùng để luyện từng phần. KA giữ nguyên số thứ tự và chỉ cộng điểm tối đa của những câu còn chấm. KA không quy đổi điểm luyện từng phần sang thang 10.
+
+Trong 256 đề, 479 lượt câu ở 223 đề đang chờ giáo viên duyệt, gồm 99 câu chọn đáp án, 196 cụm đúng/sai và 184 câu trả lời ngắn. Một số câu có thể giải được theo cách hiểu thông thường nhưng cần làm rõ giả thiết, hình vẽ hoặc cách làm tròn trước khi chấm.
+
+Gói học sinh còn 5.127 lượt chấm tự động và 21 câu tự luận có hướng dẫn để tự đối chiếu. Các lượt câu bị tách không xuất hiện khi làm bài, không tính vào điểm và không dùng để nhận xét kiến thức yếu. Bài cũ được giữ điểm và đánh dấu khi có câu đang chờ duyệt. Khi so sánh tiến bộ, chỉ dùng đề THPT chấm đủ 10 điểm.
+
+[Xem mã câu chờ duyệt](https://github.com/trongnguyen13/ka-on-thi-2027/blob/v3.1.0/installer/held-math.txt). Chỉ đưa một câu trở lại sau khi giáo viên duyệt đề, đáp án và lời giải của phiên bản sửa, rồi kiểm tra lại cách chấm. KA đã dùng AI đối chiếu kho Toán. Chưa có xác nhận giáo viên duyệt toàn bộ kho.
 
 ## Nội dung được thêm
 
