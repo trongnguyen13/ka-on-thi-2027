@@ -93,9 +93,11 @@ def main():
             raw = base64.b64decode(image,validate=True)
             assert kind==2 and raw.startswith(b'\x89PNG\r\n\x1a\n')
             assert (w,h)==struct.unpack('>II',raw[16:24])
-    assert totals == dict(mc=10510, tf=501, num=228, essay=287, held=1071)
+    assert totals == dict(mc=10525, tf=501, num=228, essay=287, held=1056)
     assert sum(p['count']>p['held'] for p in papers)==388
-    assert sum(p['standard'] and not p['held'] for p in papers)==156
+    assert sum(p['standard'] and not p['held'] for p in papers)==167
+    mock = [p for p in papers if p['id'].startswith(('A2','A3'))]
+    assert len(mock)==156 and all(p['standard'] and p['graded']==40 and not p['held'] for p in mock)
     assert 'I.4' in held['V040'] and 'II.4' in held['S026']
     assert '128' in held['A101'] and 'III.6' in held['D018']
     print('PASS', len(ids), revision, dict(totals))

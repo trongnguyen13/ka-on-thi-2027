@@ -340,24 +340,24 @@ Danh mục do GitHub Actions cập nhật từ các tệp đề. Câu chờ duy�
 | [A108](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A108) | TOEIC · Part 5 · Bài 08 | 15 | 30 | 30 | 0 |
 | [A109](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A109) | TOEIC · Part 5 · Bài 09 | 15 | 30 | 30 | 0 |
 | [A110](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A110) | TOEIC · Part 5 · Bài 10 | 15 | 30 | 29 | 1 |
-| [A201](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A201) | Thi thử 2025 · THPT Kỳ Anh - Hà Tĩnh | 50 | 40 | 39 | 1 |
-| [A202](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A202) | Thi thử 2025 · THPT Chuyên Nguyễn Tất Thành - Yên Bái | 50 | 40 | 38 | 2 |
+| [A201](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A201) | Thi thử 2025 · THPT Kỳ Anh - Hà Tĩnh | 50 | 40 | 40 | 0 |
+| [A202](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A202) | Thi thử 2025 · THPT Chuyên Nguyễn Tất Thành - Yên Bái | 50 | 40 | 40 | 0 |
 | [A203](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A203) | Thi thử 2025 · THPT Ngô Gia Tự - Vĩnh Phúc - Lần 1 | 50 | 40 | 40 | 0 |
-| [A204](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A204) | Thi thử 2025 · Sở giáo dục và đào tạo Ninh Bình (Mã đề lẻ) | 50 | 40 | 38 | 2 |
+| [A204](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A204) | Thi thử 2025 · Sở giáo dục và đào tạo Ninh Bình (Mã đề lẻ) | 50 | 40 | 40 | 0 |
 | [A205](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A205) | Thi thử 2025 · THPT Sơn Thịnh - Yên BáI | 50 | 40 | 40 | 0 |
 | [A206](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A206) | Thi thử 2025 · THPT Thuận Thành 3 - Bắc Ninh (Mã đề chẵn) | 50 | 40 | 40 | 0 |
 | [A207](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A207) | Thi thử 2025 · Chuyên Phan Bội Châu – Nghệ An | 50 | 40 | 40 | 0 |
 | [A208](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A208) | Thi thử 2025 · THPT Gò Công Đông - Tiền Giang | 50 | 40 | 40 | 0 |
 | [A209](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A209) | Thi thử 2025 · Chuyên Vĩnh Phúc (Lần 1) | 50 | 40 | 40 | 0 |
 | [A210](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A210) | Thi thử 2025 · Sở giáo dục và đào tạo Yên Bái (Mã lẻ) | 50 | 40 | 40 | 0 |
-| [A211](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A211) | Thi thử 2025 · Chuyên Võ Nguyên Giáp - Quảng Bình | 50 | 40 | 39 | 1 |
+| [A211](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A211) | Thi thử 2025 · Chuyên Võ Nguyên Giáp - Quảng Bình | 50 | 40 | 40 | 0 |
 | [A212](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A212) | Thi thử 2025 · Chuyên Quang Trung - Bình Phước | 50 | 40 | 40 | 0 |
 | [A213](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A213) | Thi thử 2025 · THPT Mỹ Đức B - Hà Nội | 50 | 40 | 40 | 0 |
 | [A214](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A214) | Thi thử 2025 · THPT Kinh Môn - Hải Dương | 50 | 40 | 40 | 0 |
 | [A215](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A215) | Thi thử 2025 · THPT Đào Duy Từ - Thanh Hóa (Lần 2) | 50 | 40 | 40 | 0 |
-| [A216](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A216) | Thi thử 2025 · THPT Hoàng Văn Thụ - Hà Nội | 50 | 40 | 39 | 1 |
+| [A216](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A216) | Thi thử 2025 · THPT Hoàng Văn Thụ - Hà Nội | 50 | 40 | 40 | 0 |
 | [A217](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A217) | Thi thử 2025 · THPT Thành Đông - Hải Dương | 50 | 40 | 40 | 0 |
-| [A218](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A218) | Thi thử 2025 · THPT Nguyễn Trãi (Thường Tín - Hà Nội) | 50 | 40 | 39 | 1 |
+| [A218](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A218) | Thi thử 2025 · THPT Nguyễn Trãi (Thường Tín - Hà Nội) | 50 | 40 | 40 | 0 |
 | [A219](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A219) | Thi thử 2025 · THPT Nghèn - Hà Tĩnh | 50 | 40 | 40 | 0 |
 | [A220](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A220) | Thi thử 2025 · THCS - THPT Nguyễn Khuyến - TP.HCM | 50 | 40 | 40 | 0 |
 | [A221](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A221) | Thi thử 2025 · Cụm Liên trường THPT Hải Dương | 50 | 40 | 40 | 0 |
@@ -376,7 +376,7 @@ Danh mục do GitHub Actions cập nhật từ các tệp đề. Câu chờ duy�
 | [A235](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A235) | Thi thử 2025 · Sở giáo dục và đào tạo Tuyên Quang - Mã đề chẵn | 50 | 40 | 40 | 0 |
 | [A236](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A236) | Thi thử 2025 · Sở giáo dục và đào tạo Tuyên Quang - Mã đề lẻ | 50 | 40 | 40 | 0 |
 | [A237](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A237) | Thi thử 2025 · THPT Chuyên Nguyễn Văn Trỗi - Hà Tĩnh | 50 | 40 | 40 | 0 |
-| [A238](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A238) | Thi thử 2025 · THPT Hậu Lộc 1 - Thanh Hóa | 50 | 40 | 39 | 1 |
+| [A238](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A238) | Thi thử 2025 · THPT Hậu Lộc 1 - Thanh Hóa | 50 | 40 | 40 | 0 |
 | [A239](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A239) | Thi thử 2025 · Cụm các trường Phía Nam Hưng Yên | 50 | 40 | 40 | 0 |
 | [A240](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A240) | Thi thử 2025 · Cụm các trường THPT tỉnh Hải Dương | 50 | 40 | 40 | 0 |
 | [A242](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A242) | Thi thử 2025 · THPT Lê Lợi - Thanh Hóa | 50 | 40 | 40 | 0 |
@@ -393,7 +393,7 @@ Danh mục do GitHub Actions cập nhật từ các tệp đề. Câu chờ duy�
 | [A253](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A253) | Thi thử 2025 · THPT Chuyên Lê Thánh Tông - Quảng Nam | 50 | 40 | 40 | 0 |
 | [A254](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A254) | Thi thử 2025 · THPT Chuyên Hạ Long - Quảng Ninh | 50 | 40 | 40 | 0 |
 | [A255](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A255) | Thi thử 2025 · Liên trường Quỳnh Lưu - Hoàng Mai 2 - Đô Lương 3 - Thái Hòa - Cờ Đỏ - Tân Kì | 50 | 40 | 40 | 0 |
-| [A256](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A256) | Thi thử 2025 · Sở giáo dục và đào tạo Ninh Bình (Mã đề chẵn) | 50 | 40 | 39 | 1 |
+| [A256](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A256) | Thi thử 2025 · Sở giáo dục và đào tạo Ninh Bình (Mã đề chẵn) | 50 | 40 | 40 | 0 |
 | [A257](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A257) | Thi thử 2025 · THCS&amp;THPT Nguyễn Khuyến - Bình Dương | 50 | 40 | 40 | 0 |
 | [A258](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A258) | Thi thử 2025 · Sở giáo dục và đào tạo Hà Nội | 50 | 40 | 40 | 0 |
 | [A259](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A259) | Thi thử 2025 · THPT Chuyên Đại học Vinh - Nghệ An (Lần 2) | 50 | 40 | 40 | 0 |
@@ -434,10 +434,10 @@ Danh mục do GitHub Actions cập nhật từ các tệp đề. Câu chờ duy�
 | [A320](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A320) | Thi thử 2026 · Chuyên Hà Tĩnh - Chuyên Phan Bội Châu | 50 | 40 | 40 | 0 |
 | [A321](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A321) | Thi thử 2026 · Liên trường Cụm 09 - Hà Nội | 50 | 40 | 40 | 0 |
 | [A322](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A322) | Thi thử 2026 · THPT Chuyên Chu Văn An - Lạng Sơn (Mã chẵn) | 50 | 40 | 40 | 0 |
-| [A323](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A323) | Thi thử 2026 · THPT Tân Yên Số 2 - Bắc Ninh 2025-2026 (Lần 1) | 50 | 40 | 39 | 1 |
+| [A323](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A323) | Thi thử 2026 · THPT Tân Yên Số 2 - Bắc Ninh 2025-2026 (Lần 1) | 50 | 40 | 40 | 0 |
 | [A324](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A324) | Thi thử 2026 · THPT Kỳ Anh - Hà Tĩnh 2025-2026 | 50 | 40 | 40 | 0 |
 | [A325](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A325) | Thi thử 2026 · THPT Cẩm Xuyên - Hà Tĩnh (Mã đề 102) | 50 | 40 | 40 | 0 |
-| [A326](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A326) | Thi thử 2026 · THPT Quỳnh Thọ - Hưng Yên (Lần 1) | 50 | 40 | 37 | 3 |
+| [A326](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A326) | Thi thử 2026 · THPT Quỳnh Thọ - Hưng Yên (Lần 1) | 50 | 40 | 40 | 0 |
 | [A327](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A327) | Thi thử 2026 · THPT Chuyên Thoại Ngọc Hầu - An Giang (Lần 1) | 50 | 40 | 40 | 0 |
 | [A328](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A328) | Thi thử 2026 · THPT Chuyên Hạ Long - Quảng Ninh (Lần 1) | 50 | 40 | 40 | 0 |
 | [A329](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A329) | Thi thử 2026 · Liên trường THPT Hà Nội | 50 | 40 | 40 | 0 |
@@ -488,7 +488,7 @@ Danh mục do GitHub Actions cập nhật từ các tệp đề. Câu chờ duy�
 | [A375](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A375) | Thi thử 2026 · Sở GD&amp;ĐT Đồng Tháp | 50 | 40 | 40 | 0 |
 | [A376](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A376) | Thi thử 2026 · Sở GD&amp;ĐT Đồng Nai (Lần 2) | 50 | 40 | 40 | 0 |
 | [A377](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A377) | Thi thử 2026 · Sở GD&amp;ĐT An Giang | 50 | 40 | 40 | 0 |
-| [A378](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A378) | Thi thử 2026 · Sở GD&amp;ĐT Cần Thơ | 50 | 40 | 39 | 1 |
+| [A378](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A378) | Thi thử 2026 · Sở GD&amp;ĐT Cần Thơ | 50 | 40 | 40 | 0 |
 | [A379](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A379) | Thi thử 2026 · Sở GD&amp;ĐT Bắc Ninh (Lần 2) | 50 | 40 | 40 | 0 |
 | [A380](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A380) | Thi thử 2026 · Sở GD&amp;ĐT Hải Phòng (Lần 2) | 50 | 40 | 40 | 0 |
 | [A381](https://trongnguyen13.github.io/ka-on-thi-2027/De-goc.html#A381) | Thi thử 2026 · Sở GD&amp;ĐT Nghệ An (Lần 3) | 50 | 40 | 40 | 0 |

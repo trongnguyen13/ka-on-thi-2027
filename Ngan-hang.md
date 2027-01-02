@@ -1,5 +1,13 @@
 # Ngân hàng đề lớp 12 · Bản mở rộng
 
+## Tiếng Anh · Hoàn tất bộ thi thử 2025–2026 ngày 02/01/2027
+
+Cả 156 đề thi thử đều chấm đủ 40 câu trong 50 phút. Mỗi câu đúng được 0,25 điểm. Tổng cộng có 6.240 lượt câu được chấm trên 156 đề. Các bài TAB, phiếu luyện và TOEIC giữ nguyên cách chấm riêng.
+
+KA đã biên soạn lại 15 câu còn chờ của 11 đề. Mỗi câu có ghi chú **KA biên soạn lại từ đề thi thử**, bốn lựa chọn, một đáp án và phần giải sau khi nộp. Một số đoạn đọc được chỉnh cho khớp với câu mới. Ở A218, vị trí trống và lời giải câu 26 được điều chỉnh để khớp với đoạn về pin sau khi thay câu 25. Điểm các lượt đã nộp được giữ nguyên.
+
+Các mục dưới đây ghi lại kết quả từng bước trước khi thay 15 câu.
+
 ## Kết quả rà soát 79 câu Tiếng Anh ngày 02/01/2027
 
 KA đã giải riêng 79 câu chờ duyệt thuộc bộ 2025–2026, sau đó đối chiếu với khóa và lời giải trong tài liệu. Đã mở chấm 64 câu, trong đó có 4 câu đổi đáp án so với khóa chính. Xem lời giải sau khi nộp. Một số câu có ghi chú về việc khôi phục gạch chân, chỗ trống hoặc chỉnh phương án nhiễu bị lỗi. Đây là kết quả rà soát của KA, chưa có xác nhận của giáo viên.

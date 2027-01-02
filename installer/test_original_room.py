@@ -146,7 +146,7 @@ def main():
             paper=null; r=null;
             return sums;
         }""")
-        assert (stats['auto'],stats['essay'],stats['held'],stats['full']) == (11239,287,1071,156)
+        assert (stats['auto'],stats['essay'],stats['held'],stats['full']) == (11254,287,1056,167)
         print('PASS four additional subjects', stats)
         page.goto((ROOT / 'Kiem-tra.html').as_uri() + '?goc')
         page.wait_for_selector('#home h1')
