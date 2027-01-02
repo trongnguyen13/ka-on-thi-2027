@@ -44,6 +44,23 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('topics=["Bài 1"]',first)
         return {p['id']:p for key in ('catalog','additional') for p in cat.section(first,key)[0]}
 
+    def test_english_groups(self):
+        root = self.root
+        qs = [dict(question(str(i)),options=list('ABCD'),first='1',group='1–40',weight=.25)
+              for i in range(1,41)]
+        qs[0]['reading'] = 'Read ⟦this⟧.'
+        write_paper(root,'A301',qs,minutes=50)
+        cat.sync(root,'2'*40,True)
+        self.assertTrue(self.rows()['A301']['standard'])
+        qs[1]['weight'] = 1
+        write_paper(root,'A301',qs,minutes=50)
+        cat.sync(root,'3'*40,True)
+        self.assertFalse(self.rows()['A301']['standard'])
+        qs[1]['first'] = '2'
+        write_paper(root,'A301',qs,minutes=50)
+        with self.assertRaisesRegex(ValueError,'ngữ liệu'):
+            cat.sync(root,'4'*40,True)
+
     def test_insert_edit_repin_and_noop(self):
         root = self.root
         self.assertEqual(self.rows()['M001']['title'],'Tên Toán cũ')

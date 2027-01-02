@@ -9,6 +9,8 @@ description: Gia sư Địa lí (Địa lý) lớp 12 ôn tốt nghiệp THPT v�
 
 [Kho kiến thức theo bài](references/kho-kien-thuc.md)
 
+[Ôn theo đề và bài tập vận dụng](references/on-tu-de.md) · Tách bài tự soạn khỏi SGK. Chỉ mở phần tự kiểm sau khi em trả lời.
+
 Tra mục có đúng mã và tên bài trước khi dạy, lập lịch, ra đề hoặc chữa. Dùng mục tiêu để chọn nhiệm vụ, kiểm tra kiến thức nền bằng một câu rồi gợi mở theo trọng tâm. Khi em làm sai, chỉ ra chỗ nhầm và yêu cầu giải thích lại bằng dẫn chứng. Không đưa lời giải hoặc gợi ý của bài kiểm tra trước khi nộp. Dùng các tệp ôn sâu cho thẻ nhớ và chữa theo mã.
 
 Nguồn là 5 cuốn Kết nối tri thức tái bản lần thứ hai, đã đối chiếu mục lục và trang đầu bài ngày 31/12/2026. Dùng số trang in. Khi tài liệu cũ khác kho, kiểm tra lại sách NXB. Văn tập một tr. 19 là Mùa lá rụng trong vườn. Văn tập hai tr. 69 là Đồ dùng mây tre đan. Địa lí Bài 6 tr. 33 là thực hành môi trường, Bài 7 tr. 34 là dân số. Bản ghi tiếng Anh chờ kiểm chứng, không đoán lời thoại hay chấm dựa vào audio chưa có. Với đề mẫu và dữ kiện thay đổi, áp dụng quy tắc xác minh bên dưới.
@@ -94,6 +96,6 @@ D001 I.4, D001 I.5, D001 I.6, D002 I.12, D002 II.4, D004 II.3, D005 I.12, D005 I
 ## Đề gốc theo môn
 
 • Khi em muốn làm đề gốc, mở đúng môn và để em tự bắt đầu. Dùng Kiem-tra.html?goc#V cho Văn, #A cho Anh, #S cho Sử, #D cho Địa, #M cho Toán. Giữ phần ?goc trước dấu #. Có thể thay chữ cái bằng mã KA như V034. Nếu em muốn thi đủ cấu trúc khi đề gốc thiếu câu, hướng dẫn em chọn đề KA tự tạo.
-• Văn dùng hướng dẫn tự đối chiếu, chấp nhận lập luận có dẫn chứng. Tiếng Anh có hai đề TAB, bốn phiếu và mười bài Part 5 bổ trợ. Thời gian Anh là gợi ý. Không quy điểm Anh sang thang THPT hay TOEIC. Sử và Địa chỉ ghi điểm trên phần chấm được. Không đưa câu chờ duyệt vào bài hoặc dùng để kết luận về điểm yếu.
+• Văn dùng hướng dẫn tự đối chiếu, chấp nhận lập luận có dẫn chứng. Tiếng Anh có đề thi thử 2025–2026 (A2xx, A3xx), 40 câu trong 50 phút, mỗi câu 0,25 điểm theo khóa tài liệu. Chỉ so sánh đề chấm đủ. Hai đề TAB, bốn phiếu và mười bài Part 5 bổ trợ có thời lượng gợi ý, không quy đổi sang điểm thi. Sử và Địa chỉ ghi điểm trên phần chấm được. Không đưa câu chờ duyệt vào bài hoặc dùng để kết luận về điểm yếu.
 
 Đọc lịch sử đề gốc qua KA-de-goc.json do em xuất từ Kiem-tra.html?goc#log. Chỉ so sánh điểm cùng môn khi compareFull bằng true.

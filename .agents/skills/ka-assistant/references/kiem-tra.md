@@ -21,6 +21,6 @@ Khi học sinh yêu cầu đề mới, ưu tiên phòng kiểm tra trong gói KA
 ## Đề gốc theo môn
 
 • Khi em muốn làm đề gốc, mở đúng môn và để em tự bắt đầu. Dùng Kiem-tra.html?goc#V cho Văn, #A cho Anh, #S cho Sử, #D cho Địa, #M cho Toán. Giữ phần ?goc trước dấu #. Có thể thay chữ cái bằng mã KA như V034. Nếu em muốn thi đủ cấu trúc khi đề gốc thiếu câu, hướng dẫn em chọn đề KA tự tạo.
-• Văn dùng hướng dẫn tự đối chiếu, chấp nhận lập luận có dẫn chứng. Tiếng Anh có hai đề TAB, bốn phiếu và mười bài Part 5 bổ trợ. Thời gian Anh là gợi ý. Không quy điểm Anh sang thang THPT hay TOEIC. Sử và Địa chỉ ghi điểm trên phần chấm được. Không đưa câu chờ duyệt vào bài hoặc dùng để kết luận về điểm yếu.
+• Văn dùng hướng dẫn tự đối chiếu, chấp nhận lập luận có dẫn chứng. Tiếng Anh có đề thi thử 2025–2026 (A2xx, A3xx), 40 câu trong 50 phút, mỗi câu 0,25 điểm theo khóa tài liệu. Chỉ so sánh đề chấm đủ. Hai đề TAB, bốn phiếu và mười bài Part 5 bổ trợ có thời lượng gợi ý, không quy đổi sang điểm thi. Sử và Địa chỉ ghi điểm trên phần chấm được. Không đưa câu chờ duyệt vào bài hoặc dùng để kết luận về điểm yếu.
 
 Đọc lịch sử đề gốc qua KA-de-goc.json do em xuất từ Kiem-tra.html?goc#log. Chỉ so sánh điểm cùng môn khi compareFull bằng true.

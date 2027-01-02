@@ -22,7 +22,7 @@ def catalog(file):
 def main():
     papers, revision = catalog('De-goc.html')
     assert (papers, revision) == catalog('Kiem-tra.html')
-    assert Counter(p['id'][0] for p in papers) == dict(V=50, A=16, S=152, D=42)
+    assert Counter(p['id'][0] for p in papers) == dict(V=50, A=172, S=152, D=42)
     held = json.loads((ROOT/'installer/held-subjects.txt').read_text('utf8'))
     ids = {p['id'] for p in papers}
     assert len(ids) == len(papers) and set(held) <= ids
@@ -46,10 +46,18 @@ def main():
         assert [q['code'] for q in qs if q['type']=='held'] == held.get(pid, []), pid
         assert len(held.get(pid, [])) == p['held']
         assert sum(bool(q['key']) for q in qs) == p['graded']
-        assert p['standard'] == (subject in 'SD')
+        assert p['standard'] == (subject in 'SD' or pid.startswith(('A2','A3')))
         layout = ['mc']*(24 if subject=='S' else 18) + ['tf']*4 + ['num']*6
         if p['standard']:
-            assert p['count'] == 28 and p['minutes'] == {'S024':45,'S143':60}.get(pid,50)
+            if subject=='A':
+                layout = ['mc']*40
+                assert [q['code'] for q in qs]==[str(i) for i in range(1,41)]
+                assert all(q['type']=='held' or (q['group'] and q['first'] and len(q['options'])==4) for q in qs)
+                for q in qs:
+                    if q['type']!='held':
+                        start = qs[int(q['first'])-1]
+                        assert start['reading'] and start['group']==q['group']
+            assert p['count'] == (40 if subject=='A' else 28) and p['minutes'] == {'S024':45,'S143':60}.get(pid,50)
         if subject == 'V':
             assert p['count']==7 and bool(doc.get('passage')) == (p['held']<7)
         if pid.startswith('A1'):
@@ -70,7 +78,7 @@ def main():
                 opts = q['options']
                 assert 2<=len(opts)<=5 and len(set(opts))==len(opts) and all(opts), ref
                 assert a in list('ABCDE'[:len(opts)]), ref
-                assert q.get('weight',.25)==(1 if subject=='A' else .25)
+                assert q.get('weight',.25)==(1 if subject=='A' and not p['standard'] else .25)
             elif t=='tf':
                 assert re.fullmatch('[ĐS]{4}', a), ref
                 assert all('\n'+letter+') ' in q['body'] for letter in 'abcd'), ref
@@ -85,9 +93,9 @@ def main():
             raw = base64.b64decode(image,validate=True)
             assert kind==2 and raw.startswith(b'\x89PNG\r\n\x1a\n')
             assert (w,h)==struct.unpack('>II',raw[16:24])
-    assert totals == dict(mc=4285, tf=501, num=228, essay=287, held=1056)
-    assert sum(p['count']>p['held'] for p in papers)==232
-    assert sum(p['standard'] and not p['held'] for p in papers)==11
+    assert totals == dict(mc=10446, tf=501, num=228, essay=287, held=1135)
+    assert sum(p['count']>p['held'] for p in papers)==388
+    assert sum(p['standard'] and not p['held'] for p in papers)==129
     assert 'I.4' in held['V040'] and 'II.4' in held['S026']
     assert '128' in held['A101'] and 'III.6' in held['D018']
     print('PASS', len(ids), revision, dict(totals))

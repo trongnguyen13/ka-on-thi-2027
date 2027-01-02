@@ -21,7 +21,7 @@ LIST = 'Danh-muc-de.md'
 PIN = re.compile(r'(raw\.githubusercontent\.com/trongnguyen13/ka-on-thi-2027/)([a-f0-9]{40})/')
 PREFIX = b'window.KA_PAPER='
 MATH = ['mc']*12 + ['tf']*4 + ['num']*6
-LAYOUTS = {'S':['mc']*24+['tf']*4, 'D':['mc']*18+['tf']*4+['num']*6}
+LAYOUTS = {'A':['mc']*40, 'S':['mc']*24+['tf']*4, 'D':['mc']*18+['tf']*4+['num']*6}
 
 
 def require(valid, message):
@@ -92,6 +92,17 @@ def describe(code, raw, previous, old_held):
             check_question(q, subject)
         except (KeyError,TypeError,ValueError) as err:
             raise ValueError(f'Câu {label} · {err}') from err
+    groups = {}
+    for q in qs:
+        if not any(k in q for k in ('first','reading','group')):
+            continue
+        require(q['type']!='held' and isinstance(q.get('group'),str) and q['group'].strip(),
+                'Thiếu nhóm ngữ liệu hoặc câu đang chờ duyệt')
+        if 'reading' in q:
+            require(q.get('first')==q['code'] and isinstance(q['reading'],str) and q['reading'].strip(),
+                    'Sai ngữ liệu đầu nhóm')
+            groups[q['code']] = q['group']
+        require(groups.get(q.get('first'))==q['group'], 'Không tìm thấy ngữ liệu chung')
     pics = doc['pics']
     require(isinstance(pics,list), 'Thiếu danh sách hình')
     for kind,width,height,encoded in pics:
@@ -124,6 +135,9 @@ def describe(code, raw, previous, old_held):
     else:
         layout = LAYOUTS.get(subject,[])
         standard = len(kinds)==len(layout) and all(k in (t,'held') for k,t in zip(kinds,layout))
+        if standard and subject=='A':
+            standard = minutes==50 and all(q['type']=='held' or
+                (len(q['options'])==4 and q.get('weight')==0.25) for q in qs)
         if standard:
             standard = all(q['type']=='held' or q.get('weight',0.5 if q['type']=='num' else 0.25)==0.25
                            for q in qs)

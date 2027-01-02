@@ -106,7 +106,7 @@ def tutor_materials(emit):
         for file in sorted((folder/'references').rglob('*.md')):
             text = file.read_text('utf8').strip()
             material.append(f'## {file.relative_to(folder).as_posix()}\n\n{text}')
-            if file.name == 'kho-kien-thuc.md':
+            if file.name in ('kho-kien-thuc.md','on-tu-de.md'):
                 for block in re.split(r'(?m)(?=^#{1,3} )', text):
                     lesson = re.match(r'### ([A-Z]{1,2}\d{2})\b([^\n]*)',block)
                     if lesson:

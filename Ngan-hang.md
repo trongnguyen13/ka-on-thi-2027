@@ -1,5 +1,13 @@
 # Ngân hàng đề lớp 12 · Bản mở rộng
 
+## Bổ sung ngày 02/01/2027
+
+[Danh mục hiện hành](Danh-muc-de.md) có thêm 72 đề Tiếng Anh thuộc bộ 2025 và 84 đề thuộc bộ 2026. Mã A2xx và A3xx theo số trong tài liệu, có khoảng trống do thiếu số hoặc gộp đề trùng. Hai cặp cùng nội dung chính dùng chung mã A326 và A335. Đề Văn, Địa lí và bài Part 5 đã có trong kho giữ nguyên mã và trạng thái câu chờ duyệt.
+
+Mỗi đề mới gồm 40 vị trí, thời lượng luyện 50 phút. Trong 6.240 lượt câu, 6.161 lượt có thể chấm theo khóa của tài liệu. 118 đề chấm đủ 10 điểm, 38 đề chấm từng phần, mỗi câu đúng 0,25 điểm. [Danh sách chờ duyệt](installer/held-subjects.txt) gồm cả 79 câu mới tạm ẩn. Ví dụ, hai bản của A326 khác khóa ở câu 24, 27, 30 và 39.
+
+KA đối chiếu phương án đánh dấu hoặc bảng đáp án với phần giải của cùng tài liệu, kiểm tra phương án, vị trí điền và ngữ liệu. Những câu thiếu căn cứ, sai cấu trúc hoặc có mâu thuẫn phát hiện được đều tạm ẩn. Đây là khóa luyện tập từ nguồn, chưa được giáo viên giải độc lập toàn bộ. Năm trong tiêu đề chỉ bộ đề, không xác nhận cấu trúc thi 2027. Các bảng bên dưới ghi nhận từng đợt cũ.
+
 ## Đề gốc bốn môn · KA 3.2.0
 
 Trong phòng thi, chọn một môn ở phần THPT rồi bấm **Làm đề gốc**. Phiên bản này bổ sung 232 mã có thể làm bài. Bộ lọc **Toàn đề chờ duyệt** liệt kê riêng 28 mã đang khóa. Kho Toán giữ nguyên 256 mã.

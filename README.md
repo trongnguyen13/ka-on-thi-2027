@@ -175,7 +175,7 @@ Kho đề KA tự tạo có **3.348 câu và biến thể**. Ví dụ, em chọn
 |---|---|
 | Toán | 31 đề THPT chấm đủ 10 điểm, mỗi đề 22 câu trong 90 phút. Có thể lọc theo chủ đề. |
 | Ngữ văn | Tìm V034 để thử bài có hình. Đọc ngữ liệu, viết bài trong 120 phút rồi so với hướng dẫn. |
-| Tiếng Anh | A001–A002 là đề kiểm tra, A003–A006 là phiếu luyện. A101–A110 là TOEIC Part 5 bổ trợ. Thời gian Anh do KA gợi ý. |
+| Tiếng Anh | A001–A002 là đề kiểm tra, A003–A006 là phiếu luyện. A101–A110 là TOEIC Part 5 bổ trợ. Với đề thi thử, tìm 2025 hoặc 2026, chọn bộ lọc chấm đủ 10 điểm hoặc luyện từng phần. Mở ngữ liệu tại từng câu. |
 | Lịch sử | Tìm theo mã KA, trường hoặc mã đề. Kiểm tra thời lượng ở thẻ đề trước khi bắt đầu. |
 | Địa lí | Luyện theo từng phần, giữ mốc thời gian và đơn vị trong bảng. Có thể nhập số thập phân bằng dấu phẩy hoặc dấu chấm. |
 
