@@ -1,6 +1,12 @@
 # Ngân hàng đề lớp 12 · Bản mở rộng
 
-## Bổ sung ngày 02/01/2027
+## Kết quả rà soát 79 câu Tiếng Anh ngày 02/01/2027
+
+KA đã giải riêng 79 câu chờ duyệt thuộc bộ 2025–2026, sau đó đối chiếu với khóa và lời giải trong tài liệu. Đã mở chấm 64 câu, trong đó có 4 câu đổi đáp án so với khóa chính. Xem lời giải sau khi nộp. Một số câu có ghi chú về việc khôi phục gạch chân, chỗ trống hoặc chỉnh phương án nhiễu bị lỗi. Đây là kết quả rà soát của KA, chưa có xác nhận của giáo viên.
+
+Trong 156 đề thi thử mới, 145 đề chấm đủ 10 điểm và 11 đề luyện từng phần. Tổng cộng chấm được 6.225 trong 6.240 lượt câu. [Danh sách chờ duyệt](installer/held-subjects.txt) còn 15 câu thuộc đợt này vì thiếu phương án phù hợp hoặc có nhiều cách trả lời hợp lý. Điểm bài đã nộp được giữ nguyên.
+
+## Lúc nhập đề ngày 02/01/2027
 
 [Danh mục hiện hành](Danh-muc-de.md) có thêm 72 đề Tiếng Anh thuộc bộ 2025 và 84 đề thuộc bộ 2026. Mã A2xx và A3xx theo số trong tài liệu, có khoảng trống do thiếu số hoặc gộp đề trùng. Hai cặp cùng nội dung chính dùng chung mã A326 và A335. Đề Văn, Địa lí và bài Part 5 đã có trong kho giữ nguyên mã và trạng thái câu chờ duyệt.
 
